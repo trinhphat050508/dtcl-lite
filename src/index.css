@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0b0f17;
+    color: #e2e8f0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Minimal, GPU-friendly 4x7 TFT board stagger without heavy transforms or filters */
+.tft-board-row-odd {
+  padding-left: 1.15rem;
+}
+
+@media (max-width: 640px) {
+  .tft-board-row-odd {
+    padding-left: 0.65rem;
+  }
+}
+
+/* Compact custom scrollbar for dark mode */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0f17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #273349;
+  border-radius: 999px;
+}
