@@ -1,0 +1,57 @@
+name: Update TFT Meta Data
+
+on:
+  schedule:
+    # Runs twice daily (02:00 UTC and 14:00 UTC => 09:00 & 21:00 ICT)
+    - cron: '0 2,14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-tft-meta
+  cancel-in-progress: true
+
+jobs:
+  update-meta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Update active Set & Patch data (auto-purge on Set change)
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+          RIOT_PLATFORM: vn2
+          RIOT_REGION: sea
+        run: npm run update-meta
+
+      - name: Verify data integrity, lint, tests, build & security
+        run: |
+          npm test
+          npm run lint
+          npm run build
+          npm run security-audit
+
+      - name: Commit & push updated meta JSON (triggers Vercel auto-deploy)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/
+          if git diff --cached --quiet; then
+            echo "No meta changes detected."
+            exit 0
+          fi
+          SET_NUM=$(node -e "console.log(JSON.parse(require('fs').readFileSync('src/data/meta_version.json','utf8')).setNumber)")
+          PATCH_VER=$(node -e "console.log(JSON.parse(require('fs').readFileSync('src/data/meta_version.json','utf8')).patchVersion)")
+          git commit -m "chore(meta): update Set ${SET_NUM} Patch ${PATCH_VER}"
+          git push
