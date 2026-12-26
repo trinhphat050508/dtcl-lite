@@ -7,6 +7,63 @@
  * - NEVER logs the API key and NEVER fails the build if key is absent or expired.
  */
 
+export const PLATFORM_TO_REGION = Object.freeze({
+  // SEA / APAC
+  vn2: 'sea',
+  sg2: 'sea',
+  tw2: 'sea',
+  oc1: 'sea',
+  ph2: 'sea',
+  th2: 'sea',
+  // ASIA
+  kr: 'asia',
+  jp1: 'asia',
+  // AMERICAS
+  na1: 'americas',
+  br1: 'americas',
+  la1: 'americas',
+  la2: 'americas',
+  // EUROPE
+  euw1: 'europe',
+  eun1: 'europe',
+  tr1: 'europe',
+  ru: 'europe',
+  me1: 'europe',
+});
+
+const STANDARD_QUEUE_IDS = new Set([1100, 1090]); // 1100 = Ranked TFT, 1090 = Normal TFT
+const TANK_ITEM_HINTS = [
+  'Warmogs',
+  'Gargoyle',
+  'Sunfire',
+  'Bramble',
+  'DragonsClaw',
+  'Evenshroud',
+  'SpiritVisage',
+  'ProtectorsVow',
+  'SteadfastHeart',
+  'IonicSpark',
+  'Crownguard',
+  'Redemption',
+];
+
+export function resolveRiotRouting(rawPlatform, rawRegion) {
+  const platform = String(rawPlatform || 'vn2').trim().toLowerCase();
+  const expectedRegion = PLATFORM_TO_REGION[platform] || 'sea';
+  const requestedRegion = rawRegion ? String(rawRegion).trim().toLowerCase() : '';
+
+  if (requestedRegion && requestedRegion !== expectedRegion && PLATFORM_TO_REGION[platform]) {
+    console.warn(
+      `[riot-api] RIOT_REGION="${requestedRegion}" mismatches platform "${platform}"; auto-correcting to "${expectedRegion}".`,
+    );
+  }
+
+  return {
+    platform,
+    region: PLATFORM_TO_REGION[platform] ? expectedRegion : requestedRegion || expectedRegion,
+  };
+}
+
 export class RiotRateLimiter {
   constructor({ maxPerSecond = 18, maxPerTwoMinutes = 95 } = {}) {
     this.maxPerSecond = maxPerSecond;
@@ -44,27 +101,94 @@ export class RiotRateLimiter {
   }
 }
 
-async function riotFetchJson(url, apiKey, limiter) {
+async function riotFetchJson(url, apiKey, limiter, fetchImpl = fetch) {
   await limiter.waitForSlot();
-  const res = await fetch(url, {
-    headers: { 'X-Riot-Token': apiKey },
-    signal: AbortSignal.timeout(15000),
-  });
-
-  if (res.status === 429) {
-    const retryAfterSec = Number(res.headers.get('Retry-After') || '2');
-    await new Promise((resolve) => setTimeout(resolve, Math.min(30, retryAfterSec) * 1000));
-    await limiter.waitForSlot();
-    const retryRes = await fetch(url, {
+  try {
+    const res = await fetchImpl(url, {
       headers: { 'X-Riot-Token': apiKey },
       signal: AbortSignal.timeout(15000),
     });
-    if (!retryRes.ok) return { ok: false, status: retryRes.status, data: null };
-    return { ok: true, status: retryRes.status, data: await retryRes.json() };
+
+    if (res.status === 429) {
+      const retryAfterSec = Number(res.headers.get('Retry-After') || '2');
+      await new Promise((resolve) => setTimeout(resolve, Math.min(30, retryAfterSec) * 1000));
+      await limiter.waitForSlot();
+      const retryRes = await fetchImpl(url, {
+        headers: { 'X-Riot-Token': apiKey },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!retryRes.ok) return { ok: false, status: retryRes.status, data: null };
+      return { ok: true, status: retryRes.status, data: await retryRes.json() };
+    }
+
+    if (!res.ok) return { ok: false, status: res.status, data: null };
+    return { ok: true, status: res.status, data: await res.json() };
+  } catch {
+    return { ok: false, status: 'NETWORK_ERROR', data: null };
+  }
+}
+
+function buildLookupIndex(entries, getKey = (x) => x.id) {
+  const exact = new Map();
+  const lower = new Map();
+  const suffix = new Map();
+
+  for (const item of entries) {
+    const id = getKey(item);
+    exact.set(id, item);
+    lower.set(id.toLowerCase(), item);
+    // Normalized suffix after TFT_Item_ / DA_ / TFT19_ / DA_19_ for cross-prefix matching
+    const stripped = id
+      .replace(/^(TFT\d*_|TFT_Item_|DA_Component_|DA_19_|DA_)/i, '')
+      .toLowerCase();
+    if (stripped && !suffix.has(stripped)) {
+      suffix.set(stripped, item);
+    }
   }
 
-  if (!res.ok) return { ok: false, status: res.status, data: null };
-  return { ok: true, status: res.status, data: await res.json() };
+  return (rawId) => {
+    if (typeof rawId !== 'string' || !rawId) return undefined;
+    const direct = exact.get(rawId) ?? lower.get(rawId.toLowerCase());
+    if (direct) return direct;
+    const stripped = rawId
+      .replace(/^(TFT\d*_|TFT_Item_|DA_Component_|DA_19_|DA_)/i, '')
+      .toLowerCase();
+    return suffix.get(stripped);
+  };
+}
+
+/**
+ * Evaluates whether a Riot TFT match belongs to the active Set and a standard game mode.
+ * Note: Does NOT reject based on marketing patch string (e.g. "19.2") because Riot's
+ * info.game_version carries the underlying LoL engine build (e.g. "Version 16.24...").
+ */
+export function evaluateMatchEligibility(info, activeSetNumber) {
+  if (!info || typeof info !== 'object') {
+    return { eligible: false, reason: 'missingInfo' };
+  }
+
+  const setNum = Number(info.tft_set_number);
+  const coreName = String(info.tft_set_core_name ?? '');
+  const setMatches =
+    setNum === activeSetNumber || new RegExp(`set${activeSetNumber}\\b`, 'i').test(coreName);
+  if (!setMatches) {
+    return { eligible: false, reason: 'wrongSet' };
+  }
+
+  const gameType = String(info.tft_game_type ?? '').toLowerCase();
+  const queueId = Number(info.queue_id);
+  const isStandardType = !gameType || gameType === 'standard';
+  const isStandardQueue = !Number.isFinite(queueId) || queueId === 0 || STANDARD_QUEUE_IDS.has(queueId);
+
+  if (!isStandardType || !isStandardQueue) {
+    return { eligible: false, reason: 'nonStandardQueue' };
+  }
+
+  return { eligible: true, reason: null };
+}
+
+function isTankItem(itemId) {
+  return TANK_ITEM_HINTS.some((hint) => itemId.toLowerCase().includes(hint.toLowerCase()));
 }
 
 function buildDefaultBoardPositions(units) {
@@ -87,16 +211,277 @@ function buildDefaultBoardPositions(units) {
   });
 }
 
+function formatStatusCounts(statusMap) {
+  if (statusMap.size === 0) return 'none';
+  return [...statusMap.entries()].map(([k, v]) => `${k}:${v}`).join(', ');
+}
+
 /**
- * Optionally collects high-elo TFT matches for the active Set & Patch.
+ * Pure clustering & comp builder for a list of eligible match `info` objects.
+ * Exported separately so unit tests can verify clustering directly.
+ */
+export function buildCompsFromMatches(
+  matchInfos,
+  { champions, traits, completedItems, minClusterSize = 2, maxComps = 24 },
+) {
+  const resolveChampion = buildLookupIndex(champions);
+  const resolveTrait = buildLookupIndex(traits);
+  const resolveItem = buildLookupIndex(completedItems);
+
+  const clusters = new Map();
+  let top4Boards = 0;
+  let matchedTraitBoards = 0;
+  let matchedUnitsTotal = 0;
+
+  for (const info of matchInfos) {
+    for (const p of info.participants ?? []) {
+      if (Number(p.placement) > 4) continue;
+      top4Boards += 1;
+
+      const activeTraits = [];
+      for (const t of p.traits ?? []) {
+        if (Number(t.tier_current) <= 0) continue;
+        const resolvedTrait = resolveTrait(t.name);
+        if (!resolvedTrait) continue;
+        activeTraits.push({
+          id: resolvedTrait.id,
+          name: resolvedTrait.name,
+          numUnits: Number(t.num_units) || 1,
+          tierCurrent: Number(t.tier_current) || 1,
+          isUnique: resolvedTrait.breakpoints.length === 1 && resolvedTrait.breakpoints[0] === 1,
+        });
+      }
+
+      // Prefer multi-unit band/class traits as primary signature over 1-unit unique traits
+      activeTraits.sort(
+        (a, b) =>
+          Number(a.isUnique) - Number(b.isUnique) ||
+          b.numUnits - a.numUnits ||
+          b.tierCurrent - a.tierCurrent,
+      );
+      if (activeTraits.length === 0) continue;
+      matchedTraitBoards += 1;
+
+      const resolvedUnits = [];
+      for (const u of p.units ?? []) {
+        const champ = resolveChampion(u.character_id);
+        if (!champ) continue;
+        matchedUnitsTotal += 1;
+
+        const cleanItems = [];
+        for (const rawItem of u.itemNames ?? []) {
+          const item = resolveItem(rawItem);
+          if (item) cleanItems.push(item.id);
+        }
+
+        resolvedUnits.push({
+          champ,
+          tier: Number(u.tier) || 1,
+          items: cleanItems,
+        });
+      }
+      if (resolvedUnits.length < 4) continue;
+
+      // Identify primary carry on this board (highest non-tank item count, then cost, then star tier)
+      const rankedCarries = [...resolvedUnits].sort((a, b) => {
+        const aOff = a.items.filter((id) => !isTankItem(id)).length;
+        const bOff = b.items.filter((id) => !isTankItem(id)).length;
+        return (
+          bOff - aOff ||
+          b.items.length - a.items.length ||
+          b.champ.cost - a.champ.cost ||
+          b.tier - a.tier
+        );
+      });
+      const primaryTrait = activeTraits[0];
+      const primaryCarry = rankedCarries[0];
+      const clusterKey = `${primaryTrait.id}::${primaryCarry.champ.id}`;
+
+      if (!clusters.has(clusterKey)) {
+        clusters.set(clusterKey, {
+          primaryTrait,
+          carryChamp: primaryCarry.champ,
+          placements: [],
+          unitStats: new Map(),
+          traitCounts: new Map(),
+        });
+      }
+
+      const bucket = clusters.get(clusterKey);
+      bucket.placements.push(Number(p.placement));
+
+      for (const tr of activeTraits.slice(0, 4)) {
+        const prev = bucket.traitCounts.get(tr.id) ?? { sum: 0, count: 0, max: 0 };
+        prev.sum += tr.numUnits;
+        prev.count += 1;
+        prev.max = Math.max(prev.max, tr.numUnits);
+        bucket.traitCounts.set(tr.id, prev);
+      }
+
+      for (const u of resolvedUnits) {
+        if (!bucket.unitStats.has(u.champ.id)) {
+          bucket.unitStats.set(u.champ.id, {
+            champ: u.champ,
+            appearances: 0,
+            threeStarCount: 0,
+            totalItems: 0,
+            tankItems: 0,
+            offItems: 0,
+            itemFreq: new Map(),
+          });
+        }
+        const st = bucket.unitStats.get(u.champ.id);
+        st.appearances += 1;
+        if (u.tier >= 3) st.threeStarCount += 1;
+        st.totalItems += u.items.length;
+        for (const itemId of u.items) {
+          if (isTankItem(itemId)) st.tankItems += 1;
+          else st.offItems += 1;
+          st.itemFreq.set(itemId, (st.itemFreq.get(itemId) ?? 0) + 1);
+        }
+      }
+    }
+  }
+
+  // Select clusters: prefer >= minClusterSize; if too few (< 10), include top-2 boards with >= 1
+  const allBuckets = [...clusters.values()];
+  let eligibleBuckets = allBuckets.filter((b) => b.placements.length >= minClusterSize);
+  if (eligibleBuckets.length < 10) {
+    const extraSingle = allBuckets
+      .filter((b) => b.placements.length === 1 && b.placements[0] <= 2)
+      .sort((a, b) => a.placements[0] - b.placements[0]);
+    eligibleBuckets = [...eligibleBuckets, ...extraSingle];
+  }
+
+  const prelimComps = eligibleBuckets
+    .map((bucket) => {
+      const avgPlace =
+        bucket.placements.reduce((sum, pl) => sum + pl, 0) / bucket.placements.length;
+      const winRate =
+        (bucket.placements.filter((pl) => pl === 1).length / bucket.placements.length) * 100;
+
+      const sortedUnits = [...bucket.unitStats.values()]
+        .sort(
+          (a, b) =>
+            Number(b.champ.id === bucket.carryChamp.id) -
+              Number(a.champ.id === bucket.carryChamp.id) ||
+            b.appearances - a.appearances ||
+            b.totalItems - a.totalItems ||
+            b.champ.cost - a.champ.cost,
+        )
+        .slice(0, 8);
+
+      if (sortedUnits.length < 4) return null;
+
+      // Pick primary & optional secondary carry + primary tank
+      const carryIds = new Set([bucket.carryChamp.id]);
+      const secondCarry = sortedUnits.find(
+        (u) => !carryIds.has(u.champ.id) && u.offItems >= u.tankItems && u.totalItems >= bucket.placements.length,
+      );
+      if (secondCarry) carryIds.add(secondCarry.champ.id);
+
+      const tankCandidate = [...sortedUnits]
+        .filter((u) => !carryIds.has(u.champ.id))
+        .sort((a, b) => b.tankItems - a.tankItems || b.appearances - a.appearances)[0];
+      const tankIds = new Set(tankCandidate ? [tankCandidate.champ.id] : []);
+
+      const units = sortedUnits.map((u) => {
+        const role = carryIds.has(u.champ.id)
+          ? 'carry'
+          : tankIds.has(u.champ.id)
+            ? 'tank'
+            : 'support';
+        const topItems = [...u.itemFreq.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 3)
+          .map(([id]) => id);
+        const isThreeStar = u.threeStarCount / u.appearances >= 0.5;
+        return {
+          championId: u.champ.id,
+          role,
+          ...(isThreeStar ? { starLevel: 3 } : role === 'carry' || role === 'tank' ? { starLevel: 2 } : {}),
+          items: role === 'support' ? topItems.slice(0, 1) : topItems,
+        };
+      });
+
+      const coreTraits = [...bucket.traitCounts.entries()]
+        .sort((a, b) => b[1].count - a[1].count || b[1].sum - a[1].sum)
+        .slice(0, 3)
+        .map(([traitId, stat]) => ({
+          traitId,
+          count: Math.max(1, Math.round(stat.sum / stat.count)),
+        }));
+
+      const carryStat = bucket.unitStats.get(bucket.carryChamp.id);
+      const isReroll =
+        bucket.carryChamp.cost <= 3 &&
+        Boolean(carryStat && carryStat.threeStarCount / carryStat.appearances >= 0.4);
+      const highCostCount = sortedUnits.filter((u) => u.champ.cost >= 5).length;
+      const playstyle = isReroll ? 'Reroll' : highCostCount >= 2 ? 'Fast 8' : 'Tempo';
+      const difficulty = highCostCount >= 3 ? 'Khó' : isReroll ? 'Dễ' : 'Trung bình';
+
+      const primaryCount = coreTraits[0]?.count ?? bucket.primaryTrait.numUnits;
+      const slug = `${bucket.primaryTrait.id}-${bucket.carryChamp.id}`
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-');
+
+      return {
+        id: slug,
+        name: `${bucket.primaryTrait.name} ${primaryCount} — ${bucket.carryChamp.name}`,
+        tier: 'A',
+        difficulty,
+        playstyle,
+        coreTraits,
+        units: buildDefaultBoardPositions(units),
+        notes: {
+          early: `Giữ máu đầu trận quanh khung ${bucket.primaryTrait.name} và ghép sớm đồ chủ lực cho ${bucket.carryChamp.name}.`,
+          mid:
+            playstyle === 'Reroll'
+              ? `Slow-roll giữ mốc 50 vàng để nâng ${bucket.carryChamp.name} lên 3★ và hoàn thiện hàng trước.`
+              : `Ổn định đội hình ở cấp 7–8, roll tìm ${bucket.carryChamp.name} 2★ cùng chống chịu chính.`,
+          late: `Hoàn thiện mốc ${primaryCount} ${bucket.primaryTrait.name} và đảo góc ${bucket.carryChamp.name} tránh khống chế.`,
+        },
+        avgPlace: Number(avgPlace.toFixed(2)),
+        winRate: Number(winRate.toFixed(1)),
+        _sampleSize: bucket.placements.length,
+      };
+    })
+    .filter(Boolean)
+    .sort((a, b) => a.avgPlace - b.avgPlace || b._sampleSize - a._sampleSize)
+    .slice(0, maxComps);
+
+  // Assign balanced Tier S / A / B by rank & avgPlace
+  const total = prelimComps.length;
+  const comps = prelimComps.map((comp, idx) => {
+    const ratio = total > 0 ? idx / total : 0;
+    const tier = ratio < 0.28 || comp.avgPlace <= 3.55 ? 'S' : ratio < 0.72 || comp.avgPlace <= 4.05 ? 'A' : 'B';
+    const { _sampleSize, ...cleanComp } = comp;
+    void _sampleSize;
+    return { ...cleanComp, tier };
+  });
+
+  return {
+    comps,
+    stats: {
+      top4Boards,
+      matchedTraitBoards,
+      matchedUnitsTotal,
+      totalClusters: clusters.size,
+      compsBuilt: comps.length,
+    },
+  };
+}
+
+/**
+ * Optionally collects high-elo TFT matches for the active Set.
  * Returns null if RIOT_API_KEY is missing, expired (401/403), or insufficient matches found.
  */
 export async function collectRiotMetaComps({
   activeSetNumber,
-  patchVersion,
   champions,
   traits,
   completedItems,
+  fetchImpl = fetch,
 }) {
   const apiKey = process.env.RIOT_API_KEY?.trim();
   if (!apiKey) {
@@ -104,165 +489,152 @@ export async function collectRiotMetaComps({
     return null;
   }
 
-  const platform = process.env.RIOT_PLATFORM?.trim() || 'vn2';
-  const region = process.env.RIOT_REGION?.trim() || 'sea';
+  const { platform, region } = resolveRiotRouting(
+    process.env.RIOT_PLATFORM,
+    process.env.RIOT_REGION,
+  );
+  console.log(
+    `[riot-api] Routing: platform=${platform} -> region=${region} (target Set ${activeSetNumber})`,
+  );
+
   const limiter = new RiotRateLimiter();
 
-  const champMap = new Map(champions.map((c) => [c.id, c]));
-  const traitMap = new Map(traits.map((t) => [t.id, t]));
-  const completedItemSet = new Set(completedItems.map((i) => i.id));
+  // 1. Fetch Challenger league (fallback to Grandmaster / Master if Challenger is empty early in patch)
+  let leagueEntries = [];
+  let leagueTierUsed = 'challenger';
+  for (const tierName of ['challenger', 'grandmaster', 'master']) {
+    const leagueUrl = `https://${platform}.api.riotgames.com/tft/league/v1/${tierName}`;
+    const leagueRes = await riotFetchJson(leagueUrl, apiKey, limiter, fetchImpl);
+    if (!leagueRes.ok) {
+      console.warn(
+        `[riot-api] Unable to fetch ${tierName} league on ${platform} (HTTP ${leagueRes.status}). Keeping static comps.`,
+      );
+      return null;
+    }
+    const entries = leagueRes.data?.entries ?? [];
+    if (entries.length > 0) {
+      leagueEntries = entries;
+      leagueTierUsed = tierName;
+      break;
+    }
+  }
 
-  // 1. Fetch Challenger league players (1 request)
-  const leagueUrl = `https://${platform}.api.riotgames.com/tft/league/v1/challenger`;
-  const leagueRes = await riotFetchJson(leagueUrl, apiKey, limiter);
-  if (!leagueRes.ok) {
-    console.warn(`[riot-api] Unable to fetch Challenger league (HTTP ${leagueRes.status}). Keeping static comps.`);
+  const sortedPlayers = [...leagueEntries]
+    .sort((a, b) => (b.leaguePoints ?? 0) - (a.leaguePoints ?? 0))
+    .slice(0, 12);
+  console.log(
+    `[riot-api] League (${leagueTierUsed}) players available: ${leagueEntries.length}, sampling: ${sortedPlayers.length}.`,
+  );
+
+  if (sortedPlayers.length === 0) {
+    console.log('[riot-api] No high-elo players available yet — keeping static comps.');
     return null;
   }
 
-  const entries = (leagueRes.data?.entries ?? []).slice(0, 8);
+  // 2. Gather recent match IDs via matched regional host
   const matchIds = new Set();
+  const idErrorStatuses = new Map();
+  let resolvedPuuids = 0;
 
-  // 2. Gather recent match IDs (up to ~16 requests)
-  for (const entry of entries) {
+  for (const entry of sortedPlayers) {
     let puuid = entry.puuid;
     if (!puuid && entry.summonerId) {
       const sumRes = await riotFetchJson(
         `https://${platform}.api.riotgames.com/tft/summoner/v1/summoners/${entry.summonerId}`,
         apiKey,
         limiter,
+        fetchImpl,
       );
       if (sumRes.ok) puuid = sumRes.data?.puuid;
     }
     if (!puuid) continue;
+    resolvedPuuids += 1;
 
     const idsRes = await riotFetchJson(
-      `https://${region}.api.riotgames.com/tft/match/v1/matches/by-puuid/${puuid}/ids?count=5`,
+      `https://${region}.api.riotgames.com/tft/match/v1/matches/by-puuid/${puuid}/ids?count=10`,
       apiKey,
       limiter,
+      fetchImpl,
     );
     if (idsRes.ok && Array.isArray(idsRes.data)) {
       for (const mid of idsRes.data) matchIds.add(mid);
+    } else {
+      idErrorStatuses.set(idsRes.status, (idErrorStatuses.get(idsRes.status) ?? 0) + 1);
     }
-    if (matchIds.size >= 25) break;
+    if (matchIds.size >= 60) break;
   }
 
-  // 3. Fetch matches & cluster top-4 boards strictly matching activeSetNumber
-  const clusters = new Map();
-  let sampledMatches = 0;
+  console.log(
+    `[riot-api] PUUIDs resolved: ${resolvedPuuids}/${sortedPlayers.length}, unique matchIds: ${matchIds.size} (id errors: ${formatStatusCounts(idErrorStatuses)}).`,
+  );
 
-  for (const matchId of [...matchIds].slice(0, 25)) {
+  if (matchIds.size === 0) {
+    console.log('[riot-api] 0 matchIds fetched — keeping static comps.');
+    return null;
+  }
+
+  // 3. Fetch matches via the SAME regional host & inspect eligibility
+  const matchList = [...matchIds].slice(0, 60);
+  const eligibleInfos = [];
+  const fetchErrorStatuses = new Map();
+  const rejectionReasons = { missingInfo: 0, wrongSet: 0, nonStandardQueue: 0 };
+  let loadedCount = 0;
+  let loggedFirstSample = false;
+
+  for (const matchId of matchList) {
     const matchRes = await riotFetchJson(
       `https://${region}.api.riotgames.com/tft/match/v1/matches/${matchId}`,
       apiKey,
       limiter,
+      fetchImpl,
     );
-    if (!matchRes.ok) continue;
-
-    const info = matchRes.data?.info;
-    if (!info || Number(info.tft_set_number) !== activeSetNumber) continue;
-    if (patchVersion && info.game_version && !String(info.game_version).includes(patchVersion)) {
+    if (!matchRes.ok) {
+      fetchErrorStatuses.set(matchRes.status, (fetchErrorStatuses.get(matchRes.status) ?? 0) + 1);
       continue;
     }
-    sampledMatches += 1;
 
-    for (const p of info.participants ?? []) {
-      if (Number(p.placement) > 4) continue;
-      const activeTraits = (p.traits ?? [])
-        .filter((t) => t.tier_current > 0 && traitMap.has(t.name))
-        .sort((a, b) => b.num_units - a.num_units);
-      if (activeTraits.length === 0) continue;
+    loadedCount += 1;
+    const info = matchRes.data?.info;
 
-      const primaryTrait = activeTraits[0];
-      const key = `${primaryTrait.name}:${primaryTrait.num_units}`;
-      if (!clusters.has(key)) {
-        clusters.set(key, {
-          primaryTrait,
-          placements: [],
-          unitCounts: new Map(),
-          unitItems: new Map(),
-          traitCounts: new Map(),
-        });
-      }
-      const bucket = clusters.get(key);
-      bucket.placements.push(Number(p.placement));
-
-      for (const tr of activeTraits.slice(0, 3)) {
-        bucket.traitCounts.set(tr.name, Math.max(bucket.traitCounts.get(tr.name) ?? 0, tr.num_units));
-      }
-
-      for (const u of p.units ?? []) {
-        if (!champMap.has(u.character_id)) continue;
-        bucket.unitCounts.set(u.character_id, (bucket.unitCounts.get(u.character_id) ?? 0) + 1);
-        if (!bucket.unitItems.has(u.character_id)) bucket.unitItems.set(u.character_id, new Map());
-        const itemFreq = bucket.unitItems.get(u.character_id);
-        for (const itemName of u.itemNames ?? []) {
-          if (completedItemSet.has(itemName)) {
-            itemFreq.set(itemName, (itemFreq.get(itemName) ?? 0) + 1);
-          }
-        }
-      }
+    if (!loggedFirstSample && info) {
+      loggedFirstSample = true;
+      console.log(
+        `[riot-api] Sample match[0]: id=${matchId} tft_set_number=${info.tft_set_number} tft_set_core_name=${info.tft_set_core_name ?? 'n/a'} queue_id=${info.queue_id} tft_game_type=${info.tft_game_type ?? 'n/a'} game_version=${String(info.game_version ?? '').slice(0, 32)}`,
+      );
     }
+
+    const check = evaluateMatchEligibility(info, activeSetNumber);
+    if (!check.eligible) {
+      rejectionReasons[check.reason] = (rejectionReasons[check.reason] ?? 0) + 1;
+      continue;
+    }
+
+    eligibleInfos.push(info);
   }
 
-  if (sampledMatches < 3 || clusters.size === 0) {
-    console.log(`[riot-api] Only ${sampledMatches} matching games found for Set ${activeSetNumber}.`);
+  console.log(
+    `[riot-api] Matches loaded: ${loadedCount}/${matchList.length} (errors: ${formatStatusCounts(fetchErrorStatuses)}), eligible Set ${activeSetNumber}: ${eligibleInfos.length}, rejected: ${JSON.stringify(rejectionReasons)}.`,
+  );
+
+  if (eligibleInfos.length < 2) {
+    console.log(
+      `[riot-api] Only ${eligibleInfos.length} matching games found for Set ${activeSetNumber} — keeping static comps.`,
+    );
     return null;
   }
 
-  // 4. Convert clusters into slim Meta Comps
-  const rawComps = [...clusters.values()]
-    .filter((b) => b.placements.length >= 2)
-    .map((bucket) => {
-      const avgPlace =
-        bucket.placements.reduce((sum, p) => sum + p, 0) / bucket.placements.length;
-      const winRate =
-        (bucket.placements.filter((p) => p === 1).length / bucket.placements.length) * 100;
+  // 4. Cluster eligible top-4 boards into 15-24 Tier S/A/B comps
+  const { comps, stats } = buildCompsFromMatches(eligibleInfos, {
+    champions,
+    traits,
+    completedItems,
+    minClusterSize: 2,
+    maxComps: 24,
+  });
 
-      const topUnits = [...bucket.unitCounts.entries()]
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 8)
-        .map(([champId], idx) => {
-          const itemFreq = bucket.unitItems.get(champId) ?? new Map();
-          const topItems = [...itemFreq.entries()]
-            .sort((a, b) => b[1] - a[1])
-            .slice(0, 3)
-            .map(([id]) => id);
-          const role = idx === 0 ? 'carry' : idx === 1 ? 'tank' : 'support';
-          return {
-            championId: champId,
-            role,
-            items: topItems,
-          };
-        });
+  console.log(
+    `[riot-api] Aggregation stats: top4Boards=${stats.top4Boards}, traitMatched=${stats.matchedTraitBoards}, unitsMatched=${stats.matchedUnitsTotal}, clusters=${stats.totalClusters}, compsBuilt=${stats.compsBuilt}.`,
+  );
 
-      const primaryTraitName = traitMap.get(bucket.primaryTrait.name)?.name ?? bucket.primaryTrait.name;
-      const carryName = champMap.get(topUnits[0]?.championId)?.name ?? '';
-      const tier = avgPlace <= 3.9 ? 'S' : avgPlace <= 4.3 ? 'A' : 'B';
-
-      return {
-        id: `${bucket.primaryTrait.name.toLowerCase()}-${bucket.primaryTrait.num_units}`,
-        name: `${primaryTraitName} ${bucket.primaryTrait.num_units} — ${carryName}`,
-        tier,
-        difficulty: 'Trung bình',
-        playstyle: 'Fast 8',
-        coreTraits: [...bucket.traitCounts.entries()].slice(0, 3).map(([traitId, count]) => ({
-          traitId,
-          count,
-        })),
-        units: buildDefaultBoardPositions(topUnits),
-        notes: {
-          early: `Giữ máu đầu trận quanh khung ${primaryTraitName} và ghép sớm đồ cho ${carryName}.`,
-          mid: `Ổn định đội hình ở cấp 7–8, nâng cấp chủ lực ${carryName} lên 2★.`,
-          late: `Hoàn thiện mốc ${bucket.primaryTrait.num_units} ${primaryTraitName} và tối ưu vị trí hàng sau.`,
-        },
-        avgPlace: Number(avgPlace.toFixed(2)),
-        winRate: Number(winRate.toFixed(1)),
-      };
-    })
-    .sort((a, b) => a.avgPlace - b.avgPlace)
-    .slice(0, 12);
-
-  console.log(`[riot-api] Built ${rawComps.length} comps from ${sampledMatches} high-elo matches.`);
-  return rawComps.length > 0 ? rawComps : null;
+  return comps.length > 0 ? comps : null;
 }
