@@ -1,52 +1,466 @@
 [
-  {"id":"DA_Akali_TrueDamage19_UniqueTrait","name":"Freestyle","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Akali_TrueDamage19_UniqueTrait.png"},
-  {"id":"DA_Alistar19_UniqueTrait","name":"Đồng Quê","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Alistar19_UniqueTrait.png"},
-  {"id":"DA_Amumu19_UniqueTrait","name":"Emo","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Amumu19_UniqueTrait.png"},
-  {"id":"DA_Arcanist19","name":"Pháp Sư","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Arcanist19.png"},
-  {"id":"DA_BaronNashor19_UniqueTrait","name":"Quái Vật Solo","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_BaronNashor19_UniqueTrait.png"},
-  {"id":"DA_Bodyguard19","name":"Vệ Sĩ","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Bodyguard19.png"},
-  {"id":"DA_Choreographer19","name":"Biên Đạo","breakpoints":[2,3,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Choreographer19.png"},
-  {"id":"DA_Collab19","name":"Collab","breakpoints":[1,2],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Collab19.png"},
-  {"id":"DA_DemonVision19","name":"Rock","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_DemonVision19.png"},
-  {"id":"DA_DrMundo19_UniqueTrait","name":"Hãng Đĩa","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_DrMundo19_UniqueTrait.png"},
-  {"id":"DA_EDM19","name":"EDM","breakpoints":[2,3,4,5],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_EDM19.png"},
-  {"id":"DA_Encore19","name":"Encore","breakpoints":[2,3,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Encore19.png"},
-  {"id":"DA_Frontman19","name":"Hát Chính","breakpoints":[2,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Frontman19.png"},
-  {"id":"DA_Garen19_UniqueTrait","name":"Synthwave","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Garen19_UniqueTrait.png"},
-  {"id":"DA_GlitterBomb19","name":"Hyperpop","breakpoints":[1,2,3],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_GlitterBomb19.png"},
-  {"id":"DA_Gwen19_UniqueTrait","name":"Du Dương","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Gwen19_UniqueTrait.png"},
-  {"id":"DA_Heartsteel19","name":"Heartsteel","breakpoints":[1,3,5,7],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Heartsteel19.png"},
-  {"id":"DA_Heavenscale19","name":"Cổ Phong","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Heavenscale19.png"},
-  {"id":"DA_Hitmaker19","name":"Hitmaker","breakpoints":[2,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Hitmaker19.png"},
-  {"id":"DA_Illbeats19","name":"Illbeats","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Illbeats19.png"},
-  {"id":"DA_IonicSpark19","name":"Ionic Spark","breakpoints":[3,5,7,10],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_IonicSpark19.png"},
-  {"id":"DA_Janna19_UniqueTrait","name":"Ân Phong","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Janna19_UniqueTrait.png"},
-  {"id":"DA_Jazz19","name":"Jazz","breakpoints":[2,3,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Jazz19.png"},
-  {"id":"DA_Juggernaut19","name":"Dũng Sĩ","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Juggernaut19.png"},
-  {"id":"DA_KDA19","name":"K/DA","breakpoints":[3,5,7,10,13,15,21],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_KDA19.png"},
-  {"id":"DA_Malzahar19_UniqueTrait","name":"Nhạc Sĩ","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Malzahar19_UniqueTrait.png"},
-  {"id":"DA_Manager19","name":"Quản Lý","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Manager19.png"},
-  {"id":"DA_MissFortune19_UniqueTrait","name":"8-Bit","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_MissFortune19_UniqueTrait.png"},
-  {"id":"DA_Mosher19","name":"Đồ Tể","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Mosher19.png"},
-  {"id":"DA_MysticInstrument19","name":"Nhạc Cụ","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_MysticInstrument19.png"},
-  {"id":"DA_Nidalee19_UniqueTrait","name":"Mariachi","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Nidalee19_UniqueTrait.png"},
-  {"id":"DA_Nunu19_UniqueTrait","name":"Disco","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Nunu19_UniqueTrait.png"},
-  {"id":"DA_OceanSong19","name":"Beach Pop","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_OceanSong19.png"},
-  {"id":"DA_Pentakill19","name":"Pentakill","breakpoints":[3,5,7],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Pentakill19.png"},
-  {"id":"DA_Prodigy19","name":"Phi Thường","breakpoints":[2,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Prodigy19.png"},
-  {"id":"DA_Rakan19_UniqueTrait","name":"Boy Band","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Rakan19_UniqueTrait.png"},
-  {"id":"DA_Rell19_UniqueTrait","name":"Phối Nhịp","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Rell19_UniqueTrait.png"},
-  {"id":"DA_Renegade19","name":"Ngoại Đạo","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Renegade19.png"},
-  {"id":"DA_RnB19","name":"R&B","breakpoints":[2,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_RnB19.png"},
-  {"id":"DA_Seraphine19_IndieTrait","name":"Indie","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_IndieTrait.png"},
-  {"id":"DA_Seraphine19_RisingStarTrait","name":"Tân Binh","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_RisingStarTrait.png"},
-  {"id":"DA_Seraphine19_SuperstarTrait","name":"Siêu Sao","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_SuperstarTrait.png"},
-  {"id":"DA_Sona19_UniqueTrait","name":"Nhà Sản Xuất","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Sona19_UniqueTrait.png"},
-  {"id":"DA_Swiftstriker19","name":"Tốc Kích","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Swiftstriker19.png"},
-  {"id":"DA_Teemo19_UniqueTrait","name":"Khuấy Động","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Teemo19_UniqueTrait.png"},
-  {"id":"DA_Trickshot19","name":"Xạ Thuật Sư","breakpoints":[2,4,6],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Trickshot19.png"},
-  {"id":"DA_TrueDamage19","name":"True Damage","breakpoints":[3,5],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_TrueDamage19.png"},
-  {"id":"DA_TwistedFate19_UniqueTrait","name":"Tango","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_TwistedFate19_UniqueTrait.png"},
-  {"id":"DA_Virtuosos19","name":"Cổ Điển","breakpoints":[2,4],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Virtuosos19.png"},
-  {"id":"DA_Zeri19_UniqueTrait","name":"Goth","breakpoints":[1],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Zeri19_UniqueTrait.png"}
+  {
+    "id": "DA_Akali_TrueDamage19_UniqueTrait",
+    "name": "Freestyle",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Akali_TrueDamage19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Alistar19_UniqueTrait",
+    "name": "Đồng Quê",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Alistar19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Amumu19_UniqueTrait",
+    "name": "Emo",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Amumu19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Arcanist19",
+    "name": "Pháp Sư",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Arcanist19.png"
+  },
+  {
+    "id": "DA_BaronNashor19_UniqueTrait",
+    "name": "Quái Vật Solo",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_BaronNashor19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Bodyguard19",
+    "name": "Vệ Sĩ",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Bodyguard19.png"
+  },
+  {
+    "id": "DA_Choreographer19",
+    "name": "Biên Đạo",
+    "breakpoints": [
+      2,
+      3,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Choreographer19.png"
+  },
+  {
+    "id": "DA_Collab19",
+    "name": "Collab",
+    "breakpoints": [
+      1,
+      2
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Collab19.png"
+  },
+  {
+    "id": "DA_DemonVision19",
+    "name": "Rock",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_DemonVision19.png"
+  },
+  {
+    "id": "DA_DrMundo19_UniqueTrait",
+    "name": "Hãng Đĩa",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_DrMundo19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_EDM19",
+    "name": "EDM",
+    "breakpoints": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_EDM19.png"
+  },
+  {
+    "id": "DA_Encore19",
+    "name": "Encore",
+    "breakpoints": [
+      2,
+      3,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Encore19.png"
+  },
+  {
+    "id": "DA_Frontman19",
+    "name": "Hát Chính",
+    "breakpoints": [
+      2,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Frontman19.png"
+  },
+  {
+    "id": "DA_Garen19_UniqueTrait",
+    "name": "Synthwave",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Garen19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_GlitterBomb19",
+    "name": "Hyperpop",
+    "breakpoints": [
+      1,
+      2,
+      3
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_GlitterBomb19.png"
+  },
+  {
+    "id": "DA_Gwen19_UniqueTrait",
+    "name": "Du Dương",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Gwen19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "breakpoints": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Heartsteel19.png"
+  },
+  {
+    "id": "DA_Heavenscale19",
+    "name": "Cổ Phong",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Heavenscale19.png"
+  },
+  {
+    "id": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "breakpoints": [
+      2,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Hitmaker19.png"
+  },
+  {
+    "id": "DA_Illbeats19",
+    "name": "Illbeats",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Illbeats19.png"
+  },
+  {
+    "id": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "breakpoints": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_IonicSpark19.png"
+  },
+  {
+    "id": "DA_Janna19_UniqueTrait",
+    "name": "Ân Phong",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Janna19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Jazz19",
+    "name": "Jazz",
+    "breakpoints": [
+      2,
+      3,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Jazz19.png"
+  },
+  {
+    "id": "DA_Juggernaut19",
+    "name": "Dũng Sĩ",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Juggernaut19.png"
+  },
+  {
+    "id": "DA_KDA19",
+    "name": "K/DA",
+    "breakpoints": [
+      3,
+      5,
+      7,
+      10,
+      13,
+      15,
+      21
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_KDA19.png"
+  },
+  {
+    "id": "DA_Malzahar19_UniqueTrait",
+    "name": "Nhạc Sĩ",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Malzahar19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Manager19",
+    "name": "Quản Lý",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Manager19.png"
+  },
+  {
+    "id": "DA_MissFortune19_UniqueTrait",
+    "name": "8-Bit",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_MissFortune19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Mosher19",
+    "name": "Đồ Tể",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Mosher19.png"
+  },
+  {
+    "id": "DA_MysticInstrument19",
+    "name": "Nhạc Cụ",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_MysticInstrument19.png"
+  },
+  {
+    "id": "DA_Nidalee19_UniqueTrait",
+    "name": "Mariachi",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Nidalee19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Nunu19_UniqueTrait",
+    "name": "Disco",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Nunu19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_OceanSong19.png"
+  },
+  {
+    "id": "DA_Pentakill19",
+    "name": "Pentakill",
+    "breakpoints": [
+      3,
+      5,
+      7
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Pentakill19.png"
+  },
+  {
+    "id": "DA_Prodigy19",
+    "name": "Phi Thường",
+    "breakpoints": [
+      2,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Prodigy19.png"
+  },
+  {
+    "id": "DA_Rakan19_UniqueTrait",
+    "name": "Boy Band",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Rakan19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Rell19_UniqueTrait",
+    "name": "Phối Nhịp",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Rell19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Renegade19",
+    "name": "Ngoại Đạo",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Renegade19.png"
+  },
+  {
+    "id": "DA_RnB19",
+    "name": "R&B",
+    "breakpoints": [
+      2,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_RnB19.png"
+  },
+  {
+    "id": "DA_Seraphine19_IndieTrait",
+    "name": "Indie",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_IndieTrait.png"
+  },
+  {
+    "id": "DA_Seraphine19_RisingStarTrait",
+    "name": "Tân Binh",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_RisingStarTrait.png"
+  },
+  {
+    "id": "DA_Seraphine19_SuperstarTrait",
+    "name": "Siêu Sao",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_SuperstarTrait.png"
+  },
+  {
+    "id": "DA_Sona19_UniqueTrait",
+    "name": "Nhà Sản Xuất",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Sona19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Swiftstriker19",
+    "name": "Tốc Kích",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Swiftstriker19.png"
+  },
+  {
+    "id": "DA_Teemo19_UniqueTrait",
+    "name": "Khuấy Động",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Teemo19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Trickshot19",
+    "name": "Xạ Thuật Sư",
+    "breakpoints": [
+      2,
+      4,
+      6
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Trickshot19.png"
+  },
+  {
+    "id": "DA_TrueDamage19",
+    "name": "True Damage",
+    "breakpoints": [
+      3,
+      5
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_TrueDamage19.png"
+  },
+  {
+    "id": "DA_TwistedFate19_UniqueTrait",
+    "name": "Tango",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_TwistedFate19_UniqueTrait.png"
+  },
+  {
+    "id": "DA_Virtuosos19",
+    "name": "Cổ Điển",
+    "breakpoints": [
+      2,
+      4
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Virtuosos19.png"
+  },
+  {
+    "id": "DA_Zeri19_UniqueTrait",
+    "name": "Goth",
+    "breakpoints": [
+      1
+    ],
+    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Zeri19_UniqueTrait.png"
+  }
 ]

@@ -6,19 +6,112 @@
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "coreTraits": [
-      { "traitId": "DA_Pentakill19", "count": 7 },
-      { "traitId": "DA_Choreographer19", "count": 2 },
-      { "traitId": "DA_Juggernaut19", "count": 2 }
+      {
+        "traitId": "DA_Pentakill19",
+        "count": 7
+      },
+      {
+        "traitId": "DA_Choreographer19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Juggernaut19",
+        "count": 2
+      }
     ],
     "units": [
-      { "championId": "DA_Mordekaiser19", "role": "carry", "starLevel": 2, "items": ["DA_Bloodthirster", "DA_TitansResolve", "DA_Crownguard"], "pos": [0, 3] },
-      { "championId": "DA_Yorick19", "role": "tank", "starLevel": 2, "items": ["DA_WarmogsArmor", "DA_GargoyleStoneplate", "DA_IonicSpark"], "pos": [0, 4] },
-      { "championId": "DA_Thresh19", "role": "tank", "items": ["DA_SunfireCape", "DA_SpiritVisage"], "pos": [0, 2] },
-      { "championId": "DA_Olaf19", "role": "support", "items": [], "pos": [0, 1] },
-      { "championId": "DA_Gnar19", "role": "support", "items": [], "pos": [0, 5] },
-      { "championId": "DA_Viego19", "role": "support", "items": ["DA_ThiefsGloves"], "pos": [1, 4] },
-      { "championId": "DA_Kayle19", "role": "support", "items": [], "pos": [3, 0] },
-      { "championId": "DA_Karthus19", "role": "carry", "starLevel": 2, "items": ["DA_SpearOfShojin", "DA_JeweledGauntlet", "DA_VoidStaff"], "pos": [3, 6] }
+      {
+        "championId": "DA_Mordekaiser19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_TitansResolve",
+          "DA_Crownguard"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Yorick19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate",
+          "DA_IonicSpark"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Thresh19",
+        "role": "tank",
+        "items": [
+          "DA_SunfireCape",
+          "DA_SpiritVisage"
+        ],
+        "pos": [
+          0,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Olaf19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Gnar19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Viego19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          1,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Kayle19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Karthus19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_JeweledGauntlet",
+          "DA_VoidStaff"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      }
     ],
     "notes": {
       "early": "Giữ máu bằng 3 Pentakill (Olaf, Gnar, Karthus) + 2 Dũng Sĩ. Ghép sớm Huyết Kiếm hoặc Quyền Năng cho Olaf/Viego cầm hộ.",
@@ -35,19 +128,112 @@
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "coreTraits": [
-      { "traitId": "DA_KDA19", "count": 7 },
-      { "traitId": "DA_Bodyguard19", "count": 2 },
-      { "traitId": "DA_Renegade19", "count": 2 }
+      {
+        "traitId": "DA_KDA19",
+        "count": 7
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Renegade19",
+        "count": 2
+      }
     ],
     "units": [
-      { "championId": "DA_Leona19", "role": "tank", "starLevel": 2, "items": ["DA_WarmogsArmor", "DA_GargoyleStoneplate", "DA_IonicSpark"], "pos": [0, 3] },
-      { "championId": "DA_Gragas19", "role": "tank", "items": ["DA_SpiritVisage", "DA_SunfireCape"], "pos": [0, 4] },
-      { "championId": "DA_Neeko19", "role": "support", "items": [], "pos": [0, 2] },
-      { "championId": "DA_Lillia19", "role": "support", "items": [], "pos": [0, 5] },
-      { "championId": "DA_Evelynn19", "role": "support", "items": [], "pos": [1, 1] },
-      { "championId": "DA_Kaisa19", "role": "support", "items": ["DA_RedBuff"], "pos": [3, 0] },
-      { "championId": "DA_19_Ahri", "role": "carry", "starLevel": 2, "items": ["DA_BlueBuff", "DA_JeweledGauntlet", "DA_NashorsTooth"], "pos": [3, 6] },
-      { "championId": "DA_AkaliKDA19", "role": "carry", "starLevel": 2, "items": ["DA_InfinityEdge", "DA_HandOfJustice", "DA_EdgeOfNight"], "pos": [2, 5] }
+      {
+        "championId": "DA_Leona19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate",
+          "DA_IonicSpark"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Gragas19",
+        "role": "tank",
+        "items": [
+          "DA_SpiritVisage",
+          "DA_SunfireCape"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Neeko19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Lillia19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Evelynn19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          1,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Kaisa19",
+        "role": "support",
+        "items": [
+          "DA_RedBuff"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_19_Ahri",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_BlueBuff",
+          "DA_JeweledGauntlet",
+          "DA_NashorsTooth"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_AkaliKDA19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_HandOfJustice",
+          "DA_EdgeOfNight"
+        ],
+        "pos": [
+          2,
+          5
+        ]
+      }
     ],
     "notes": {
       "early": "Tích sao các tướng K/DA giá rẻ (Lillia, Neeko, Gragas) sớm vì K/DA Mùa 19 tính theo tổng số sao trên sân.",
@@ -64,19 +250,113 @@
     "difficulty": "Khó",
     "playstyle": "Fast 8",
     "coreTraits": [
-      { "traitId": "DA_IonicSpark19", "count": 7 },
-      { "traitId": "DA_Arcanist19", "count": 2 },
-      { "traitId": "DA_Juggernaut19", "count": 2 }
+      {
+        "traitId": "DA_IonicSpark19",
+        "count": 7
+      },
+      {
+        "traitId": "DA_Arcanist19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Juggernaut19",
+        "count": 2
+      }
     ],
     "units": [
-      { "championId": "DA_Shyvana19", "role": "tank", "starLevel": 2, "items": ["DA_WarmogsArmor", "DA_BrambleVest", "DA_DragonsClaw"], "pos": [0, 3] },
-      { "championId": "DA_Tibbers19", "role": "tank", "starLevel": 2, "items": ["DA_Evenshroud", "DA_SunfireCape"], "pos": [0, 4] },
-      { "championId": "DA_Briar19", "role": "support", "items": [], "pos": [0, 2] },
-      { "championId": "DA_Gwen19", "role": "carry", "starLevel": 2, "items": ["DA_JeweledGauntlet", "DA_HandOfJustice", "DA_RabadonsDeathcap"], "pos": [1, 5] },
-      { "championId": "DA_Annie19", "role": "support", "items": [], "pos": [3, 0] },
-      { "championId": "DA_Lux19", "role": "support", "items": [], "pos": [3, 1] },
-      { "championId": "DA_Aurora19", "role": "support", "items": ["DA_Morellonomicon"], "pos": [3, 2] },
-      { "championId": "DA_Jinx19", "role": "carry", "starLevel": 2, "items": ["DA_GuinsoosRageblade", "DA_InfinityEdge", "DA_LastWhisper"], "pos": [3, 6] }
+      {
+        "championId": "DA_Shyvana19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_BrambleVest",
+          "DA_DragonsClaw"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Tibbers19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_Evenshroud",
+          "DA_SunfireCape"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Briar19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Gwen19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_HandOfJustice",
+          "DA_RabadonsDeathcap"
+        ],
+        "pos": [
+          1,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Annie19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Lux19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Aurora19",
+        "role": "support",
+        "items": [
+          "DA_Morellonomicon"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Jinx19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      }
     ],
     "notes": {
       "early": "Kích 3–5 Ionic Spark sớm để nhận quà fan (hồi máu & bùa chỉ số) mỗi vài giây, giữ chuỗi thắng rất khỏe.",
@@ -93,18 +373,104 @@
     "difficulty": "Dễ",
     "playstyle": "Tempo",
     "coreTraits": [
-      { "traitId": "DA_Juggernaut19", "count": 4 },
-      { "traitId": "DA_Swiftstriker19", "count": 2 },
-      { "traitId": "DA_OceanSong19", "count": 2 }
+      {
+        "traitId": "DA_Juggernaut19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Swiftstriker19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_OceanSong19",
+        "count": 2
+      }
     ],
     "units": [
-      { "championId": "DA_Braum19", "role": "tank", "starLevel": 2, "items": ["DA_GargoyleStoneplate", "DA_WarmogsArmor", "DA_Evenshroud"], "pos": [0, 3] },
-      { "championId": "DA_Zac19", "role": "tank", "starLevel": 2, "items": ["DA_SunfireCape", "DA_SpiritVisage"], "pos": [0, 4] },
-      { "championId": "DA_Yorick19", "role": "tank", "items": ["DA_SteadfastHeart"], "pos": [0, 2] },
-      { "championId": "DA_Olaf19", "role": "support", "items": [], "pos": [0, 5] },
-      { "championId": "DA_Sett19", "role": "support", "items": [], "pos": [0, 1] },
-      { "championId": "DA_Vayne19", "role": "carry", "starLevel": 2, "items": ["DA_KrakensFury", "DA_InfinityEdge", "DA_StrikersFlail"], "pos": [3, 5] },
-      { "championId": "DA_Ashe19", "role": "carry", "starLevel": 3, "items": ["DA_GuinsoosRageblade", "DA_KrakensFury", "DA_LastWhisper"], "pos": [3, 6] }
+      {
+        "championId": "DA_Braum19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor",
+          "DA_Evenshroud"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Zac19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SunfireCape",
+          "DA_SpiritVisage"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Yorick19",
+        "role": "tank",
+        "items": [
+          "DA_SteadfastHeart"
+        ],
+        "pos": [
+          0,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Olaf19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Sett19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          0,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Vayne19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_KrakensFury",
+          "DA_InfinityEdge",
+          "DA_StrikersFlail"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Ashe19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_KrakensFury",
+          "DA_LastWhisper"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      }
     ],
     "notes": {
       "early": "Đội hình cực dễ chơi để giữ top 4: ghép Cuồng Đao + Thịnh Nộ Thủy Quái sớm cho Ashe, tuyến trước kẹp 4 Dũng Sĩ siêu trâu.",
@@ -121,18 +487,104 @@
     "difficulty": "Dễ",
     "playstyle": "Reroll",
     "coreTraits": [
-      { "traitId": "DA_TrueDamage19", "count": 5 },
-      { "traitId": "DA_Renegade19", "count": 2 },
-      { "traitId": "DA_Bodyguard19", "count": 2 }
+      {
+        "traitId": "DA_TrueDamage19",
+        "count": 5
+      },
+      {
+        "traitId": "DA_Renegade19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      }
     ],
     "units": [
-      { "championId": "DA_Ekko19", "role": "tank", "starLevel": 3, "items": ["DA_WarmogsArmor", "DA_GargoyleStoneplate", "DA_ProtectorsVow"], "pos": [0, 3] },
-      { "championId": "DA_Kennen19", "role": "tank", "items": ["DA_SunfireCape"], "pos": [0, 2] },
-      { "championId": "DA_Yasuo19", "role": "support", "items": ["DA_ThiefsGloves"], "pos": [0, 4] },
-      { "championId": "DA_Qiyana19", "role": "carry", "starLevel": 3, "items": ["DA_Bloodthirster", "DA_InfinityEdge", "DA_EdgeOfNight"], "pos": [1, 5] },
-      { "championId": "DA_Viego19", "role": "support", "items": [], "pos": [1, 2] },
-      { "championId": "DA_Senna19", "role": "support", "items": ["DA_SpearOfShojin"], "pos": [3, 0] },
-      { "championId": "DA_Akali_TrueDamage19", "role": "carry", "starLevel": 2, "items": ["DA_HandOfJustice", "DA_TitansResolve", "DA_SteraksGage"], "pos": [1, 6] }
+      {
+        "championId": "DA_Ekko19",
+        "role": "tank",
+        "starLevel": 3,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate",
+          "DA_ProtectorsVow"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Kennen19",
+        "role": "tank",
+        "items": [
+          "DA_SunfireCape"
+        ],
+        "pos": [
+          0,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Yasuo19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Qiyana19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_InfinityEdge",
+          "DA_EdgeOfNight"
+        ],
+        "pos": [
+          1,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Viego19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          1,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Senna19",
+        "role": "support",
+        "items": [
+          "DA_SpearOfShojin"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Akali_TrueDamage19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_HandOfJustice",
+          "DA_TitansResolve",
+          "DA_SteraksGage"
+        ],
+        "pos": [
+          1,
+          6
+        ]
+      }
     ],
     "notes": {
       "early": "Chốt bài khi ra nhiều Qiyana và mảnh Kiếm/Găng/Giáp sớm. Chọn mặt đĩa A-Side khi đánh chuỗi thắng để lấy Bling.",
@@ -140,7 +592,7 @@
       "late": "Đẩy cấp 8 mở khóa Akali True Damage (Freestyle) làm nguồn sát thương thứ hai, xếp Qiyana cùng phía chủ lực địch."
     },
     "avgPlace": 4.08,
-    "winRate": 14.0
+    "winRate": 14
   },
   {
     "id": "heartsteel-aphelios-yone",
@@ -149,18 +601,103 @@
     "difficulty": "Khó",
     "playstyle": "Fast 8",
     "coreTraits": [
-      { "traitId": "DA_Heartsteel19", "count": 7 },
-      { "traitId": "DA_Mosher19", "count": 2 },
-      { "traitId": "DA_Bodyguard19", "count": 2 }
+      {
+        "traitId": "DA_Heartsteel19",
+        "count": 7
+      },
+      {
+        "traitId": "DA_Mosher19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      }
     ],
     "units": [
-      { "championId": "DA_KSante19", "role": "tank", "starLevel": 2, "items": ["DA_WarmogsArmor", "DA_GargoyleStoneplate", "DA_DragonsClaw"], "pos": [0, 3] },
-      { "championId": "DA_Sett19", "role": "tank", "items": ["DA_Evenshroud"], "pos": [0, 4] },
-      { "championId": "DA_Yone19", "role": "carry", "starLevel": 2, "items": ["DA_Bloodthirster", "DA_TitansResolve", "DA_Quicksilver"], "pos": [0, 5] },
-      { "championId": "DA_Kayn19", "role": "support", "items": [], "pos": [1, 2] },
-      { "championId": "DA_Ezreal19", "role": "support", "items": [], "pos": [3, 0] },
-      { "championId": "DA_Alune19", "role": "support", "items": ["DA_Morellonomicon", "DA_SpearOfShojin"], "pos": [3, 2] },
-      { "championId": "DA_Aphelios19", "role": "carry", "starLevel": 2, "items": ["DA_GuinsoosRageblade", "DA_InfinityEdge", "DA_GiantSlayer"], "pos": [3, 6] }
+      {
+        "championId": "DA_KSante19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate",
+          "DA_DragonsClaw"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Sett19",
+        "role": "tank",
+        "items": [
+          "DA_Evenshroud"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Yone19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_TitansResolve",
+          "DA_Quicksilver"
+        ],
+        "pos": [
+          0,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Kayn19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          1,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Ezreal19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Alune19",
+        "role": "support",
+        "items": [
+          "DA_Morellonomicon",
+          "DA_SpearOfShojin"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Aphelios19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_GiantSlayer"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      }
     ],
     "notes": {
       "early": "Kích 3 Heartsteel ngay từ vòng 2, chọn Bias hợp lý để tích điểm thưởng tài nguyên sớm.",
@@ -177,17 +714,102 @@
     "difficulty": "Dễ",
     "playstyle": "Tempo",
     "coreTraits": [
-      { "traitId": "DA_Trickshot19", "count": 4 },
-      { "traitId": "DA_Bodyguard19", "count": 4 }
+      {
+        "traitId": "DA_Trickshot19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 4
+      }
     ],
     "units": [
-      { "championId": "DA_Leona19", "role": "tank", "starLevel": 2, "items": ["DA_WarmogsArmor", "DA_BrambleVest", "DA_SpiritVisage"], "pos": [0, 3] },
-      { "championId": "DA_Braum19", "role": "tank", "starLevel": 2, "items": ["DA_GargoyleStoneplate", "DA_Evenshroud"], "pos": [0, 4] },
-      { "championId": "DA_Thresh19", "role": "tank", "items": ["DA_SunfireCape"], "pos": [0, 2] },
-      { "championId": "DA_Senna19", "role": "support", "items": [], "pos": [3, 0] },
-      { "championId": "DA_Vayne19", "role": "support", "items": ["DA_LastWhisper"], "pos": [3, 1] },
-      { "championId": "DA_Draven19", "role": "carry", "starLevel": 3, "items": ["DA_InfinityEdge", "DA_Deathblade", "DA_StrikersFlail"], "pos": [3, 5] },
-      { "championId": "DA_Kaisa19", "role": "carry", "starLevel": 3, "items": ["DA_SpearOfShojin", "DA_InfinityEdge", "DA_RedBuff"], "pos": [3, 6] }
+      {
+        "championId": "DA_Leona19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_BrambleVest",
+          "DA_SpiritVisage"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Braum19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Evenshroud"
+        ],
+        "pos": [
+          0,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Thresh19",
+        "role": "tank",
+        "items": [
+          "DA_SunfireCape"
+        ],
+        "pos": [
+          0,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Senna19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Vayne19",
+        "role": "support",
+        "items": [
+          "DA_LastWhisper"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Draven19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_Deathblade",
+          "DA_StrikersFlail"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Kaisa19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_InfinityEdge",
+          "DA_RedBuff"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      }
     ],
     "notes": {
       "early": "Đánh thẳng 2 Xạ Thuật Sư + 2 Vệ Sĩ giữ chuỗi thắng đầu trận, ghép sớm Vô Cực Kiếm và Shojin.",

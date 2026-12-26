@@ -1,50 +1,566 @@
 {
   "components": [
-    {"id":"DA_Component_BFSword","name":"Kiếm B.F.","shortName":"Kiếm","stat":"+10% SMCK","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_BFSword.png"},
-    {"id":"DA_Component_RecurveBow","name":"Cung Gỗ","shortName":"Cung","stat":"+10% Tốc đánh","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_RecurveBow.png"},
-    {"id":"DA_Component_NeedlesslyLargeRod","name":"Gậy Quá Khổ","shortName":"Gậy","stat":"+10 SMPT","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_NeedlesslyLargeRod.png"},
-    {"id":"DA_Component_TearOfTheGoddess","name":"Nước Mắt Nữ Thần","shortName":"Nước Mắt","stat":"+15 Năng lượng","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_TearOfTheGoddess.png"},
-    {"id":"DA_Component_ChainVest","name":"Giáp Lưới","shortName":"Giáp","stat":"+20 Giáp","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_ChainVest.png"},
-    {"id":"DA_Component_NegatronCloak","name":"Áo Choàng Bạc","shortName":"Váy","stat":"+20 Kháng phép","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_NegatronCloak.png"},
-    {"id":"DA_Component_GiantsBelt","name":"Đai Khổng Lồ","shortName":"Đai","stat":"+150 Máu","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_GiantsBelt.png"},
-    {"id":"DA_Component_SparringGloves","name":"Găng Đấu Tập","shortName":"Găng","stat":"+20% Chí mạng","icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_SparringGloves.png"}
+    {
+      "id": "DA_Component_BFSword",
+      "name": "Kiếm B.F.",
+      "shortName": "Kiếm",
+      "stat": "+10% SMCK",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_BFSword.png"
+    },
+    {
+      "id": "DA_Component_RecurveBow",
+      "name": "Cung Gỗ",
+      "shortName": "Cung",
+      "stat": "+10% Tốc đánh",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_RecurveBow.png"
+    },
+    {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "Gậy Quá Khổ",
+      "shortName": "Gậy",
+      "stat": "+10 SMPT",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_NeedlesslyLargeRod.png"
+    },
+    {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "Nước Mắt Nữ Thần",
+      "shortName": "Nước Mắt",
+      "stat": "+15 Năng lượng",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_TearOfTheGoddess.png"
+    },
+    {
+      "id": "DA_Component_ChainVest",
+      "name": "Giáp Lưới",
+      "shortName": "Giáp",
+      "stat": "+20 Giáp",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_ChainVest.png"
+    },
+    {
+      "id": "DA_Component_NegatronCloak",
+      "name": "Áo Choàng Bạc",
+      "shortName": "Váy",
+      "stat": "+20 Kháng phép",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_NegatronCloak.png"
+    },
+    {
+      "id": "DA_Component_GiantsBelt",
+      "name": "Đai Khổng Lồ",
+      "shortName": "Đai",
+      "stat": "+150 Máu",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_GiantsBelt.png"
+    },
+    {
+      "id": "DA_Component_SparringGloves",
+      "name": "Găng Đấu Tập",
+      "shortName": "Găng",
+      "stat": "+20% Chí mạng",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Component_SparringGloves.png"
+    }
   ],
   "completed": [
-    {"id":"DA_Deathblade","name":"Kiếm Tử Thần","recipe":["DA_Component_BFSword","DA_Component_BFSword"],"summary":"Tăng mạnh SMCK và Khuếch đại sát thương.","tags":["STVL","Carry"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Deathblade.png"},
-    {"id":"DA_GiantSlayer","name":"Diệt Khổng Lồ","recipe":["DA_Component_BFSword","DA_Component_RecurveBow"],"summary":"Gây thêm sát thương lên mục tiêu nhiều máu (>1750 Máu).","tags":["STVL","Chống Tank"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer.png"},
-    {"id":"DA_HextechGunblade","name":"Kiếm Súng Hextech","recipe":["DA_Component_BFSword","DA_Component_NeedlesslyLargeRod"],"summary":"Hút máu toàn phần và hồi máu cho đồng minh thấp máu nhất.","tags":["Hồi phục","SMPT"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunblade.png"},
-    {"id":"DA_SpearOfShojin","name":"Ngọn Giáo Shojin","recipe":["DA_Component_BFSword","DA_Component_TearOfTheGoddess"],"summary":"Đòn đánh hồi thêm Năng lượng giúp tung chiêu liên tục.","tags":["Năng lượng","Đa dụng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojin.png"},
-    {"id":"DA_EdgeOfNight","name":"Áo Choàng Bóng Tối","recipe":["DA_Component_BFSword","DA_Component_ChainVest"],"summary":"Ở 60% máu tàng hình thoáng chốc, giải hiệu ứng bất lợi và tăng tốc đánh.","tags":["Đấu sĩ","Sinh tồn"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNight.png"},
-    {"id":"DA_Bloodthirster","name":"Huyết Kiếm","recipe":["DA_Component_BFSword","DA_Component_NegatronCloak"],"summary":"Hút máu toàn phần và tạo lá chắn 25% máu tối đa khi dưới 40% máu.","tags":["Đấu sĩ","Hồi phục"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Bloodthirster.png"},
-    {"id":"DA_SteraksGage","name":"Móng Vuốt Sterak","recipe":["DA_Component_BFSword","DA_Component_GiantsBelt"],"summary":"Ở 60% máu nhận lá chắn lớn và tăng mạnh SMCK đến hết giao tranh.","tags":["Đấu sĩ","STVL"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGage.png"},
-    {"id":"DA_InfinityEdge","name":"Vô Cực Kiếm","recipe":["DA_Component_BFSword","DA_Component_SparringGloves"],"summary":"Kỹ năng có thể chí mạng. Tăng mạnh SMCK & Tỉ lệ chí mạng.","tags":["STVL","Chí mạng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdge.png"},
-    {"id":"DA_RedBuff","name":"Bùa Đỏ","recipe":["DA_Component_RecurveBow","DA_Component_RecurveBow"],"summary":"Tăng tốc đánh lớn, gây Thiêu đốt và Vết thương sâu khi tấn công.","tags":["Tốc đánh","Giảm hồi máu"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuff.png"},
-    {"id":"DA_GuinsoosRageblade","name":"Cuồng Đao Guinsoo","recipe":["DA_Component_RecurveBow","DA_Component_NeedlesslyLargeRod"],"summary":"Tăng tốc đánh cộng dồn theo thời gian giao tranh không giới hạn.","tags":["Tốc đánh","Carry"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRageblade.png"},
-    {"id":"DA_VoidStaff","name":"Trượng Hư Vô","recipe":["DA_Component_RecurveBow","DA_Component_TearOfTheGoddess"],"summary":"Đòn đánh và kỹ năng giảm 30% Kháng phép mục tiêu, tăng SMPT & Năng lượng.","tags":["Giảm KP","SMPT"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaff.png"},
-    {"id":"DA_TitansResolve","name":"Quyền Năng Khổng Lồ","recipe":["DA_Component_RecurveBow","DA_Component_ChainVest"],"summary":"Tích cộng dồn SMCK/SMPT khi đánh hoặc trúng đòn; tối đa tăng Giáp, KP & kháng CC.","tags":["Đấu sĩ","Tank"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve.png"},
-    {"id":"DA_KrakensFury","name":"Thịnh Nộ Thủy Quái","recipe":["DA_Component_RecurveBow","DA_Component_NegatronCloak"],"summary":"Mỗi đòn đánh cộng dồn thêm SMCK vĩnh viễn đến hết giao tranh.","tags":["STVL","Tốc đánh"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury.png"},
-    {"id":"DA_NashorsTooth","name":"Nanh Nashor","recipe":["DA_Component_RecurveBow","DA_Component_GiantsBelt"],"summary":"Sau khi tung chiêu tăng mạnh tốc đánh và SMPT trong 5 giây.","tags":["SMPT","Tốc đánh"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsTooth.png"},
-    {"id":"DA_LastWhisper","name":"Cung Xanh","recipe":["DA_Component_RecurveBow","DA_Component_SparringGloves"],"summary":"Sát thương vật lý làm Giảm 30% Giáp mục tiêu trong 3 giây.","tags":["STVL","Xuyên giáp"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisper.png"},
-    {"id":"DA_RabadonsDeathcap","name":"Mũ Phù Thủy Rabadon","recipe":["DA_Component_NeedlesslyLargeRod","DA_Component_NeedlesslyLargeRod"],"summary":"Tăng lượng SMPT khổng lồ và thêm Khuếch đại sát thương.","tags":["SMPT","Carry"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap.png"},
-    {"id":"DA_ArchangelsStaff","name":"Quyền Trượng Thiên Thần","recipe":["DA_Component_NeedlesslyLargeRod","DA_Component_TearOfTheGoddess"],"summary":"Mỗi 5 giây giao tranh nhận thêm cộng dồn SMPT lớn.","tags":["SMPT","Đánh dài"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaff.png"},
-    {"id":"DA_Crownguard","name":"Vương Miện Hoàng Gia","recipe":["DA_Component_NeedlesslyLargeRod","DA_Component_ChainVest"],"summary":"Đầu giao tranh tạo lá chắn 25% máu tối đa; khi vỡ lá chắn tăng mạnh SMPT.","tags":["Tank","SMPT"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Crownguard.png"},
-    {"id":"DA_IonicSpark","name":"Nỏ Sét","recipe":["DA_Component_NeedlesslyLargeRod","DA_Component_NegatronCloak"],"summary":"Giảm 30% Kháng phép kẻ địch trong 2 ô và giật sét khi chúng tung chiêu.","tags":["Tank","Giảm KP"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSpark.png"},
-    {"id":"DA_Morellonomicon","name":"Quỷ Thư Morello","recipe":["DA_Component_NeedlesslyLargeRod","DA_Component_GiantsBelt"],"summary":"Đòn đánh và kỹ năng gây Thiêu đốt và Giảm hồi máu 33% trong 10 giây.","tags":["SMPT","Giảm hồi máu"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Morellonomicon.png"},
-    {"id":"DA_JeweledGauntlet","name":"Găng Bảo Thạch","recipe":["DA_Component_NeedlesslyLargeRod","DA_Component_SparringGloves"],"summary":"Kỹ năng phép có thể chí mạng. Tăng SMPT & Tỉ lệ chí mạng.","tags":["SMPT","Chí mạng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntlet.png"},
-    {"id":"DA_BlueBuff","name":"Bùa Xanh","recipe":["DA_Component_TearOfTheGoddess","DA_Component_TearOfTheGoddess"],"summary":"Hồi năng lượng nhanh, giảm năng lượng tối đa và tăng sát thương sau khi hạ gục.","tags":["Năng lượng","SMPT"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuff.png"},
-    {"id":"DA_ProtectorsVow","name":"Lời Thề Hộ Vệ","recipe":["DA_Component_TearOfTheGoddess","DA_Component_ChainVest"],"summary":"Ở 40% máu nhận lá chắn lớn cùng Giáp & Kháng phép đến hết trận.","tags":["Tank","Năng lượng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVow.png"},
-    {"id":"DA_AdaptiveHelm","name":"Mũ Thích Nghi","recipe":["DA_Component_TearOfTheGoddess","DA_Component_NegatronCloak"],"summary":"Hàng trước tăng Giáp/KP & hồi năng lượng; hàng sau tăng SMPT & năng lượng.","tags":["Đa dụng","Năng lượng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm.png"},
-    {"id":"DA_SpiritVisage","name":"Giáp Tâm Linh","recipe":["DA_Component_TearOfTheGoddess","DA_Component_GiantsBelt"],"summary":"Hồi máu đã mất liên tục theo giây và tăng Chống chịu cho tướng tuyến trước.","tags":["Tank","Hồi phục"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage.png"},
-    {"id":"DA_HandOfJustice","name":"Bàn Tay Công Lý","recipe":["DA_Component_TearOfTheGoddess","DA_Component_SparringGloves"],"summary":"Tăng SMCK/SMPT và hút máu toàn phần, nhân đôi hiệu ứng theo máu hiện tại.","tags":["Đấu sĩ","Chí mạng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJustice.png"},
-    {"id":"DA_BrambleVest","name":"Áo Choàng Gai","recipe":["DA_Component_ChainVest","DA_Component_ChainVest"],"summary":"Giảm sát thương đòn đánh, cộng thêm máu tối đa và phản sát thương phép xung quanh.","tags":["Tank","Chống STVL"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVest.png"},
-    {"id":"DA_GargoyleStoneplate","name":"Thú Tượng Thạch Giáp","recipe":["DA_Component_ChainVest","DA_Component_NegatronCloak"],"summary":"Càng nhiều kẻ địch nhắm vào càng nhận nhiều Giáp và Kháng phép.","tags":["Tank","Solo Tank"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate.png"},
-    {"id":"DA_SunfireCape","name":"Áo Choàng Lửa","recipe":["DA_Component_ChainVest","DA_Component_GiantsBelt"],"summary":"Mỗi 2 giây thiêu đốt kẻ địch trong 2 ô và gây Giảm hồi máu 33%.","tags":["Tank","Giảm hồi máu"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape.png"},
-    {"id":"DA_SteadfastHeart","name":"Trái Tim Kiên Định","recipe":["DA_Component_ChainVest","DA_Component_SparringGloves"],"summary":"Giảm sát thương nhận vào, tăng mạnh độ chống chịu khi trên 50% máu.","tags":["Tank","Chống chịu"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeart.png"},
-    {"id":"DA_DragonsClaw","name":"Vuốt Rồng","recipe":["DA_Component_NegatronCloak","DA_Component_NegatronCloak"],"summary":"Tăng Kháng phép cao, +9% máu tối đa và hồi máu định kỳ mỗi 2 giây.","tags":["Tank","Chống phép"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClaw.png"},
-    {"id":"DA_Evenshroud","name":"Giáp Vai Nguyệt Thần","recipe":["DA_Component_NegatronCloak","DA_Component_GiantsBelt"],"summary":"Giảm 30% Giáp kẻ địch trong 2 ô; đầu giao tranh nhận thêm Giáp & Kháng phép.","tags":["Tank","Xuyên giáp"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Evenshroud.png"},
-    {"id":"DA_Quicksilver","name":"Áo Choàng Thủy Ngân","recipe":["DA_Component_NegatronCloak","DA_Component_SparringGloves"],"summary":"Miễn nhiễm khống chế 18 giây đầu và tăng tốc đánh định kỳ.","tags":["Đấu sĩ","Kháng CC"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Quicksilver.png"},
-    {"id":"DA_WarmogsArmor","name":"Giáp Máu Warmog","recipe":["DA_Component_GiantsBelt","DA_Component_GiantsBelt"],"summary":"Cộng lượng Máu khổng lồ và tăng % Máu tối đa.","tags":["Tank","Máu"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmor.png"},
-    {"id":"DA_StrikersFlail","name":"Chùy Đoản Côn","recipe":["DA_Component_GiantsBelt","DA_Component_SparringGloves"],"summary":"Gây Chí mạng tăng Khuếch đại sát thương cộng dồn cực mạnh.","tags":["STVL","Chí mạng"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlail.png"},
-    {"id":"DA_ThiefsGloves","name":"Găng Đạo Tặc","recipe":["DA_Component_SparringGloves","DA_Component_SparringGloves"],"summary":"Mỗi vòng đấu trang bị ngẫu nhiên 2 món đồ hoàn chỉnh phù hợp.","tags":["Đa dụng","Tướng phụ"],"icon":"https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGloves.png"}
+    {
+      "id": "DA_Deathblade",
+      "name": "Kiếm Tử Thần",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_BFSword"
+      ],
+      "summary": "Tăng mạnh SMCK và Khuếch đại sát thương.",
+      "tags": [
+        "STVL",
+        "Carry"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Deathblade.png"
+    },
+    {
+      "id": "DA_GiantSlayer",
+      "name": "Diệt Khổng Lồ",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_RecurveBow"
+      ],
+      "summary": "Gây thêm sát thương lên mục tiêu nhiều máu (>1750 Máu).",
+      "tags": [
+        "STVL",
+        "Chống Tank"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer.png"
+    },
+    {
+      "id": "DA_HextechGunblade",
+      "name": "Kiếm Súng Hextech",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "summary": "Hút máu toàn phần và hồi máu cho đồng minh thấp máu nhất.",
+      "tags": [
+        "Hồi phục",
+        "SMPT"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunblade.png"
+    },
+    {
+      "id": "DA_SpearOfShojin",
+      "name": "Ngọn Giáo Shojin",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "summary": "Đòn đánh hồi thêm Năng lượng giúp tung chiêu liên tục.",
+      "tags": [
+        "Năng lượng",
+        "Đa dụng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojin.png"
+    },
+    {
+      "id": "DA_EdgeOfNight",
+      "name": "Áo Choàng Bóng Tối",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_ChainVest"
+      ],
+      "summary": "Ở 60% máu tàng hình thoáng chốc, giải hiệu ứng bất lợi và tăng tốc đánh.",
+      "tags": [
+        "Đấu sĩ",
+        "Sinh tồn"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNight.png"
+    },
+    {
+      "id": "DA_Bloodthirster",
+      "name": "Huyết Kiếm",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_NegatronCloak"
+      ],
+      "summary": "Hút máu toàn phần và tạo lá chắn 25% máu tối đa khi dưới 40% máu.",
+      "tags": [
+        "Đấu sĩ",
+        "Hồi phục"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Bloodthirster.png"
+    },
+    {
+      "id": "DA_SteraksGage",
+      "name": "Móng Vuốt Sterak",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Ở 60% máu nhận lá chắn lớn và tăng mạnh SMCK đến hết giao tranh.",
+      "tags": [
+        "Đấu sĩ",
+        "STVL"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGage.png"
+    },
+    {
+      "id": "DA_InfinityEdge",
+      "name": "Vô Cực Kiếm",
+      "recipe": [
+        "DA_Component_BFSword",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Kỹ năng có thể chí mạng. Tăng mạnh SMCK & Tỉ lệ chí mạng.",
+      "tags": [
+        "STVL",
+        "Chí mạng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdge.png"
+    },
+    {
+      "id": "DA_RedBuff",
+      "name": "Bùa Đỏ",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_RecurveBow"
+      ],
+      "summary": "Tăng tốc đánh lớn, gây Thiêu đốt và Vết thương sâu khi tấn công.",
+      "tags": [
+        "Tốc đánh",
+        "Giảm hồi máu"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuff.png"
+    },
+    {
+      "id": "DA_GuinsoosRageblade",
+      "name": "Cuồng Đao Guinsoo",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "summary": "Tăng tốc đánh cộng dồn theo thời gian giao tranh không giới hạn.",
+      "tags": [
+        "Tốc đánh",
+        "Carry"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRageblade.png"
+    },
+    {
+      "id": "DA_VoidStaff",
+      "name": "Trượng Hư Vô",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "summary": "Đòn đánh và kỹ năng giảm 30% Kháng phép mục tiêu, tăng SMPT & Năng lượng.",
+      "tags": [
+        "Giảm KP",
+        "SMPT"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaff.png"
+    },
+    {
+      "id": "DA_TitansResolve",
+      "name": "Quyền Năng Khổng Lồ",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_ChainVest"
+      ],
+      "summary": "Tích cộng dồn SMCK/SMPT khi đánh hoặc trúng đòn; tối đa tăng Giáp, KP & kháng CC.",
+      "tags": [
+        "Đấu sĩ",
+        "Tank"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve.png"
+    },
+    {
+      "id": "DA_KrakensFury",
+      "name": "Thịnh Nộ Thủy Quái",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_NegatronCloak"
+      ],
+      "summary": "Mỗi đòn đánh cộng dồn thêm SMCK vĩnh viễn đến hết giao tranh.",
+      "tags": [
+        "STVL",
+        "Tốc đánh"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury.png"
+    },
+    {
+      "id": "DA_NashorsTooth",
+      "name": "Nanh Nashor",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Sau khi tung chiêu tăng mạnh tốc đánh và SMPT trong 5 giây.",
+      "tags": [
+        "SMPT",
+        "Tốc đánh"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsTooth.png"
+    },
+    {
+      "id": "DA_LastWhisper",
+      "name": "Cung Xanh",
+      "recipe": [
+        "DA_Component_RecurveBow",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Sát thương vật lý làm Giảm 30% Giáp mục tiêu trong 3 giây.",
+      "tags": [
+        "STVL",
+        "Xuyên giáp"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisper.png"
+    },
+    {
+      "id": "DA_RabadonsDeathcap",
+      "name": "Mũ Phù Thủy Rabadon",
+      "recipe": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "summary": "Tăng lượng SMPT khổng lồ và thêm Khuếch đại sát thương.",
+      "tags": [
+        "SMPT",
+        "Carry"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap.png"
+    },
+    {
+      "id": "DA_ArchangelsStaff",
+      "name": "Quyền Trượng Thiên Thần",
+      "recipe": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "summary": "Mỗi 5 giây giao tranh nhận thêm cộng dồn SMPT lớn.",
+      "tags": [
+        "SMPT",
+        "Đánh dài"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaff.png"
+    },
+    {
+      "id": "DA_Crownguard",
+      "name": "Vương Miện Hoàng Gia",
+      "recipe": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_ChainVest"
+      ],
+      "summary": "Đầu giao tranh tạo lá chắn 25% máu tối đa; khi vỡ lá chắn tăng mạnh SMPT.",
+      "tags": [
+        "Tank",
+        "SMPT"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Crownguard.png"
+    },
+    {
+      "id": "DA_IonicSpark",
+      "name": "Nỏ Sét",
+      "recipe": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_NegatronCloak"
+      ],
+      "summary": "Giảm 30% Kháng phép kẻ địch trong 2 ô và giật sét khi chúng tung chiêu.",
+      "tags": [
+        "Tank",
+        "Giảm KP"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSpark.png"
+    },
+    {
+      "id": "DA_Morellonomicon",
+      "name": "Quỷ Thư Morello",
+      "recipe": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Đòn đánh và kỹ năng gây Thiêu đốt và Giảm hồi máu 33% trong 10 giây.",
+      "tags": [
+        "SMPT",
+        "Giảm hồi máu"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Morellonomicon.png"
+    },
+    {
+      "id": "DA_JeweledGauntlet",
+      "name": "Găng Bảo Thạch",
+      "recipe": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Kỹ năng phép có thể chí mạng. Tăng SMPT & Tỉ lệ chí mạng.",
+      "tags": [
+        "SMPT",
+        "Chí mạng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntlet.png"
+    },
+    {
+      "id": "DA_BlueBuff",
+      "name": "Bùa Xanh",
+      "recipe": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "summary": "Hồi năng lượng nhanh, giảm năng lượng tối đa và tăng sát thương sau khi hạ gục.",
+      "tags": [
+        "Năng lượng",
+        "SMPT"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuff.png"
+    },
+    {
+      "id": "DA_ProtectorsVow",
+      "name": "Lời Thề Hộ Vệ",
+      "recipe": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_ChainVest"
+      ],
+      "summary": "Ở 40% máu nhận lá chắn lớn cùng Giáp & Kháng phép đến hết trận.",
+      "tags": [
+        "Tank",
+        "Năng lượng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVow.png"
+    },
+    {
+      "id": "DA_AdaptiveHelm",
+      "name": "Mũ Thích Nghi",
+      "recipe": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_NegatronCloak"
+      ],
+      "summary": "Hàng trước tăng Giáp/KP & hồi năng lượng; hàng sau tăng SMPT & năng lượng.",
+      "tags": [
+        "Đa dụng",
+        "Năng lượng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm.png"
+    },
+    {
+      "id": "DA_SpiritVisage",
+      "name": "Giáp Tâm Linh",
+      "recipe": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Hồi máu đã mất liên tục theo giây và tăng Chống chịu cho tướng tuyến trước.",
+      "tags": [
+        "Tank",
+        "Hồi phục"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage.png"
+    },
+    {
+      "id": "DA_HandOfJustice",
+      "name": "Bàn Tay Công Lý",
+      "recipe": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Tăng SMCK/SMPT và hút máu toàn phần, nhân đôi hiệu ứng theo máu hiện tại.",
+      "tags": [
+        "Đấu sĩ",
+        "Chí mạng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJustice.png"
+    },
+    {
+      "id": "DA_BrambleVest",
+      "name": "Áo Choàng Gai",
+      "recipe": [
+        "DA_Component_ChainVest",
+        "DA_Component_ChainVest"
+      ],
+      "summary": "Giảm sát thương đòn đánh, cộng thêm máu tối đa và phản sát thương phép xung quanh.",
+      "tags": [
+        "Tank",
+        "Chống STVL"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVest.png"
+    },
+    {
+      "id": "DA_GargoyleStoneplate",
+      "name": "Thú Tượng Thạch Giáp",
+      "recipe": [
+        "DA_Component_ChainVest",
+        "DA_Component_NegatronCloak"
+      ],
+      "summary": "Càng nhiều kẻ địch nhắm vào càng nhận nhiều Giáp và Kháng phép.",
+      "tags": [
+        "Tank",
+        "Solo Tank"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate.png"
+    },
+    {
+      "id": "DA_SunfireCape",
+      "name": "Áo Choàng Lửa",
+      "recipe": [
+        "DA_Component_ChainVest",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Mỗi 2 giây thiêu đốt kẻ địch trong 2 ô và gây Giảm hồi máu 33%.",
+      "tags": [
+        "Tank",
+        "Giảm hồi máu"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape.png"
+    },
+    {
+      "id": "DA_SteadfastHeart",
+      "name": "Trái Tim Kiên Định",
+      "recipe": [
+        "DA_Component_ChainVest",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Giảm sát thương nhận vào, tăng mạnh độ chống chịu khi trên 50% máu.",
+      "tags": [
+        "Tank",
+        "Chống chịu"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeart.png"
+    },
+    {
+      "id": "DA_DragonsClaw",
+      "name": "Vuốt Rồng",
+      "recipe": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_NegatronCloak"
+      ],
+      "summary": "Tăng Kháng phép cao, +9% máu tối đa và hồi máu định kỳ mỗi 2 giây.",
+      "tags": [
+        "Tank",
+        "Chống phép"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClaw.png"
+    },
+    {
+      "id": "DA_Evenshroud",
+      "name": "Giáp Vai Nguyệt Thần",
+      "recipe": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Giảm 30% Giáp kẻ địch trong 2 ô; đầu giao tranh nhận thêm Giáp & Kháng phép.",
+      "tags": [
+        "Tank",
+        "Xuyên giáp"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Evenshroud.png"
+    },
+    {
+      "id": "DA_Quicksilver",
+      "name": "Áo Choàng Thủy Ngân",
+      "recipe": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Miễn nhiễm khống chế 18 giây đầu và tăng tốc đánh định kỳ.",
+      "tags": [
+        "Đấu sĩ",
+        "Kháng CC"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Quicksilver.png"
+    },
+    {
+      "id": "DA_WarmogsArmor",
+      "name": "Giáp Máu Warmog",
+      "recipe": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_GiantsBelt"
+      ],
+      "summary": "Cộng lượng Máu khổng lồ và tăng % Máu tối đa.",
+      "tags": [
+        "Tank",
+        "Máu"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmor.png"
+    },
+    {
+      "id": "DA_StrikersFlail",
+      "name": "Chùy Đoản Côn",
+      "recipe": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Gây Chí mạng tăng Khuếch đại sát thương cộng dồn cực mạnh.",
+      "tags": [
+        "STVL",
+        "Chí mạng"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlail.png"
+    },
+    {
+      "id": "DA_ThiefsGloves",
+      "name": "Găng Đạo Tặc",
+      "recipe": [
+        "DA_Component_SparringGloves",
+        "DA_Component_SparringGloves"
+      ],
+      "summary": "Mỗi vòng đấu trang bị ngẫu nhiên 2 món đồ hoàn chỉnh phù hợp.",
+      "tags": [
+        "Đa dụng",
+        "Tướng phụ"
+      ],
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGloves.png"
+    }
   ]
 }
