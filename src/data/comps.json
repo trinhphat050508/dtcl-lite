@@ -5,6 +5,11 @@
     "tier": "S",
     "difficulty": "Khó",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Heavenscale19",
@@ -132,6 +137,11 @@
     "tier": "S",
     "difficulty": "Khó",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Heartsteel19",
@@ -252,6 +262,10 @@
     "tier": "S",
     "difficulty": "Dễ",
     "playstyle": "Reroll",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_KDA19",
@@ -377,6 +391,10 @@
     "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_DemonVision19",
@@ -502,6 +520,10 @@
     "tier": "S",
     "difficulty": "Dễ",
     "playstyle": "Reroll",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_KDA19",
@@ -627,6 +649,10 @@
     "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_KDA19",
@@ -750,6 +776,10 @@
     "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Bodyguard19",
@@ -877,9 +907,14 @@
   {
     "id": "da-renegade19-da-pyke19",
     "name": "Ngoại Đạo 3 — Pyke",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Khó",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Renegade19",
@@ -999,9 +1034,13 @@
   {
     "id": "da-kda19-da-nidalee19",
     "name": "K/DA 5 — Nidalee",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_KDA19",
@@ -1120,9 +1159,14 @@
   {
     "id": "da-ionicspark19-da-gwen19",
     "name": "Ionic Spark 6 — Gwen",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Khó",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_IonicSpark19",
@@ -1243,9 +1287,13 @@
   {
     "id": "da-jazz19-da-pyke19",
     "name": "Jazz 3 — Pyke",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Jazz19",
@@ -1368,9 +1416,14 @@
   {
     "id": "da-heavenscale19-da-janna19",
     "name": "Cổ Phong 4 — Janna",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Khó",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Heavenscale19",
@@ -1491,9 +1544,13 @@
   {
     "id": "da-kda19-da-graves19",
     "name": "K/DA 7 — Graves",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_KDA19",
@@ -1617,9 +1674,13 @@
   {
     "id": "da-jazz19-da-jinx19",
     "name": "Jazz 3 — Jinx",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Jazz19",
@@ -1738,9 +1799,13 @@
   {
     "id": "da-juggernaut19-da-graves19",
     "name": "Dũng Sĩ 4 — Graves",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Juggernaut19",
@@ -1861,9 +1926,13 @@
   {
     "id": "da-swiftstriker19-da-smeech19",
     "name": "Tốc Kích 3 — Smeech",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Swiftstriker19",
@@ -1986,9 +2055,13 @@
   {
     "id": "da-juggernaut19-da-vayne19",
     "name": "Dũng Sĩ 4 — Vayne",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Juggernaut19",
@@ -2111,9 +2184,13 @@
   {
     "id": "da-kda19-da-evelynn19",
     "name": "K/DA 9 — Evelynn",
-    "tier": "S",
+    "tier": "A",
     "difficulty": "Dễ",
     "playstyle": "Reroll",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_KDA19",
@@ -2236,9 +2313,13 @@
   {
     "id": "da-truedamage19-da-akali-truedamage19",
     "name": "True Damage 5 — Akali",
-    "tier": "S",
+    "tier": "B",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_TrueDamage19",
@@ -2362,9 +2443,13 @@
   {
     "id": "da-jazz19-da-yuumi19",
     "name": "Jazz 3 — Yuumi",
-    "tier": "S",
+    "tier": "B",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Jazz19",
@@ -2487,9 +2572,13 @@
   {
     "id": "da-bodyguard19-da-nidalee19",
     "name": "Vệ Sĩ 2 — Nidalee",
-    "tier": "S",
+    "tier": "B",
     "difficulty": "Trung bình",
     "playstyle": "Tempo",
+    "augmentTags": [
+      "Giao tranh",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Bodyguard19",
@@ -2607,9 +2696,13 @@
   {
     "id": "da-truedamage19-da-missfortune19",
     "name": "True Damage 5 — Miss Fortune",
-    "tier": "S",
+    "tier": "B",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_TrueDamage19",
@@ -2730,9 +2823,13 @@
   {
     "id": "da-trickshot19-da-kaisa19",
     "name": "Xạ Thuật Sư 4 — Kai'Sa",
-    "tier": "S",
+    "tier": "B",
     "difficulty": "Dễ",
     "playstyle": "Reroll",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Trickshot19",
@@ -2854,9 +2951,13 @@
   {
     "id": "da-juggernaut19-da-twistedfate19",
     "name": "Dũng Sĩ 4 — Twisted Fate",
-    "tier": "S",
+    "tier": "B",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
     "coreTraits": [
       {
         "traitId": "DA_Juggernaut19",
