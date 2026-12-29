@@ -5,9 +5,9 @@
     "cost": 1,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Bodyguard19"
+      "DA_Frontman19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Elise19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/elise/ui/t_19_elise_teamplanner_portrait.png"
   },
   {
     "id": "DA_Gnar19",
@@ -15,16 +15,19 @@
     "cost": 1,
     "traits": [
       "DA_Pentakill19",
-      "DA_Mosher19"
+      "DA_Trickshot19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/gnar/ui/t_19_gnar_teamplanner_portrait.png"
   },
   {
     "id": "DA_Katarina19",
     "name": "Katarina",
     "cost": 1,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Katarina19.png"
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Mosher19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/katarina/ui/t_19_katarina_teamplanner_portrait.png"
   },
   {
     "id": "DA_Kayn19",
@@ -32,9 +35,9 @@
     "cost": 1,
     "traits": [
       "DA_Heartsteel19",
-      "DA_Renegade19"
+      "DA_Mosher19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayn19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kayn/ui/t_19_kayn_teamplanner_portrait.png"
   },
   {
     "id": "DA_Kennen19",
@@ -44,14 +47,17 @@
       "DA_TrueDamage19",
       "DA_Bodyguard19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kennen/ui/t_19_kennen_teamplanner_portrait.png"
   },
   {
     "id": "DA_Kobuko19",
     "name": "Kobuko",
     "cost": 1,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kobuko19.png"
+    "traits": [
+      "DA_GlitterBomb19",
+      "DA_Frontman19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kobuko/ui/t_19_kobuko_teamplanner_portrait.png"
   },
   {
     "id": "DA_Lillia19",
@@ -61,7 +67,7 @@
       "DA_KDA19",
       "DA_Bodyguard19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lillia/ui/t_19_lillia_teamplanner_portrait.png"
   },
   {
     "id": "DA_Neeko19",
@@ -69,9 +75,10 @@
     "cost": 1,
     "traits": [
       "DA_KDA19",
-      "DA_Bodyguard19"
+      "DA_Encore19",
+      "DA_Prodigy19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Neeko19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/neeko/ui/t_19_neeko_teamplanner_portrait.png"
   },
   {
     "id": "DA_Olaf19",
@@ -79,9 +86,10 @@
     "cost": 1,
     "traits": [
       "DA_Pentakill19",
+      "DA_DemonVision19",
       "DA_Juggernaut19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Olaf19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/olaf/ui/t_19_olaf_teamplanner_portrait.png"
   },
   {
     "id": "DA_Sett19",
@@ -89,23 +97,28 @@
     "cost": 1,
     "traits": [
       "DA_Heartsteel19",
-      "DA_Juggernaut19"
+      "DA_Frontman19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/sett/ui/t_set19_sett_teamplanner_256x256.png"
   },
   {
     "id": "DA_Taric19",
     "name": "Taric",
     "cost": 1,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taric19.png"
+    "traits": [
+      "DA_Juggernaut19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/taric/ui/t_19_taric_teamplanner_portrait.png"
   },
   {
     "id": "DA_Varus19",
     "name": "Varus",
     "cost": 1,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Varus19.png"
+    "traits": [
+      "DA_DemonVision19",
+      "DA_Encore19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/varus/ui/t_19_varus_teamplanner_portrait.png"
   },
   {
     "id": "DA_Yunara19",
@@ -115,21 +128,27 @@
       "DA_IonicSpark19",
       "DA_Swiftstriker19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yunara19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yunara/ui/t_19_yunara_teamplanner_portrait.png"
   },
   {
     "id": "DA_Ziggs19",
     "name": "Ziggs",
     "cost": 1,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ziggs19.png"
+    "traits": [
+      "DA_GlitterBomb19",
+      "DA_Arcanist19",
+      "DA_Swiftstriker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ziggs/ui/t_19_ziggs_teamplanner_portrait.png"
   },
   {
     "id": "DA_Zoe19",
     "name": "Zoe",
     "cost": 1,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zoe19.png"
+    "traits": [
+      "DA_Arcanist19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zoe/ui/t_19_zoe_teamplanner_portrait.png"
   },
   {
     "id": "DA_Annie19",
@@ -137,26 +156,29 @@
     "cost": 2,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Arcanist19"
+      "DA_Arcanist19",
+      "DA_Juggernaut19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/annie/ui/t_19_annie_teamplanner_portrait.png"
   },
   {
     "id": "DA_Ashe19",
     "name": "Ashe",
     "cost": 2,
     "traits": [
-      "DA_OceanSong19",
       "DA_Swiftstriker19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ashe19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ashe/ui/t_19_ashe_teamplanner_portrait.png"
   },
   {
     "id": "DA_Camille19",
     "name": "Camille",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Camille19.png"
+    "traits": [
+      "DA_DemonVision19",
+      "DA_Mosher19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/camille_/ui/t_19_camille_teamplanner_portrait.png"
   },
   {
     "id": "DA_Ezreal19",
@@ -164,9 +186,9 @@
     "cost": 2,
     "traits": [
       "DA_Heartsteel19",
-      "DA_Trickshot19"
+      "DA_Encore19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ezreal19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ezreal/ui/t_19_ezreal_teamplanner_portrait.png"
   },
   {
     "id": "DA_Gragas19",
@@ -176,14 +198,17 @@
       "DA_KDA19",
       "DA_Juggernaut19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/gragas/ui/t_19_gragas_teamplanner_portrait.png"
   },
   {
     "id": "DA_Illaoi19",
     "name": "Illaoi",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Illaoi19.png"
+    "traits": [
+      "DA_Illbeats19",
+      "DA_Frontman19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/illaoi/ui/t_19_illaoi_teamplanner_portrait.png"
   },
   {
     "id": "DA_Jax19",
@@ -191,9 +216,10 @@
     "cost": 2,
     "traits": [
       "DA_EDM19",
-      "DA_Mosher19"
+      "DA_Bodyguard19",
+      "DA_Swiftstriker19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/jax/ui/t_19_jax_teamplanner_portrait.png"
   },
   {
     "id": "DA_Karthus19",
@@ -203,21 +229,28 @@
       "DA_Pentakill19",
       "DA_Arcanist19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Karthus19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/karthus/ui/t_19_karthus_teamplanner_portrait.png"
   },
   {
     "id": "DA_Lucian19",
     "name": "Lucian",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lucian19.png"
+    "traits": [
+      "DA_Jazz19",
+      "DA_Hitmaker19",
+      "DA_Encore19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lucian/ui/t_19_lucian_teamplanner_portrait.png"
   },
   {
     "id": "DA_Lulu19",
     "name": "Lulu",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19.png"
+    "traits": [
+      "DA_GlitterBomb19",
+      "DA_Choreographer19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lulu/ui/t_19_lulu_teamplanner_portrait.png"
   },
   {
     "id": "DA_Lux19",
@@ -225,16 +258,19 @@
     "cost": 2,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Arcanist19"
+      "DA_Prodigy19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/lux/ui/t_19_lux_teamplanner_portrait.png"
   },
   {
     "id": "DA_Nasus19",
     "name": "Nasus",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19.png"
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Bodyguard19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/nasus/ui/t_19_nasus_teamplanner_portrait.png"
   },
   {
     "id": "DA_Qiyana19",
@@ -244,66 +280,96 @@
       "DA_TrueDamage19",
       "DA_Renegade19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/qiyana/ui/t_19_qiyana_teamplanner_portrait.png"
   },
   {
     "id": "DA_RenataGlasc19",
     "name": "Renata Glasc",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_RenataGlasc19.png"
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Choreographer19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/renataglasc/ui/adjusted/t_set19_renata_portrait_adj_128x128.png"
   },
   {
     "id": "DA_Renekton19",
     "name": "Renekton",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Renekton19.png"
+    "traits": [
+      "DA_Frontman19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/renekton/ui/t_19_renekton_teamplanner_portrait.png"
   },
   {
     "id": "DA_Samira19",
     "name": "Samira",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Samira19.png"
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Renegade19",
+      "DA_Trickshot19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/samira/ui/adjusted/t_set19_samira_portrait_adj_128x128.png"
   },
   {
     "id": "DA_Seraphine19_Indie",
     "name": "Seraphine",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie.png"
+    "traits": [
+      "DA_Seraphine19_IndieTrait"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/seraphine/ui/t_set19_seraphinef1_portrait_128x128.png"
   },
   {
     "id": "DA_Tristana19",
     "name": "Tristana",
     "cost": 2,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19.png"
+    "traits": [
+      "DA_GlitterBomb19",
+      "DA_Hitmaker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/tristana/ui/t_19_tristana_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_Alune19",
+    "name": "Alune",
+    "cost": 4,
+    "traits": [
+      "DA_Heartsteel19",
+      "DA_Manager19",
+      "DA_Prodigy19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/alune/ui/t_19_alune_teamplanner_portrait.png"
   },
   {
     "id": "DA_Amumu19",
     "name": "Amumu",
     "cost": 3,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19.png"
+    "traits": [
+      "DA_Amumu19_UniqueTrait"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/amumu/ui/t_19_amumu_teamplanner_portrait.png"
   },
   {
     "id": "DA_Bard19",
     "name": "Bard",
     "cost": 3,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19.png"
+    "traits": [
+      "DA_Jazz19",
+      "DA_Swiftstriker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/bard/ui/t_19_bard_teamplanner_portrait.png"
   },
   {
     "id": "DA_Braum19",
     "name": "Braum",
     "cost": 3,
     "traits": [
-      "DA_Bodyguard19",
+      "DA_Illbeats19",
       "DA_Juggernaut19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/braum/ui/t_19_braum_teamplanner_portrait.png"
   },
   {
     "id": "DA_Briar19",
@@ -313,17 +379,7 @@
       "DA_IonicSpark19",
       "DA_Mosher19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Briar19.png"
-  },
-  {
-    "id": "DA_Draven19",
-    "name": "Draven",
-    "cost": 3,
-    "traits": [
-      "DA_Trickshot19",
-      "DA_Mosher19"
-    ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/briar/ui/t_19_briar_teamplanner_portrait.png"
   },
   {
     "id": "DA_Ekko19",
@@ -331,9 +387,10 @@
     "cost": 3,
     "traits": [
       "DA_TrueDamage19",
-      "DA_Bodyguard19"
+      "DA_Juggernaut19",
+      "DA_Prodigy19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ekko/ui/t_19_ekko_teamplanner_portrait.png"
   },
   {
     "id": "DA_Evelynn19",
@@ -343,24 +400,17 @@
       "DA_KDA19",
       "DA_Renegade19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/evelynn/ui/t_19_evelynn_teamplanner_portrait.png"
   },
   {
     "id": "DA_Galio19",
     "name": "Galio",
     "cost": 3,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19.png"
-  },
-  {
-    "id": "DA_KSante19",
-    "name": "K'Sante",
-    "cost": 3,
     "traits": [
-      "DA_Heartsteel19",
-      "DA_Bodyguard19"
+      "DA_Jazz19",
+      "DA_Frontman19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/galio/ui/t_19_galio_teamplanner_portrait.png"
   },
   {
     "id": "DA_Kaisa19",
@@ -370,14 +420,27 @@
       "DA_KDA19",
       "DA_Trickshot19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kaisa/ui/t_19_kaisa_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": 3,
+    "traits": [
+      "DA_Heartsteel19",
+      "DA_Bodyguard19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ksante/ui/t_19_ksante_teamplanner_portrait.png"
   },
   {
     "id": "DA_Malzahar19",
     "name": "Malzahar",
     "cost": 3,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Malzahar19.png"
+    "traits": [
+      "DA_Malzahar19_UniqueTrait",
+      "DA_Prodigy19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/malzahar/ui/t_19_malzahar_teamplanner_portrait.png"
   },
   {
     "id": "DA_Senna19",
@@ -385,23 +448,39 @@
     "cost": 3,
     "traits": [
       "DA_TrueDamage19",
-      "DA_Trickshot19"
+      "DA_Hitmaker19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/senna/ui/t_19_senna_teamplanner_portrait.png"
   },
   {
     "id": "DA_Swain19",
     "name": "Swain",
     "cost": 3,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19.png"
+    "traits": [
+      "DA_DemonVision19",
+      "DA_Arcanist19",
+      "DA_Frontman19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/swain/ui/t_19_swain_teamplanner_portrait.png"
   },
   {
     "id": "DA_Syndra19",
     "name": "Syndra",
     "cost": 3,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Syndra19.png"
+    "traits": [
+      "DA_Choreographer19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/syndra/ui/t_19_syndra_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_Thresh19",
+    "name": "Thresh",
+    "cost": 4,
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Frontman19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/thresh/ui/t_19_thresh_teamplanner_portrait.png"
   },
   {
     "id": "DA_Tibbers19",
@@ -409,9 +488,9 @@
     "cost": 3,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Juggernaut19"
+      "DA_Bodyguard19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/tibbers/ui/t_19_tibbers_teamplanner_portrait.png"
   },
   {
     "id": "DA_Viego19",
@@ -419,9 +498,20 @@
     "cost": 3,
     "traits": [
       "DA_Pentakill19",
-      "DA_Renegade19"
+      "DA_Choreographer19",
+      "DA_Mosher19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/viego/ui/t_19_viego_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_Yuumi19",
+    "name": "Yuumi",
+    "cost": 4,
+    "traits": [
+      "DA_Illbeats19",
+      "DA_Encore19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yuumi/ui/t_19_yuumi_teamplanner_portrait.png"
   },
   {
     "id": "DA_19_Ahri",
@@ -429,26 +519,18 @@
     "cost": 4,
     "traits": [
       "DA_KDA19",
-      "DA_Arcanist19"
+      "DA_Choreographer19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_19_Ahri.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ahri/ui/t_19_ahri_teamplanner_portrait.png"
   },
   {
     "id": "DA_Alistar19",
     "name": "Alistar",
     "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alistar19.png"
-  },
-  {
-    "id": "DA_Alune19",
-    "name": "Alune",
-    "cost": 4,
     "traits": [
-      "DA_Heartsteel19",
-      "DA_Arcanist19"
+      "DA_Alistar19_UniqueTrait"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alune19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/alistar/ui/t_19_alistar_teamplanner_portrait.png"
   },
   {
     "id": "DA_Aurora19",
@@ -456,9 +538,19 @@
     "cost": 4,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Arcanist19"
+      "DA_Renegade19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aurora19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/aurora/ui/t_19_aurora_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_Draven19",
+    "name": "Draven",
+    "cost": 3,
+    "traits": [
+      "DA_Illbeats19",
+      "DA_Trickshot19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/draven/ui/t_19_draven_teamplanner_portrait.png"
   },
   {
     "id": "DA_Garen19",
@@ -466,23 +558,28 @@
     "cost": 4,
     "traits": [
       "DA_Garen19_UniqueTrait",
-      "DA_Bodyguard19"
+      "DA_Choreographer19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Garen19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/garen/ui/t_19_garen_teamplanner_portrait.png"
   },
   {
     "id": "DA_Graves19",
     "name": "Graves",
     "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19.png"
+    "traits": [
+      "DA_Renegade19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/graves/ui/t_19_graves_teamplanner_portrait.png"
   },
   {
     "id": "DA_Jhin19",
     "name": "Jhin",
     "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jhin19.png"
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Encore19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/jhin/ui/t_19_jhin_teamplanner_portrait.png"
   },
   {
     "id": "DA_Jinx19",
@@ -490,9 +587,9 @@
     "cost": 4,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Trickshot19"
+      "DA_Hitmaker19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jinx19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/jinx/ui/t_19_jinx_teamplanner_portrait.png"
   },
   {
     "id": "DA_Kayle19",
@@ -502,7 +599,7 @@
       "DA_Pentakill19",
       "DA_Swiftstriker19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayle19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/kayle/ui/t_19_kayle_teamplanner_portrait.png"
   },
   {
     "id": "DA_Leona19",
@@ -510,30 +607,30 @@
     "cost": 4,
     "traits": [
       "DA_KDA19",
-      "DA_Bodyguard19"
+      "DA_Bodyguard19",
+      "DA_Manager19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/leona/ui/t_19_leona_teamplanner_portrait.png"
   },
   {
     "id": "DA_Locke19",
     "name": "Locke",
     "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Locke19.png"
+    "traits": [
+      "DA_DemonVision19",
+      "DA_Swiftstriker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/locke/ui/t_19_locke_teamplanner_portrait.png"
   },
   {
     "id": "DA_Mel19",
     "name": "Mel",
     "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19.png"
-  },
-  {
-    "id": "DA_Wukong19",
-    "name": "Ngộ Không",
-    "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Wukong19.png"
+    "traits": [
+      "DA_RnB19",
+      "DA_Arcanist19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/mel/ui/t_19_mel_teamplanner_portrait.png"
   },
   {
     "id": "DA_Shyvana19",
@@ -541,36 +638,38 @@
     "cost": 4,
     "traits": [
       "DA_IonicSpark19",
-      "DA_Juggernaut19"
+      "DA_Frontman19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Shyvana19.png"
-  },
-  {
-    "id": "DA_Thresh19",
-    "name": "Thresh",
-    "cost": 4,
-    "traits": [
-      "DA_Bodyguard19",
-      "DA_Choreographer19"
-    ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Thresh19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/shyvana/ui/t_19_shyvana_teamplanner_portrait.png"
   },
   {
     "id": "DA_Vayne19",
     "name": "Vayne",
     "cost": 4,
     "traits": [
-      "DA_Trickshot19",
-      "DA_Swiftstriker19"
+      "DA_DemonVision19",
+      "DA_Trickshot19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/vayne/ui/t_set19_vayne_portrait_128x128.png"
+  },
+  {
+    "id": "DA_Wukong19",
+    "name": "Ngộ Không",
+    "cost": 4,
+    "traits": [
+      "DA_Heavenscale19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/wukong/ui/t_19_wukong_teamplanner_portrait.png"
   },
   {
     "id": "DA_Xayah19",
     "name": "Xayah",
     "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Xayah19.png"
+    "traits": [
+      "DA_Heavenscale19",
+      "DA_Hitmaker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/xayah/ui/t_19_xayah_teamplanner_portrait.png"
   },
   {
     "id": "DA_Yasuo19",
@@ -580,7 +679,7 @@
       "DA_TrueDamage19",
       "DA_Mosher19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yasuo/ui/t_19_yasuo_teamplanner_portrait.png"
   },
   {
     "id": "DA_Yone19",
@@ -590,7 +689,7 @@
       "DA_Heartsteel19",
       "DA_Mosher19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yone/ui/t_19_yone_teamplanner_portrait.png"
   },
   {
     "id": "DA_Yorick19",
@@ -600,24 +699,25 @@
       "DA_Pentakill19",
       "DA_Juggernaut19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19.png"
-  },
-  {
-    "id": "DA_Yuumi19",
-    "name": "Yuumi",
-    "cost": 4,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/yorick/ui/t_19_yorick_teamplanner_portrait.png"
   },
   {
     "id": "DA_Zac19",
     "name": "Zac",
     "cost": 4,
     "traits": [
-      "DA_EDM19",
       "DA_Juggernaut19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zac/ui/t_19_zac_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_AkaliKDA19",
+    "name": "Akali",
+    "cost": 5,
+    "traits": [
+      "DA_KDA19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/akali_kda/ui/t_set19_akali_portrait_128x128.png"
   },
   {
     "id": "DA_Akali_TrueDamage19",
@@ -627,34 +727,35 @@
       "DA_TrueDamage19",
       "DA_Akali_TrueDamage19_UniqueTrait"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/akali_truedamage/ui/t_set19_akali_portrait_128x128.png"
   },
   {
-    "id": "DA_AkaliKDA19",
-    "name": "Akali",
+    "id": "DA_BaronNashor19",
+    "name": "Baron Nashor",
     "cost": 5,
     "traits": [
-      "DA_KDA19",
-      "DA_Renegade19"
+      "DA_BaronNashor19_UniqueTrait"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_AkaliKDA19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/baronnashor/baronnashor/textures/t_baronnashor19_faceicon.png"
   },
   {
     "id": "DA_Aphelios19",
     "name": "Aphelios",
     "cost": 5,
     "traits": [
-      "DA_Heartsteel19",
-      "DA_Swiftstriker19"
+      "DA_Heartsteel19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aphelios19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/aphelios/ui/t_19_aphelios_teamplanner_portrait.png"
   },
   {
     "id": "DA_DrMundo19",
     "name": "Dr. Mundo",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_DrMundo19.png"
+    "traits": [
+      "DA_DrMundo19_UniqueTrait",
+      "DA_Manager19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/drmundo/ui/t_19_drmundo_teamplanner_portrait.png"
   },
   {
     "id": "DA_Gwen19",
@@ -664,141 +765,174 @@
       "DA_IonicSpark19",
       "DA_Gwen19_UniqueTrait"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/gwen/ui/t_19_gwen_teamplanner_portrait.png"
   },
   {
     "id": "DA_Janna19",
     "name": "Janna",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Janna19.png"
-  },
-  {
-    "id": "DA_LeeSin19",
-    "name": "Lee Sin",
-    "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_LeeSin19.png"
+    "traits": [
+      "DA_Janna19_UniqueTrait",
+      "DA_Heavenscale19",
+      "DA_Prodigy19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/janna/ui/t_19_janna_teamplanner_portrait.png"
   },
   {
     "id": "DA_MissFortune19",
     "name": "Miss Fortune",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_MissFortune19.png"
+    "traits": [
+      "DA_MissFortune19_UniqueTrait",
+      "DA_Hitmaker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/missfortune/ui/t_19_missfortune_teamplanner_portrait.png"
   },
   {
     "id": "DA_Mordekaiser19",
     "name": "Mordekaiser",
     "cost": 5,
     "traits": [
-      "DA_Pentakill19",
-      "DA_Choreographer19"
+      "DA_Pentakill19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mordekaiser19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/mordekaiser/ui/t_19_mordekaiser_teamplanner_portrait.png"
   },
   {
     "id": "DA_Nidalee19",
     "name": "Nidalee",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nidalee19.png"
+    "traits": [
+      "DA_Nidalee19_UniqueTrait",
+      "DA_Choreographer19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/nidalee/ui/t_19_nidalee_teamplanner_portrait.png"
   },
   {
     "id": "DA_Nunu19",
     "name": "Nunu & Willump",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nunu19.png"
+    "traits": [
+      "DA_Nunu19_UniqueTrait",
+      "DA_Frontman19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/nunu/ui/t_19_nunu_teamplanner_portrait.png"
   },
   {
     "id": "DA_Pyke19",
     "name": "Pyke",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Pyke19.png"
+    "traits": [
+      "DA_DemonVision19",
+      "DA_Renegade19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/pyke/ui/t_19_pyke_teamplanner_portrait.png"
   },
   {
     "id": "DA_Rell19",
     "name": "Rell",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rell19.png"
+    "traits": [
+      "DA_RnB19",
+      "DA_Rell19_UniqueTrait"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/rell/ui/t_19_rell_teamplanner_portrait.png"
+  },
+  {
+    "id": "DA_Sona19",
+    "name": "Sona",
+    "cost": 5,
+    "traits": [
+      "DA_Sona19_UniqueTrait",
+      "DA_Collab19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/sona/ui/t_sona19_base_teamplannerportait.png"
+  },
+  {
+    "id": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": 5,
+    "traits": [
+      "DA_Jazz19",
+      "DA_Mosher19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/smeech/ui/t_19_smeech_teamplanner_portrait.png"
   },
   {
     "id": "DA_Taliyah19",
     "name": "Taliyah",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taliyah19.png"
+    "traits": [
+      "DA_Encore19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/taliyah/ui/t_19_taliyah_teamplanner_portrait.png"
   },
   {
     "id": "DA_Teemo19",
     "name": "Teemo",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19.png"
+    "traits": [
+      "DA_GlitterBomb19",
+      "DA_Teemo19_UniqueTrait"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/teemo/ui/t_19_teemo_teamplanner_portrait.png"
   },
   {
     "id": "DA_TwistedFate19",
     "name": "Twisted Fate",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19.png"
+    "traits": [
+      "DA_TwistedFate19_UniqueTrait",
+      "DA_Trickshot19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/twisted_fate/ui/t_19_twistedfate_teamplanner_portrait.png"
   },
   {
     "id": "DA_Vi19",
     "name": "Vi",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19.png"
+    "traits": [
+      "DA_EDM19",
+      "DA_Juggernaut19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/vi/ui/t_19_vi_teamplanner_portrait.png"
   },
   {
     "id": "DA_Vladimir19",
     "name": "Vladimir",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19.png"
+    "traits": [
+      "DA_Virtuosos19",
+      "DA_Arcanist19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/vladimir/ui/t_19_vladimir_teamplanner_portrait.png"
   },
   {
     "id": "DA_Zeri19",
     "name": "Zeri",
     "cost": 5,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zeri19.png"
+    "traits": [
+      "DA_Zeri19_UniqueTrait",
+      "DA_Swiftstriker19"
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zeri/ui/t_19_zeri_teamplanner_portrait.png"
   },
   {
-    "id": "DA_BaronNashor19",
-    "name": "Baron Nashor",
-    "cost": 7,
+    "id": "DA_LeeSin19",
+    "name": "Lee Sin",
+    "cost": 5,
     "traits": [
-      "DA_BaronNashor19_UniqueTrait"
+      "DA_Heavenscale19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_BaronNashor19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/leesin/ui/t_19_leesin_teamplanner_portrait.png"
   },
   {
     "id": "DA_Rakan19",
     "name": "Rakan",
-    "cost": 7,
+    "cost": 5,
     "traits": [
-      "DA_Rakan19_UniqueTrait"
+      "DA_Rakan19_UniqueTrait",
+      "DA_Choreographer19"
     ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rakan19.png"
-  },
-  {
-    "id": "DA_Smeech19",
-    "name": "Smeech",
-    "cost": 7,
-    "traits": [],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Smeech19.png"
-  },
-  {
-    "id": "DA_Sona19",
-    "name": "Sona",
-    "cost": 7,
-    "traits": [
-      "DA_Sona19_UniqueTrait"
-    ],
-    "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sona19.png"
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/rakan/ui/t_19_rakan_teamplanner_portrait.png"
   }
 ]
