@@ -7,6 +7,7 @@ import {
   canCraftRecipe,
   findBestHoldersForItem,
   getCraftableItems,
+  recommendCompsCombined,
   recommendCompsForItems,
 } from '../src/lib/itemMatcher.ts';
 
@@ -34,9 +35,7 @@ test('canCraftRecipe handles both distinct-pair and double-component recipes acc
   const belt = findComponentId('GiantsBelt');
 
   assert.equal(canCraftRecipe([bf, gloves], { [bf]: 1, [gloves]: 1 }), true);
-  // Single Giant's Belt cannot craft Warmog's Armor (requires 2x)
   assert.equal(canCraftRecipe([belt, belt], { [belt]: 1 }), false);
-  // Two Giant's Belts craft Warmog's Armor
   assert.equal(canCraftRecipe([belt, belt], { [belt]: 2 }), true);
 });
 
@@ -63,6 +62,29 @@ test('getCraftableItems and recommendCompsForItems reverse-match active Set comp
   const recommended = recommendCompsForItems(comps, craftableIds);
   assert.ok(recommended.length > 0, 'Should recommend matching active-set meta comps');
   assert.ok(recommended[0].score > 0);
+});
+
+test('recommendCompsCombined ranks comps matching both champions and BiS items highest with Vietnamese reason labels', () => {
+  const targetComp = comps[0];
+  const carryUnits = targetComp.units.filter((u) => u.role === 'carry');
+  const tankUnits = targetComp.units.filter((u) => u.role === 'tank');
+  assert.ok(carryUnits.length >= 1 && tankUnits.length >= 1);
+
+  const selectedChamps = [carryUnits[0].championId, tankUnits[0].championId];
+  const craftableItemIds = new Set(carryUnits[0].items.slice(0, 2));
+
+  const combined = recommendCompsCombined(comps, craftableItemIds, selectedChamps);
+  assert.ok(combined.length > 0);
+  assert.equal(combined[0].comp.id, targetComp.id, 'Comp matching both 2 champions and 2 BiS items must rank #1');
+  assert.equal(combined[0].matchedChampions.length, 2);
+  assert.equal(combined[0].uniqueMatchedItemIds.length, craftableItemIds.size);
+  assert.match(combined[0].reasonLabel, /Khớp 2 tướng/);
+  assert.match(combined[0].reasonLabel, /đồ chuẩn/);
+
+  // Champion-only recommendation works even with 0 craftable items
+  const champsOnly = recommendCompsCombined(comps, new Set(), selectedChamps);
+  assert.equal(champsOnly[0].comp.id, targetComp.id);
+  assert.equal(champsOnly[0].reasonLabel, 'Khớp 2 tướng');
 });
 
 test('findBestHoldersForItem lists Carry holders before Tank/Support holders', () => {

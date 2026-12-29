@@ -37,6 +37,11 @@ interface CompListProps {
   championById: ReadonlyMap<string, Champion>;
   traitById: ReadonlyMap<string, Trait>;
   completedById: ReadonlyMap<string, CompletedItem>;
+  compactMode: boolean;
+  compareIds: readonly string[];
+  onToggleCompare: (compId: string) => void;
+  onOpenCompare: () => void;
+  onClearCompare: () => void;
   onSelectComp: (comp: Comp) => void;
   onSelectItem: (item: CompletedItem) => void;
 }
@@ -48,6 +53,11 @@ export function CompList({
   championById,
   traitById,
   completedById,
+  compactMode,
+  compareIds,
+  onToggleCompare,
+  onOpenCompare,
+  onClearCompare,
   onSelectComp,
   onSelectItem,
 }: CompListProps) {
@@ -103,6 +113,12 @@ export function CompList({
     filters.playstyle !== 'ALL' ||
     filters.difficulty !== 'ALL' ||
     filters.traitId !== 'ALL';
+
+  const compareSet = useMemo(() => new Set(compareIds), [compareIds]);
+  const comparedComps = useMemo(
+    () => compareIds.map((id) => comps.find((c) => c.id === id)).filter((c): c is Comp => Boolean(c)),
+    [compareIds, comps],
+  );
 
   return (
     <section className="space-y-3" aria-label="Danh sách đội hình Meta">
@@ -203,12 +219,15 @@ export function CompList({
       </div>
 
       {/* Results count */}
-      <div className="flex items-center justify-between px-1 text-xs text-slate-400">
-        <span>
-          Hiển thị <strong className="text-slate-200">{filteredComps.length}</strong> / {comps.length}{' '}
-          đội hình — Bấm vào card để xem sơ đồ 4×7 &amp; đồ chuẩn
-        </span>
-      </div>
+      {!compactMode && (
+        <div className="flex items-center justify-between px-1 text-xs text-slate-400">
+          <span>
+            Hiển thị <strong className="text-slate-200">{filteredComps.length}</strong> /{' '}
+            {comps.length} đội hình — Bấm card xem 4×7 hoặc chọn 2 bài bấm{' '}
+            <strong className="text-emerald-300">So sánh</strong> để xoay bài
+          </span>
+        </div>
+      )}
 
       {/* Cards list */}
       {comps.length === 0 ? (
@@ -221,7 +240,7 @@ export function CompList({
           Không tìm thấy đội hình phù hợp bộ lọc hiện tại.
         </div>
       ) : (
-        <div className="grid gap-3">
+        <div className={compactMode ? 'grid gap-2' : 'grid gap-3'}>
           {filteredComps.map((comp) => (
             <CompCard
               key={comp.id}
@@ -229,10 +248,57 @@ export function CompList({
               championById={championById}
               traitById={traitById}
               completedById={completedById}
+              compactMode={compactMode}
+              isCompared={compareSet.has(comp.id)}
+              compareDisabled={compareIds.length >= 2}
+              onToggleCompare={onToggleCompare}
               onSelectComp={onSelectComp}
               onSelectItem={onSelectItem}
             />
           ))}
+        </div>
+      )}
+
+      {/* Sticky Pivot Compare bar when 1-2 comps are selected */}
+      {comparedComps.length > 0 && (
+        <div className="sticky bottom-3 z-20 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-500/60 bg-[#0d1824] px-3 py-2.5">
+          <div className="flex flex-wrap items-center gap-1.5 text-xs">
+            <span className="font-bold text-emerald-300">
+              Xoay bài ({comparedComps.length}/2):
+            </span>
+            {comparedComps.map((c) => (
+              <span
+                key={c.id}
+                className="rounded-md border border-slate-700 bg-slate-900 px-2 py-0.5 text-slate-200"
+              >
+                {c.name}
+              </span>
+            ))}
+            {comparedComps.length === 1 && (
+              <span className="text-[11px] text-slate-400">— chọn thêm 1 đội hình nữa</span>
+            )}
+          </div>
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={onClearCompare}
+              className="rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-300 hover:bg-slate-700"
+            >
+              Xóa
+            </button>
+            <button
+              type="button"
+              disabled={comparedComps.length < 2}
+              onClick={onOpenCompare}
+              className={`rounded-lg px-3 py-1 text-xs font-bold transition-colors ${
+                comparedComps.length === 2
+                  ? 'bg-emerald-500 text-slate-950 hover:bg-emerald-400'
+                  : 'cursor-not-allowed bg-slate-800 text-slate-500'
+              }`}
+            >
+              So sánh ngay
+            </button>
+          </div>
         </div>
       )}
     </section>

@@ -425,12 +425,22 @@ export function buildCompsFromMatches(
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-');
 
+      const augmentTags =
+        playstyle === 'Fast 8'
+          ? difficulty === 'Khó'
+            ? ['Kinh tế', 'Trang bị', 'Giao tranh']
+            : ['Kinh tế', 'Giao tranh']
+          : playstyle === 'Reroll'
+            ? ['Kinh tế', 'Trang bị']
+            : ['Giao tranh', 'Trang bị'];
+
       return {
         id: slug,
         name: `${bucket.primaryTrait.name} ${primaryCount} — ${bucket.carryChamp.name}`,
         tier: 'A',
         difficulty,
         playstyle,
+        augmentTags,
         coreTraits,
         units: buildDefaultBoardPositions(units),
         notes: {
@@ -450,11 +460,11 @@ export function buildCompsFromMatches(
     .sort((a, b) => a.avgPlace - b.avgPlace || b._sampleSize - a._sampleSize)
     .slice(0, maxComps);
 
-  // Assign balanced Tier S / A / B by rank & avgPlace
+  // Assign balanced Tier S / A / B by percentile rank among Top-4 archetypes
   const total = prelimComps.length;
   const comps = prelimComps.map((comp, idx) => {
-    const ratio = total > 0 ? idx / total : 0;
-    const tier = ratio < 0.28 || comp.avgPlace <= 3.55 ? 'S' : ratio < 0.72 || comp.avgPlace <= 4.05 ? 'A' : 'B';
+    const ratio = total > 1 ? idx / total : 0;
+    const tier = ratio < 0.28 ? 'S' : ratio < 0.72 ? 'A' : 'B';
     const { _sampleSize, ...cleanComp } = comp;
     void _sampleSize;
     return { ...cleanComp, tier };

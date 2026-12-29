@@ -1,3 +1,21 @@
+const VALID_AUGMENT_CATEGORIES = new Set(['Kinh tế', 'Trang bị', 'Giao tranh']);
+
+function inferAugmentTags(comp) {
+  const existing = Array.isArray(comp?.augmentTags)
+    ? [...new Set(comp.augmentTags.filter((tag) => VALID_AUGMENT_CATEGORIES.has(tag)))]
+    : [];
+  if (existing.length > 0) return existing;
+  if (comp?.playstyle === 'Fast 8') {
+    return comp?.difficulty === 'Khó'
+      ? ['Kinh tế', 'Trang bị', 'Giao tranh']
+      : ['Kinh tế', 'Giao tranh'];
+  }
+  if (comp?.playstyle === 'Reroll') {
+    return ['Kinh tế', 'Trang bị'];
+  }
+  return ['Giao tranh', 'Trang bị'];
+}
+
 function deduplicateById(list) {
   const map = new Map();
   for (const entry of list ?? []) {
@@ -192,6 +210,7 @@ export function reconcileMetaUpdate({
 
     comps.push({
       ...comp,
+      augmentTags: inferAugmentTags(comp),
       coreTraits: cleanTraits,
       units: cleanUnits,
     });

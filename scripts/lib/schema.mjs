@@ -2,6 +2,7 @@ const VALID_TIERS = new Set(['S', 'A', 'B']);
 const VALID_DIFFICULTIES = new Set(['Dễ', 'Trung bình', 'Khó']);
 const VALID_PLAYSTYLES = new Set(['Reroll', 'Fast 8', 'Tempo']);
 const VALID_ROLES = new Set(['carry', 'tank', 'support']);
+const VALID_AUGMENT_CATEGORIES = new Set(['Kinh tế', 'Trang bị', 'Giao tranh']);
 
 function isNonEmptyString(val) {
   return typeof val === 'string' && val.trim().length > 0;
@@ -141,6 +142,13 @@ export function validateComps(list, { championIds, traitIds, completedItemIds })
     if (!VALID_TIERS.has(comp?.tier)) errors.push(`comps[${i}].tier invalid`);
     if (!VALID_DIFFICULTIES.has(comp?.difficulty)) errors.push(`comps[${i}].difficulty invalid`);
     if (!VALID_PLAYSTYLES.has(comp?.playstyle)) errors.push(`comps[${i}].playstyle invalid`);
+    if (
+      comp?.augmentTags !== undefined &&
+      (!Array.isArray(comp.augmentTags) ||
+        !comp.augmentTags.every((tag) => VALID_AUGMENT_CATEGORIES.has(tag)))
+    ) {
+      errors.push(`comps[${i}].augmentTags must contain only Kinh tế, Trang bị, Giao tranh`);
+    }
 
     if (!Array.isArray(comp?.coreTraits) || comp.coreTraits.length === 0) {
       errors.push(`comps[${i}].coreTraits must be non-empty`);

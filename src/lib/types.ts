@@ -48,6 +48,7 @@ export type Tier = 'S' | 'A' | 'B';
 export type Difficulty = 'Dễ' | 'Trung bình' | 'Khó';
 export type Playstyle = 'Reroll' | 'Fast 8' | 'Tempo';
 export type UnitRole = 'carry' | 'tank' | 'support';
+export type AugmentCategory = 'Kinh tế' | 'Trang bị' | 'Giao tranh';
 
 export interface CompUnit {
   championId: string;
@@ -63,6 +64,7 @@ export interface Comp {
   tier: Tier;
   difficulty: Difficulty;
   playstyle: Playstyle;
+  augmentTags?: AugmentCategory[];
   coreTraits: { traitId: string; count: number }[];
   units: CompUnit[];
   notes: {

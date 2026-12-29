@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import metaVersionRaw from './data/meta_version.json';
 import championsRaw from './data/champions.json';
 import traitsRaw from './data/traits.json';
@@ -8,6 +8,7 @@ import { Header, type AppTab } from './components/Header';
 import { CompList } from './components/CompList';
 import { ItemBuilder } from './components/ItemBuilder';
 import { CompDetailModal } from './components/CompDetailModal';
+import { CompCompareModal } from './components/CompCompareModal';
 import { ItemDetailSheet } from './components/ItemDetailSheet';
 import { useVersionedStorage } from './hooks/useVersionedStorage';
 import type { ComponentCounts } from './lib/itemMatcher';
@@ -31,11 +32,23 @@ export const VERSION_KEY = `${metaVersion.setNumber}-${metaVersion.patchVersion}
 
 export function App() {
   const [activeTab, setActiveTab] = useVersionedStorage<AppTab>(VERSION_KEY, 'tab', 'comps');
+  const [compactMode, setCompactMode] = useVersionedStorage<boolean>(
+    VERSION_KEY,
+    'compact-mode',
+    false,
+  );
   const [ownedComponents, setOwnedComponents] = useVersionedStorage<ComponentCounts>(
     VERSION_KEY,
     'owned-components',
     {},
   );
+  const [ownedChampions, setOwnedChampions] = useVersionedStorage<string[]>(
+    VERSION_KEY,
+    'owned-champions',
+    [],
+  );
+  const [compareIds, setCompareIds] = useState<string[]>([]);
+  const [compareOpen, setCompareOpen] = useState(false);
   const [selectedComp, setSelectedComp] = useState<Comp | null>(null);
   const [selectedItem, setSelectedItem] = useState<CompletedItem | null>(null);
 
@@ -52,11 +65,28 @@ export function App() {
     () => new Map<string, CompletedItem>(itemsDataset.completed.map((i) => [i.id, i])),
     [],
   );
+  const compById = useMemo(() => new Map<string, Comp>(comps.map((c) => [c.id, c])), []);
 
-  const selectedComponentCount = useMemo(
-    () => Object.values(ownedComponents).reduce((sum, n) => sum + n, 0),
-    [ownedComponents],
+  const selectedBadgeCount = useMemo(
+    () =>
+      Object.values(ownedComponents).reduce((sum, n) => sum + n, 0) + ownedChampions.length,
+    [ownedComponents, ownedChampions],
   );
+
+  const toggleCompare = useCallback((compId: string) => {
+    setCompareIds((prev) => {
+      if (prev.includes(compId)) return prev.filter((id) => id !== compId);
+      if (prev.length >= 2) return prev;
+      return [...prev, compId];
+    });
+  }, []);
+
+  const comparedPair = useMemo<[Comp, Comp] | null>(() => {
+    if (compareIds.length !== 2) return null;
+    const a = compById.get(compareIds[0]);
+    const b = compById.get(compareIds[1]);
+    return a && b ? [a, b] : null;
+  }, [compareIds, compById]);
 
   return (
     <div className="min-h-screen bg-[#0b0f17] text-slate-100">
@@ -64,7 +94,9 @@ export function App() {
         metaVersion={metaVersion}
         activeTab={activeTab}
         onTabChange={setActiveTab}
-        selectedComponentCount={selectedComponentCount}
+        selectedBadgeCount={selectedBadgeCount}
+        compactMode={compactMode}
+        onToggleCompact={() => setCompactMode((prev) => !prev)}
       />
 
       <main className="mx-auto max-w-5xl px-3 py-4 sm:px-4">
@@ -76,6 +108,14 @@ export function App() {
             championById={championById}
             traitById={traitById}
             completedById={completedById}
+            compactMode={compactMode}
+            compareIds={compareIds}
+            onToggleCompare={toggleCompare}
+            onOpenCompare={() => setCompareOpen(true)}
+            onClearCompare={() => {
+              setCompareIds([]);
+              setCompareOpen(false);
+            }}
             onSelectComp={setSelectedComp}
             onSelectItem={setSelectedItem}
           />
@@ -83,12 +123,16 @@ export function App() {
           <ItemBuilder
             components={itemsDataset.components}
             completedItems={itemsDataset.completed}
+            champions={champions}
             comps={comps}
             componentById={componentById}
             championById={championById}
             completedById={completedById}
             ownedComponents={ownedComponents}
             onOwnedChange={setOwnedComponents}
+            ownedChampions={ownedChampions}
+            onOwnedChampionsChange={setOwnedChampions}
+            compactMode={compactMode}
             onSelectItem={setSelectedItem}
             onSelectComp={setSelectedComp}
           />
@@ -106,7 +150,22 @@ export function App() {
           championById={championById}
           traitById={traitById}
           completedById={completedById}
+          compactMode={compactMode}
+          onToggleCompact={() => setCompactMode((prev) => !prev)}
           onClose={() => setSelectedComp(null)}
+          onSelectItem={setSelectedItem}
+        />
+      )}
+
+      {compareOpen && comparedPair && (
+        <CompCompareModal
+          compA={comparedPair[0]}
+          compB={comparedPair[1]}
+          championById={championById}
+          traitById={traitById}
+          completedById={completedById}
+          compactMode={compactMode}
+          onClose={() => setCompareOpen(false)}
           onSelectItem={setSelectedItem}
         />
       )}

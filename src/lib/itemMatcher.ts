@@ -5,12 +5,17 @@ export type ComponentCounts = Record<string, number>;
 export interface CompMatchResult {
   comp: Comp;
   score: number;
+  matchedChampions: {
+    championId: string;
+    role: 'carry' | 'tank' | 'support';
+  }[];
   matchedItems: {
     itemId: string;
     championId: string;
     role: 'carry' | 'tank' | 'support';
   }[];
   uniqueMatchedItemIds: string[];
+  reasonLabel: string;
 }
 
 export interface ItemUsageEntry {
@@ -66,23 +71,47 @@ export function recommendCompsForItems(
   comps: readonly Comp[],
   craftableItemIds: ReadonlySet<string>,
 ): CompMatchResult[] {
-  if (craftableItemIds.size === 0) return [];
+  return recommendCompsCombined(comps, craftableItemIds, []);
+}
+
+/**
+ * Combined direction finder: scores & ranks Meta Comps by BOTH owned champions (1-3)
+ * and craftable completed items, returning a concise Vietnamese match reason label.
+ */
+export function recommendCompsCombined(
+  comps: readonly Comp[],
+  craftableItemIds: ReadonlySet<string>,
+  selectedChampionIds: readonly string[],
+): CompMatchResult[] {
+  const champSet = new Set(selectedChampionIds);
+  if (craftableItemIds.size === 0 && champSet.size === 0) return [];
 
   const tierBonus: Record<Comp['tier'], number> = { S: 0.6, A: 0.3, B: 0 };
-  const roleWeight: Record<'carry' | 'tank' | 'support', number> = {
+  const itemRoleWeight: Record<'carry' | 'tank' | 'support', number> = {
     carry: 3,
     tank: 2,
     support: 1,
+  };
+  const champRoleWeight: Record<'carry' | 'tank' | 'support', number> = {
+    carry: 5,
+    tank: 3.5,
+    support: 2,
   };
 
   const results: CompMatchResult[] = [];
 
   for (const comp of comps) {
+    const matchedChampions: CompMatchResult['matchedChampions'] = [];
     const matchedItems: CompMatchResult['matchedItems'] = [];
     const uniqueIds = new Set<string>();
     let score = 0;
 
     for (const unit of comp.units) {
+      if (champSet.has(unit.championId)) {
+        matchedChampions.push({ championId: unit.championId, role: unit.role });
+        score += champRoleWeight[unit.role];
+      }
+
       const seenOnUnit = new Set<string>();
       for (const itemId of unit.items) {
         if (craftableItemIds.has(itemId) && !seenOnUnit.has(itemId)) {
@@ -93,22 +122,42 @@ export function recommendCompsForItems(
             championId: unit.championId,
             role: unit.role,
           });
-          score += roleWeight[unit.role];
+          score += itemRoleWeight[unit.role];
         }
       }
     }
 
-    if (matchedItems.length > 0) {
+    if (matchedChampions.length > 0 || matchedItems.length > 0) {
+      // Synergy bonus when both board units and craftable items align with the same comp
+      if (matchedChampions.length > 0 && matchedItems.length > 0) {
+        score += 2.5;
+      }
+
+      const parts: string[] = [];
+      if (matchedChampions.length > 0) {
+        parts.push(`Khớp ${matchedChampions.length} tướng`);
+      }
+      if (uniqueIds.size > 0) {
+        parts.push(`${uniqueIds.size} đồ chuẩn`);
+      }
+
       results.push({
         comp,
         score: Number((score + tierBonus[comp.tier]).toFixed(2)),
+        matchedChampions,
         matchedItems,
         uniqueMatchedItemIds: [...uniqueIds],
+        reasonLabel: parts.join(' • '),
       });
     }
   }
 
-  return results.sort((a, b) => b.score - a.score || b.matchedItems.length - a.matchedItems.length);
+  return results.sort(
+    (a, b) =>
+      b.score - a.score ||
+      b.matchedChampions.length - a.matchedChampions.length ||
+      b.uniqueMatchedItemIds.length - a.uniqueMatchedItemIds.length,
+  );
 }
 
 /**
