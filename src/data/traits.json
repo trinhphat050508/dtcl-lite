@@ -186,6 +186,16 @@
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_slayer.png"
   },
   {
+    "id": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "breakpoints": [
+      3,
+      5,
+      7
+    ],
+    "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/ui_shared/content/textures/icons/set19/t_traiticon_19_beachpop.png"
+  },
+  {
     "id": "DA_Pentakill19",
     "name": "Pentakill",
     "breakpoints": [

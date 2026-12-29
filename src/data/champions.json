@@ -106,6 +106,7 @@
     "name": "Taric",
     "cost": 1,
     "traits": [
+      "DA_OceanSong19",
       "DA_Juggernaut19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/taric/ui/t_19_taric_teamplanner_portrait.png"
@@ -146,6 +147,7 @@
     "name": "Zoe",
     "cost": 1,
     "traits": [
+      "DA_OceanSong19",
       "DA_Arcanist19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zoe/ui/t_19_zoe_teamplanner_portrait.png"
@@ -166,6 +168,7 @@
     "name": "Ashe",
     "cost": 2,
     "traits": [
+      "DA_OceanSong19",
       "DA_Swiftstriker19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/ashe/ui/t_19_ashe_teamplanner_portrait.png"
@@ -297,6 +300,7 @@
     "name": "Renekton",
     "cost": 2,
     "traits": [
+      "DA_OceanSong19",
       "DA_Frontman19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/renekton/ui/t_19_renekton_teamplanner_portrait.png"
@@ -468,6 +472,7 @@
     "name": "Syndra",
     "cost": 3,
     "traits": [
+      "DA_OceanSong19",
       "DA_Choreographer19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/syndra/ui/t_19_syndra_teamplanner_portrait.png"
@@ -567,6 +572,7 @@
     "name": "Graves",
     "cost": 4,
     "traits": [
+      "DA_OceanSong19",
       "DA_Renegade19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/graves/ui/t_19_graves_teamplanner_portrait.png"
@@ -706,6 +712,7 @@
     "name": "Zac",
     "cost": 4,
     "traits": [
+      "DA_OceanSong19",
       "DA_Juggernaut19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/zac/ui/t_19_zac_teamplanner_portrait.png"
@@ -862,6 +869,7 @@
     "name": "Taliyah",
     "cost": 5,
     "traits": [
+      "DA_OceanSong19",
       "DA_Encore19"
     ],
     "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/champions/taliyah/ui/t_19_taliyah_teamplanner_portrait.png"
