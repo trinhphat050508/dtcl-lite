@@ -240,26 +240,50 @@ export function extractActiveSet(rawCdragon, patchVersion) {
     });
   }
 
-  // 3. Items (8 standard components + craftable completed items)
-  const standardByKey = new Map(STANDARD_COMPONENTS.map((c) => [c.key, c]));
+  // 3. Items (strictly 1 active namespace: 8 standard components + 36 craftable completed items)
   const allItems = Array.isArray(rawCdragon?.items) ? rawCdragon.items : [];
+  const itemsByApiName = new Map();
+  for (const item of allItems) {
+    if (item?.apiName && !itemsByApiName.has(item.apiName)) {
+      itemsByApiName.set(item.apiName, item);
+    }
+  }
+
+  const usesDaNamespace =
+    champions.some((c) => c.id.startsWith('DA_')) ||
+    traits.some((t) => t.id.startsWith('DA_'));
+  const hasAllDaComponents = STANDARD_COMPONENTS.every((c) =>
+    itemsByApiName.has(`DA_Component_${c.key}`),
+  );
+  const hasAllLegacyComponents = STANDARD_COMPONENTS.every((c) =>
+    itemsByApiName.has(`TFT_Item_${c.key}`),
+  );
+
+  // Pick a SINGLE active component prefix so legacy TFT_Item_* and Set 19+ DA_Component_* never duplicate (16 -> 8)
+  const componentPrefix =
+    (usesDaNamespace && hasAllDaComponents) || (!hasAllLegacyComponents && hasAllDaComponents)
+      ? 'DA_Component_'
+      : 'TFT_Item_';
+
   const components = [];
   const componentIdSet = new Set();
-
-  for (const item of allItems) {
-    if (!item?.apiName) continue;
-    const matched = [...standardByKey.entries()].find(([k]) => item.apiName === `TFT_Item_${k}` || item.apiName === `DA_Component_${k}`);
-    if (!matched || componentIdSet.has(item.apiName)) continue;
-    componentIdSet.add(item.apiName);
-    const [, meta] = matched;
+  for (const meta of STANDARD_COMPONENTS) {
+    const apiName = `${componentPrefix}${meta.key}`;
+    const item = itemsByApiName.get(apiName);
+    if (!item) continue;
+    componentIdSet.add(apiName);
     components.push({
-      id: item.apiName,
+      id: apiName,
       name: item.name?.trim() || meta.shortName,
       shortName: meta.shortName,
       stat: meta.stat,
       icon: toAssetUrl(item.icon),
     });
   }
+
+  const curatedSummaryById = new Map(
+    DDRAGON_COMPLETED_RECIPES.map((r) => [r.id, { summary: r.summary, tags: r.tags }]),
+  );
 
   const completed = [];
   const seenRecipePair = new Set();
@@ -268,19 +292,28 @@ export function extractActiveSet(rawCdragon, patchVersion) {
     if (item.composition.length !== 2) continue;
     const [a, b] = item.composition;
     if (!componentIdSet.has(a) || !componentIdSet.has(b)) continue;
-    if (item.apiName.includes('Emblem') || item.apiName.includes('Augment')) continue;
+    if (
+      item.apiName.includes('Emblem') ||
+      item.apiName.includes('Augment') ||
+      item.apiName.includes('Radiant') ||
+      item.apiName.includes('Artifact')
+    ) {
+      continue;
+    }
 
     const pairKey = [a, b].sort().join('+');
     if (seenRecipePair.has(pairKey)) continue;
     seenRecipePair.add(pairKey);
 
-    const summary = cleanDescription(item.desc) || `Trang bị hoàn chỉnh từ ${a} + ${b}.`;
+    const curated = curatedSummaryById.get(item.apiName);
+    const cleanedDesc = cleanDescription(item.desc);
+    const summary = curated?.summary || cleanedDesc || `Trang bị hoàn chỉnh từ ${a} + ${b}.`;
     completed.push({
       id: item.apiName,
       name: item.name.trim(),
       recipe: [a, b],
       summary,
-      tags: inferItemTags(item.name, summary),
+      tags: curated?.tags || inferItemTags(item.name, summary),
       icon: toAssetUrl(item.icon),
     });
   }

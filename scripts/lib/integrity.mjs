@@ -98,11 +98,20 @@ export function reconcileMetaUpdate({
   }
   const validChampionIds = new Set(champions.map((c) => c.id));
 
-  // 3. Clean items & verify completed recipes reference valid components
-  const components = deduplicateById(nextItems?.components ?? []);
+  // 3. Clean items & deduplicate mixed legacy/DA component namespaces if both appear
+  let components = deduplicateById(nextItems?.components ?? []);
+  const hasDaComponents = components.some((c) => c.id.startsWith('DA_Component_'));
+  const hasLegacyComponents = components.some((c) => c.id.startsWith('TFT_Item_'));
+  if (hasDaComponents && hasLegacyComponents) {
+    const preferDa = champions.some((c) => c.id.startsWith('DA_'));
+    components = components.filter((c) =>
+      preferDa ? c.id.startsWith('DA_Component_') : c.id.startsWith('TFT_Item_'),
+    );
+  }
   const validComponentIds = new Set(components.map((c) => c.id));
 
   const completed = [];
+  const seenRecipePair = new Set();
   for (const item of deduplicateById(nextItems?.completed ?? [])) {
     if (
       Array.isArray(item.recipe) &&
@@ -110,7 +119,13 @@ export function reconcileMetaUpdate({
       validComponentIds.has(item.recipe[0]) &&
       validComponentIds.has(item.recipe[1])
     ) {
-      completed.push(item);
+      const pairKey = [...item.recipe].sort().join('+');
+      if (!seenRecipePair.has(pairKey)) {
+        seenRecipePair.add(pairKey);
+        completed.push(item);
+      } else {
+        report.removedCompletedItems += 1;
+      }
     } else {
       report.removedCompletedItems += 1;
     }

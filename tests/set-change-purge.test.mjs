@@ -4,6 +4,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { runMetaUpdate } from '../scripts/update-meta.mjs';
+import { extractActiveSet } from '../scripts/lib/cdragon.mjs';
 import { reconcileMetaUpdate } from '../scripts/lib/integrity.mjs';
 import { validateFullDataset } from '../scripts/lib/schema.mjs';
 
@@ -236,4 +237,70 @@ test('Same-set patch update preserves valid comps while stripping ghost champion
     ['TFT13_Jinx', 'TFT13_Illaoi', 'TFT13_Zoe', 'TFT13_Ezreal'],
   );
   assert.deepEqual(result.comps[0].units[0].items, ['TFT_Item_InfinityEdge']);
+});
+
+test('extractActiveSet deduplicates dual DA_Component_* and TFT_Item_* namespaces to strictly 8 components and 36 recipes', () => {
+  const keys = [
+    'BFSword',
+    'RecurveBow',
+    'NeedlesslyLargeRod',
+    'TearOfTheGoddess',
+    'ChainVest',
+    'NegatronCloak',
+    'GiantsBelt',
+    'SparringGloves',
+  ];
+
+  // Build mock CDragon global items containing BOTH DA_Component_* and legacy TFT_Item_* (16 components + 72 completed)
+  const items = [];
+  for (const k of keys) {
+    items.push({ apiName: `DA_Component_${k}`, name: k });
+    items.push({ apiName: `TFT_Item_${k}`, name: k });
+  }
+  for (let i = 0; i < keys.length; i += 1) {
+    for (let j = i; j < keys.length; j += 1) {
+      items.push({
+        apiName: `DA_Item_${i}_${j}`,
+        name: `DA Item ${i}_${j}`,
+        composition: [`DA_Component_${keys[i]}`, `DA_Component_${keys[j]}`],
+        desc: 'Test item',
+      });
+      items.push({
+        apiName: `TFT_Item_Legacy_${i}_${j}`,
+        name: `Legacy Item ${i}_${j}`,
+        composition: [`TFT_Item_${keys[i]}`, `TFT_Item_${keys[j]}`],
+        desc: 'Legacy item',
+      });
+    }
+  }
+
+  const champions = Array.from({ length: 20 }, (_, idx) => ({
+    apiName: `DA_Champ${idx}_19`,
+    name: `Champ ${idx}`,
+    cost: (idx % 5) + 1,
+    traits: ['DA_Trait19'],
+  }));
+
+  const extracted = extractActiveSet(
+    {
+      setData: [
+        {
+          number: 19,
+          name: 'Set19',
+          mutator: 'TFTSet19',
+          traits: [{ apiName: 'DA_Trait19', name: 'K/DA', effects: [{ minUnits: 3 }] }],
+          champions,
+        },
+      ],
+      items,
+    },
+    '19.2',
+  );
+
+  assert.equal(extracted.items.components.length, 8);
+  assert.equal(extracted.items.completed.length, 36);
+  assert.equal(
+    extracted.items.components.every((c) => c.id.startsWith('DA_Component_')),
+    true,
+  );
 });
