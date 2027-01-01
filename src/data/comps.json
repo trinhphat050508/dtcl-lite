@@ -1,547 +1,13 @@
 [
   {
-    "id": "da-bodyguard19-da-vi19",
-    "name": "Vệ Sĩ 6 — Vi",
+    "id": "da-swiftstriker19-da-mel19",
+    "name": "Tốc Kích 3 — Mel",
     "tier": "S+",
-    "difficulty": "Trung bình",
-    "playstyle": "Reroll",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Bodyguard19",
-        "count": 6
-      },
-      {
-        "traitId": "DA_KDA19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_EDM19",
-        "count": 2
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Vi19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_TitansResolve",
-          "DA_SteraksGage",
-          "DA_Morellonomicon"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Seraphine19_Indie",
-        "role": "carry",
-        "starLevel": 3,
-        "items": [
-          "DA_VoidStaff",
-          "DA_SpearOfShojin",
-          "DA_Morellonomicon"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Jax19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_Bloodthirster"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Nasus19",
-        "role": "tank",
-        "starLevel": 3,
-        "items": [
-          "DA_SpiritVisage",
-          "DA_Crownguard",
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Lillia19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_ProtectorsVow"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Kennen19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_KSante19",
-        "role": "support",
-        "items": [
-          "DA_Crownguard"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Vệ Sĩ và ghép sớm đồ chủ lực cho Vi.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vi 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 6 Vệ Sĩ và đảo góc Vi tránh khống chế."
-    },
-    "avgPlacement": 3.45,
-    "pickRate": 9.6,
-    "top1Rate": 22,
-    "top4Rate": 65.8
-  },
-  {
-    "id": "da-jazz19-da-smeech19",
-    "name": "Jazz 3 — Smeech",
-    "tier": "S+",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Jazz19",
-        "count": 3
-      },
-      {
-        "traitId": "DA_Arcanist19",
-        "count": 2
-      },
-      {
-        "traitId": "DA_IonicSpark19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Smeech19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_GiantSlayer",
-          "DA_TitansResolve",
-          "DA_SteraksGage"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Galio19",
-        "role": "support",
-        "items": [
-          "DA_TitansResolve"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Mel19",
-        "role": "support",
-        "items": [
-          "DA_SpearOfShojin"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Lucian19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Yuumi19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_RabadonsDeathcap",
-          "DA_SpearOfShojin",
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Shyvana19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_SpiritVisage",
-          "DA_GargoyleStoneplate",
-          "DA_WarmogsArmor"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Jinx19",
-        "role": "support",
-        "items": [
-          "DA_GuinsoosRageblade"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Braum19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Jazz và ghép sớm đồ chủ lực cho Smeech.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 3 Jazz và đảo góc Smeech tránh khống chế."
-    },
-    "avgPlacement": 3.5,
-    "pickRate": 10,
-    "top1Rate": 21.5,
-    "top4Rate": 65
-  },
-  {
-    "id": "da-kda19-da-smeech19",
-    "name": "K/DA 4 — Smeech",
-    "tier": "S+",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_KDA19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_Jazz19",
-        "count": 3
-      },
-      {
-        "traitId": "DA_Bodyguard19",
-        "count": 2
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Smeech19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_EdgeOfNight",
-          "DA_TitansResolve",
-          "DA_LastWhisper"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Garen19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_SteraksGage",
-          "DA_SpiritVisage",
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Yuumi19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_VoidStaff",
-          "DA_RedBuff",
-          "DA_Morellonomicon"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_19_Ahri",
-        "role": "support",
-        "items": [
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_KSante19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Illaoi19",
-        "role": "support",
-        "items": [
-          "DA_ProtectorsVow"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Galio19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Smeech.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 4 K/DA và đảo góc Smeech tránh khống chế."
-    },
-    "avgPlacement": 3.55,
-    "pickRate": 10.5,
-    "top1Rate": 21.1,
-    "top4Rate": 64.2
-  },
-  {
-    "id": "da-bodyguard19-da-vladimir19",
-    "name": "Vệ Sĩ 6 — Vladimir",
-    "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
       "Kinh tế",
       "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Bodyguard19",
-        "count": 6
-      },
-      {
-        "traitId": "DA_KDA19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_Arcanist19",
-        "count": 2
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Vladimir19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_ThiefsGloves",
-          "DA_RedBuff",
-          "DA_GuinsoosRageblade"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_ThiefsGloves",
-          "DA_SunfireCape",
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Nasus19",
-        "role": "tank",
-        "starLevel": 3,
-        "items": [
-          "DA_ProtectorsVow",
-          "DA_Crownguard",
-          "DA_SteadfastHeart"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Jax19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_SpearOfShojin"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Seraphine19_Indie",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_Morellonomicon"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_KSante19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Lillia19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Vi19",
-        "role": "support",
-        "items": [
-          "DA_SteraksGage"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Vệ Sĩ và ghép sớm đồ chủ lực cho Vladimir.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vladimir 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 6 Vệ Sĩ và đảo góc Vladimir tránh khống chế."
-    },
-    "avgPlacement": 3.59,
-    "pickRate": 8.8,
-    "top1Rate": 20.6,
-    "top4Rate": 63.6
-  },
-  {
-    "id": "da-swiftstriker19-da-mel19",
-    "name": "Tốc Kích 3 — Mel",
-    "tier": "S",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
     ],
     "coreTraits": [
       {
@@ -657,282 +123,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Mel 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Mel tránh khống chế."
     },
-    "avgPlacement": 3.64,
-    "pickRate": 9.2,
-    "top1Rate": 20.2,
-    "top4Rate": 62.8
-  },
-  {
-    "id": "da-trickshot19-da-vayne19",
-    "name": "Xạ Thuật Sư 4 — Vayne",
-    "tier": "S",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Kinh tế",
-      "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Trickshot19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_Juggernaut19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_Swiftstriker19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Vayne19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_ThiefsGloves",
-          "DA_Bloodthirster",
-          "DA_HandOfJustice"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_TwistedFate19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_GuinsoosRageblade",
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Zac19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_SpiritVisage",
-          "DA_Crownguard",
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Graves19",
-        "role": "support",
-        "items": [
-          "DA_GiantSlayer"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Ekko19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Bard19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Pyke19",
-        "role": "support",
-        "items": [
-          "DA_BlueBuff"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Galio19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_WarmogsArmor"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Xạ Thuật Sư và ghép sớm đồ chủ lực cho Vayne.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vayne 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 4 Xạ Thuật Sư và đảo góc Vayne tránh khống chế."
-    },
-    "avgPlacement": 3.69,
-    "pickRate": 9.6,
-    "top1Rate": 19.7,
-    "top4Rate": 62
-  },
-  {
-    "id": "da-oceansong19-da-taliyah19",
-    "name": "Beach Pop 7 — Taliyah",
-    "tier": "S",
-    "difficulty": "Khó",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Kinh tế",
-      "Trang bị",
-      "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_OceanSong19",
-        "count": 7
-      },
-      {
-        "traitId": "DA_Frontman19",
-        "count": 2
-      },
-      {
-        "traitId": "DA_Choreographer19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Taliyah19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_VoidStaff",
-          "DA_ArchangelsStaff",
-          "DA_SpearOfShojin"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Zac19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_SpiritVisage",
-          "DA_GargoyleStoneplate",
-          "DA_Crownguard"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Renekton19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_ThiefsGloves",
-          "DA_Crownguard",
-          "DA_RabadonsDeathcap"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Taric19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_MissFortune19",
-        "role": "support",
-        "items": [
-          "DA_StrikersFlail"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Nunu19",
-        "role": "support",
-        "items": [
-          "DA_Bloodthirster"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Rakan19",
-        "role": "support",
-        "items": [
-          "DA_Morellonomicon"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Garen19",
-        "role": "support",
-        "items": [
-          "DA_SteraksGage"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Beach Pop và ghép sớm đồ chủ lực cho Taliyah.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Taliyah 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 7 Beach Pop và đảo góc Taliyah tránh khống chế."
-    },
-    "avgPlacement": 3.74,
-    "pickRate": 8,
-    "top1Rate": 19.3,
-    "top4Rate": 61.2
+    "avgPlacement": 1.5,
+    "pickRate": 0.4,
+    "top1Rate": 50,
+    "top4Rate": 100
   },
   {
     "id": "da-heavenscale19-da-missfortune19",
     "name": "Cổ Phong 4 — Miss Fortune",
-    "tier": "S",
+    "tier": "S+",
     "difficulty": "Khó",
-    "playstyle": "Fast 8",
+    "playstyle": "Fast 9",
     "augmentTags": [
       "Kinh tế",
       "Trang bị",
@@ -1051,18 +252,18 @@
     ],
     "notes": {
       "early": "Giữ máu đầu trận quanh khung Cổ Phong và ghép sớm đồ chủ lực cho Miss Fortune.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Miss Fortune 2★ cùng chống chịu chính.",
+      "mid": "Giữ chuỗi và tích kinh tế lên cấp 8–9 sớm, ưu tiên ghép đồ đa dụng cầm tạm.",
       "late": "Hoàn thiện mốc 4 Cổ Phong và đảo góc Miss Fortune tránh khống chế."
     },
-    "avgPlacement": 3.79,
-    "pickRate": 8.4,
-    "top1Rate": 18.8,
-    "top4Rate": 60.4
+    "avgPlacement": 1.5,
+    "pickRate": 0.4,
+    "top1Rate": 50,
+    "top4Rate": 100
   },
   {
-    "id": "da-demonvision19-da-pyke19",
-    "name": "Rock 5 — Pyke",
-    "tier": "S",
+    "id": "da-illbeats19-da-twistedfate19",
+    "name": "Illbeats 4 — Twisted Fate",
+    "tier": "S+",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
@@ -1071,27 +272,27 @@
     ],
     "coreTraits": [
       {
+        "traitId": "DA_Illbeats19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Trickshot19",
+        "count": 4
+      },
+      {
         "traitId": "DA_DemonVision19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_Renegade19",
-        "count": 2
-      },
-      {
-        "traitId": "DA_Arcanist19",
-        "count": 2
+        "count": 3
       }
     ],
     "units": [
       {
-        "championId": "DA_Pyke19",
+        "championId": "DA_TwistedFate19",
         "role": "carry",
         "starLevel": 2,
         "items": [
-          "DA_SteraksGage",
-          "DA_InfinityEdge",
-          "DA_EdgeOfNight"
+          "DA_JeweledGauntlet",
+          "DA_HextechGunblade",
+          "DA_BlueBuff"
         ],
         "pos": [
           3,
@@ -1099,13 +300,11 @@
         ]
       },
       {
-        "championId": "DA_Locke19",
-        "role": "carry",
-        "starLevel": 2,
+        "championId": "DA_Swain19",
+        "role": "support",
+        "starLevel": 3,
         "items": [
-          "DA_ThiefsGloves",
-          "DA_IonicSpark",
-          "DA_VoidStaff"
+          "DA_IonicSpark"
         ],
         "pos": [
           3,
@@ -1113,10 +312,13 @@
         ]
       },
       {
-        "championId": "DA_Vayne19",
-        "role": "support",
+        "championId": "DA_Draven19",
+        "role": "carry",
+        "starLevel": 3,
         "items": [
-          "DA_LastWhisper"
+          "DA_LastWhisper",
+          "DA_InfinityEdge",
+          "DA_SpearOfShojin"
         ],
         "pos": [
           3,
@@ -1124,164 +326,36 @@
         ]
       },
       {
-        "championId": "DA_TwistedFate19",
-        "role": "support",
+        "championId": "DA_Braum19",
+        "role": "tank",
+        "starLevel": 3,
         "items": [
-          "DA_GiantSlayer"
+          "DA_Crownguard",
+          "DA_SpiritVisage",
+          "DA_SteadfastHeart"
         ],
         "pos": [
-          3,
-          1
+          0,
+          3
         ]
       },
       {
-        "championId": "DA_Swain19",
+        "championId": "DA_Vayne19",
         "role": "support",
         "items": [
           "DA_ThiefsGloves"
         ],
         "pos": [
           3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Yorick19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_ProtectorsVow",
-          "DA_WarmogsArmor",
-          "DA_Crownguard"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Mel19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Olaf19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Rock và ghép sớm đồ chủ lực cho Pyke.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Pyke 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 5 Rock và đảo góc Pyke tránh khống chế."
-    },
-    "avgPlacement": 3.83,
-    "pickRate": 8.8,
-    "top1Rate": 33.3,
-    "top4Rate": 59.7
-  },
-  {
-    "id": "da-juggernaut19-da-vayne19",
-    "name": "Dũng Sĩ 4 — Vayne",
-    "tier": "A",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Kinh tế",
-      "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Juggernaut19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_DemonVision19",
-        "count": 3
-      },
-      {
-        "traitId": "DA_Trickshot19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Vayne19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_GuinsoosRageblade",
-          "DA_Deathblade",
-          "DA_KrakensFury"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Zac19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_AdaptiveHelm",
-          "DA_SpiritVisage",
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Graves19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_Deathblade",
-          "DA_HandOfJustice",
-          "DA_SteraksGage"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Pyke19",
-        "role": "support",
-        "items": [
-          "DA_EdgeOfNight"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Yorick19",
-        "role": "support",
-        "items": [
-          "DA_WarmogsArmor"
-        ],
-        "pos": [
-          3,
           1
         ]
       },
       {
-        "championId": "DA_TwistedFate19",
+        "championId": "DA_Kaisa19",
         "role": "support",
+        "starLevel": 3,
         "items": [
-          "DA_LastWhisper"
+          "DA_GuinsoosRageblade"
         ],
         "pos": [
           3,
@@ -1289,10 +363,10 @@
         ]
       },
       {
-        "championId": "DA_Olaf19",
+        "championId": "DA_Illaoi19",
         "role": "support",
         "items": [
-          "DA_SteadfastHeart"
+          "DA_DragonsClaw"
         ],
         "pos": [
           3,
@@ -1300,7 +374,7 @@
         ]
       },
       {
-        "championId": "DA_Taric19",
+        "championId": "DA_Olaf19",
         "role": "support",
         "items": [],
         "pos": [
@@ -1310,19 +384,19 @@
       }
     ],
     "notes": {
-      "early": "Giữ máu đầu trận quanh khung Dũng Sĩ và ghép sớm đồ chủ lực cho Vayne.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vayne 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 4 Dũng Sĩ và đảo góc Vayne tránh khống chế."
+      "early": "Giữ máu đầu trận quanh khung Illbeats và ghép sớm đồ chủ lực cho Twisted Fate.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Twisted Fate 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 4 Illbeats và đảo góc Twisted Fate tránh khống chế."
     },
-    "avgPlacement": 3.88,
-    "pickRate": 7.2,
-    "top1Rate": 25,
-    "top4Rate": 58.9
+    "avgPlacement": 1.5,
+    "pickRate": 0.4,
+    "top1Rate": 50,
+    "top4Rate": 100
   },
   {
     "id": "da-kda19-da-qiyana19",
     "name": "K/DA 7 — Qiyana",
-    "tier": "A",
+    "tier": "S+",
     "difficulty": "Dễ",
     "playstyle": "Reroll",
     "augmentTags": [
@@ -1359,6 +433,20 @@
         ]
       },
       {
+        "championId": "DA_Evelynn19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_JeweledGauntlet",
+          "DA_IonicSpark"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
         "championId": "DA_Gragas19",
         "role": "tank",
         "starLevel": 3,
@@ -1370,20 +458,6 @@
         "pos": [
           0,
           3
-        ]
-      },
-      {
-        "championId": "DA_Evelynn19",
-        "role": "carry",
-        "starLevel": 3,
-        "items": [
-          "DA_JeweledGauntlet",
-          "DA_Morellonomicon",
-          "DA_IonicSpark"
-        ],
-        "pos": [
-          3,
-          0
         ]
       },
       {
@@ -1441,277 +515,15 @@
       "mid": "Slow-roll giữ mốc 50 vàng để nâng Qiyana lên 3★ và hoàn thiện hàng trước.",
       "late": "Hoàn thiện mốc 7 K/DA và đảo góc Qiyana tránh khống chế."
     },
-    "avgPlacement": 3.93,
-    "pickRate": 7.6,
+    "avgPlacement": 2,
+    "pickRate": 0.4,
     "top1Rate": 0,
-    "top4Rate": 58.1
-  },
-  {
-    "id": "da-kda19-da-yuumi19",
-    "name": "K/DA 5 — Yuumi",
-    "tier": "A",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_KDA19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_Choreographer19",
-        "count": 3
-      },
-      {
-        "traitId": "DA_Bodyguard19",
-        "count": 2
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Yuumi19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_VoidStaff",
-          "DA_JeweledGauntlet",
-          "DA_SpearOfShojin"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Garen19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_GargoyleStoneplate",
-          "DA_SteraksGage",
-          "DA_SteadfastHeart"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_ThiefsGloves",
-          "DA_BlueBuff",
-          "DA_GuinsoosRageblade"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_KSante19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Illaoi19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Lucian19",
-        "role": "support",
-        "items": [
-          "DA_RedBuff"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_DrMundo19",
-        "role": "support",
-        "items": [
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_19_Ahri",
-        "role": "support",
-        "items": [
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Yuumi.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Yuumi 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 5 K/DA và đảo góc Yuumi tránh khống chế."
-    },
-    "avgPlacement": 3.98,
-    "pickRate": 8,
-    "top1Rate": 17,
-    "top4Rate": 57.3
-  },
-  {
-    "id": "da-swiftstriker19-da-smeech19",
-    "name": "Tốc Kích 3 — Smeech",
-    "tier": "A",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Kinh tế",
-      "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Swiftstriker19",
-        "count": 3
-      },
-      {
-        "traitId": "DA_DemonVision19",
-        "count": 3
-      },
-      {
-        "traitId": "DA_Pentakill19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Smeech19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_SteraksGage",
-          "DA_InfinityEdge",
-          "DA_HextechGunblade"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Kayle19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_JeweledGauntlet",
-          "DA_RabadonsDeathcap",
-          "DA_GuinsoosRageblade"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Yorick19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_GargoyleStoneplate",
-          "DA_Crownguard",
-          "DA_SteadfastHeart"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Swain19",
-        "role": "support",
-        "items": [
-          "DA_IonicSpark"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Locke19",
-        "role": "support",
-        "items": [
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Galio19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Olaf19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Rakan19",
-        "role": "support",
-        "items": [
-          "DA_RabadonsDeathcap"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Tốc Kích và ghép sớm đồ chủ lực cho Smeech.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Smeech tránh khống chế."
-    },
-    "avgPlacement": 4.03,
-    "pickRate": 6.3,
-    "top1Rate": 33.3,
-    "top4Rate": 56.5
+    "top4Rate": 100
   },
   {
     "id": "da-jazz19-da-pyke19",
     "name": "Jazz 3 — Pyke",
-    "tier": "A",
+    "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
@@ -1834,410 +646,20 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Pyke 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Jazz và đảo góc Pyke tránh khống chế."
     },
-    "avgPlacement": 4.07,
-    "pickRate": 6.8,
-    "top1Rate": 16,
-    "top4Rate": 55.9
-  },
-  {
-    "id": "da-heavenscale19-da-leesin19",
-    "name": "Cổ Phong 4 — Lee Sin",
-    "tier": "A",
-    "difficulty": "Khó",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Kinh tế",
-      "Trang bị",
-      "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Heavenscale19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_Hitmaker19",
-        "count": 2
-      },
-      {
-        "traitId": "DA_Manager19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_LeeSin19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_Quicksilver",
-          "DA_SteraksGage",
-          "DA_Bloodthirster"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Wukong19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_WarmogsArmor",
-          "DA_SteadfastHeart",
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Xayah19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_BlueBuff",
-          "DA_InfinityEdge",
-          "DA_Deathblade"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Janna19",
-        "role": "support",
-        "items": [
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_DrMundo19",
-        "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Galio19",
-        "role": "support",
-        "items": [
-          "DA_Evenshroud"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "support",
-        "items": [
-          "DA_WarmogsArmor"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Rell19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Cổ Phong và ghép sớm đồ chủ lực cho Lee Sin.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Lee Sin 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 4 Cổ Phong và đảo góc Lee Sin tránh khống chế."
-    },
-    "avgPlacement": 4.12,
-    "pickRate": 7.2,
-    "top1Rate": 15.6,
-    "top4Rate": 55.1
-  },
-  {
-    "id": "da-kda19-da-graves19",
-    "name": "K/DA 7 — Graves",
-    "tier": "A",
-    "difficulty": "Trung bình",
-    "playstyle": "Reroll",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_KDA19",
-        "count": 7
-      },
-      {
-        "traitId": "DA_Renegade19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_TrueDamage19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Graves19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_LastWhisper",
-          "DA_SteraksGage",
-          "DA_EdgeOfNight"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Evelynn19",
-        "role": "carry",
-        "starLevel": 3,
-        "items": [
-          "DA_JeweledGauntlet",
-          "DA_BlueBuff",
-          "DA_NashorsTooth"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Gragas19",
-        "role": "tank",
-        "starLevel": 3,
-        "items": [
-          "DA_GargoyleStoneplate",
-          "DA_Crownguard",
-          "DA_Evenshroud"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Qiyana19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_EdgeOfNight"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Ekko19",
-        "role": "support",
-        "items": [
-          "DA_Crownguard"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Kennen19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Aurora19",
-        "role": "support",
-        "items": [
-          "DA_RedBuff"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Graves.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Graves 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 7 K/DA và đảo góc Graves tránh khống chế."
-    },
-    "avgPlacement": 4.17,
-    "pickRate": 5.5,
-    "top1Rate": 15.1,
-    "top4Rate": 54.3
-  },
-  {
-    "id": "da-illbeats19-da-draven19",
-    "name": "Illbeats 4 — Draven",
-    "tier": "A",
-    "difficulty": "Dễ",
-    "playstyle": "Reroll",
-    "augmentTags": [
-      "Kinh tế",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_Illbeats19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_Trickshot19",
-        "count": 4
-      },
-      {
-        "traitId": "DA_DemonVision19",
-        "count": 3
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_Draven19",
-        "role": "carry",
-        "starLevel": 3,
-        "items": [
-          "DA_InfinityEdge",
-          "DA_Deathblade",
-          "DA_LastWhisper"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Vayne19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Braum19",
-        "role": "tank",
-        "starLevel": 3,
-        "items": [
-          "DA_GargoyleStoneplate",
-          "DA_Crownguard",
-          "DA_SpiritVisage"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Swain19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_Evenshroud"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Kaisa19",
-        "role": "carry",
-        "starLevel": 3,
-        "items": [
-          "DA_GuinsoosRageblade",
-          "DA_Deathblade",
-          "DA_InfinityEdge"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Illaoi19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Olaf19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_TwistedFate19",
-        "role": "support",
-        "items": [
-          "DA_TitansResolve"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung Illbeats và ghép sớm đồ chủ lực cho Draven.",
-      "mid": "Slow-roll giữ mốc 50 vàng để nâng Draven lên 3★ và hoàn thiện hàng trước.",
-      "late": "Hoàn thiện mốc 4 Illbeats và đảo góc Draven tránh khống chế."
-    },
-    "avgPlacement": 4.22,
-    "pickRate": 6,
-    "top1Rate": 14.7,
-    "top4Rate": 53.5
+    "avgPlacement": 2,
+    "pickRate": 0.4,
+    "top1Rate": 50,
+    "top4Rate": 100
   },
   {
     "id": "da-renegade19-da-aurora19",
     "name": "Ngoại Đạo 3 — Aurora",
-    "tier": "A",
+    "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
+      "Kinh tế",
+      "Giao tranh"
     ],
     "coreTraits": [
       {
@@ -2259,8 +681,8 @@
         "role": "carry",
         "starLevel": 2,
         "items": [
-          "DA_JeweledGauntlet",
           "DA_NashorsTooth",
+          "DA_JeweledGauntlet",
           "DA_RabadonsDeathcap"
         ],
         "pos": [
@@ -2283,17 +705,28 @@
         ]
       },
       {
-        "championId": "DA_Locke19",
+        "championId": "DA_Mel19",
         "role": "carry",
         "starLevel": 2,
         "items": [
-          "DA_EdgeOfNight",
-          "DA_IonicSpark",
-          "DA_ThiefsGloves"
+          "DA_Morellonomicon",
+          "DA_ProtectorsVow",
+          "DA_AdaptiveHelm"
         ],
         "pos": [
           3,
           0
+        ]
+      },
+      {
+        "championId": "DA_Locke19",
+        "role": "support",
+        "items": [
+          "DA_EdgeOfNight"
+        ],
+        "pos": [
+          3,
+          5
         ]
       },
       {
@@ -2304,7 +737,7 @@
         ],
         "pos": [
           3,
-          5
+          1
         ]
       },
       {
@@ -2313,15 +746,6 @@
         "items": [
           "DA_Bloodthirster"
         ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Mel19",
-        "role": "support",
-        "items": [],
         "pos": [
           3,
           4
@@ -2351,20 +775,20 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Aurora 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Ngoại Đạo và đảo góc Aurora tránh khống chế."
     },
-    "avgPlacement": 4.26,
-    "pickRate": 6.4,
-    "top1Rate": 33.3,
-    "top4Rate": 52.8
+    "avgPlacement": 2.2,
+    "pickRate": 1.1,
+    "top1Rate": 40,
+    "top4Rate": 100
   },
   {
-    "id": "da-kda19-da-evelynn19",
-    "name": "K/DA 7 — Evelynn",
-    "tier": "B",
-    "difficulty": "Dễ",
-    "playstyle": "Reroll",
+    "id": "da-kda19-da-graves19",
+    "name": "K/DA 7 — Graves",
+    "tier": "S",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Kinh tế",
-      "Trang bị"
+      "Giao tranh"
     ],
     "coreTraits": [
       {
@@ -2373,7 +797,7 @@
       },
       {
         "traitId": "DA_Renegade19",
-        "count": 4
+        "count": 5
       },
       {
         "traitId": "DA_TrueDamage19",
@@ -2382,17 +806,31 @@
     ],
     "units": [
       {
+        "championId": "DA_Graves19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_LastWhisper",
+          "DA_EdgeOfNight",
+          "DA_Deathblade"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
         "championId": "DA_Evelynn19",
         "role": "carry",
         "starLevel": 3,
         "items": [
           "DA_JeweledGauntlet",
-          "DA_SpearOfShojin",
+          "DA_NashorsTooth",
           "DA_RabadonsDeathcap"
         ],
         "pos": [
           3,
-          6
+          0
         ]
       },
       {
@@ -2400,273 +838,8 @@
         "role": "tank",
         "starLevel": 3,
         "items": [
-          "DA_SunfireCape",
-          "DA_Evenshroud",
-          "DA_Crownguard"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Qiyana19",
-        "role": "carry",
-        "starLevel": 3,
-        "items": [
-          "DA_HandOfJustice",
-          "DA_EdgeOfNight",
-          "DA_InfinityEdge"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Ekko19",
-        "role": "support",
-        "items": [
-          "DA_Crownguard"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Kennen19",
-        "role": "support",
-        "items": [],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Graves19",
-        "role": "support",
-        "items": [
-          "DA_LastWhisper"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_KSante19",
-        "role": "support",
-        "items": [
-          "DA_TitansResolve"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Aurora19",
-        "role": "support",
-        "items": [
-          "DA_VoidStaff"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Evelynn.",
-      "mid": "Slow-roll giữ mốc 50 vàng để nâng Evelynn lên 3★ và hoàn thiện hàng trước.",
-      "late": "Hoàn thiện mốc 7 K/DA và đảo góc Evelynn tránh khống chế."
-    },
-    "avgPlacement": 4.31,
-    "pickRate": 4.7,
-    "top1Rate": 20,
-    "top4Rate": 52
-  },
-  {
-    "id": "da-truedamage19-da-missfortune19",
-    "name": "True Damage 5 — Miss Fortune",
-    "tier": "B",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Kinh tế",
-      "Giao tranh"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_TrueDamage19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_Hitmaker19",
-        "count": 2
-      },
-      {
-        "traitId": "DA_Bodyguard19",
-        "count": 2
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_MissFortune19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_LastWhisper",
-          "DA_SpearOfShojin",
-          "DA_GuinsoosRageblade"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Yasuo19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_EdgeOfNight",
-          "DA_ThiefsGloves",
-          "DA_Deathblade"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Akali_TrueDamage19",
-        "role": "support",
-        "items": [
-          "DA_JeweledGauntlet"
-        ],
-        "pos": [
-          3,
-          5
-        ]
-      },
-      {
-        "championId": "DA_Ekko19",
-        "role": "support",
-        "items": [
-          "DA_SunfireCape"
-        ],
-        "pos": [
-          3,
-          1
-        ]
-      },
-      {
-        "championId": "DA_Senna19",
-        "role": "support",
-        "starLevel": 3,
-        "items": [
-          "DA_SpearOfShojin"
-        ],
-        "pos": [
-          3,
-          4
-        ]
-      },
-      {
-        "championId": "DA_Kennen19",
-        "role": "support",
-        "items": [
-          "DA_Evenshroud"
-        ],
-        "pos": [
-          3,
-          2
-        ]
-      },
-      {
-        "championId": "DA_Amumu19",
-        "role": "tank",
-        "starLevel": 3,
-        "items": [
           "DA_GargoyleStoneplate",
-          "DA_TitansResolve",
-          "DA_ProtectorsVow"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_KSante19",
-        "role": "support",
-        "items": [
-          "DA_GargoyleStoneplate"
-        ],
-        "pos": [
-          3,
-          3
-        ]
-      }
-    ],
-    "notes": {
-      "early": "Giữ máu đầu trận quanh khung True Damage và ghép sớm đồ chủ lực cho Miss Fortune.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Miss Fortune 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 5 True Damage và đảo góc Miss Fortune tránh khống chế."
-    },
-    "avgPlacement": 4.36,
-    "pickRate": 5.2,
-    "top1Rate": 13.3,
-    "top4Rate": 51.2
-  },
-  {
-    "id": "da-kda19-da-19-ahri",
-    "name": "K/DA 5 — Ahri",
-    "tier": "B",
-    "difficulty": "Trung bình",
-    "playstyle": "Fast 8",
-    "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
-    ],
-    "coreTraits": [
-      {
-        "traitId": "DA_KDA19",
-        "count": 5
-      },
-      {
-        "traitId": "DA_Bodyguard19",
-        "count": 2
-      },
-      {
-        "traitId": "DA_Frontman19",
-        "count": 2
-      }
-    ],
-    "units": [
-      {
-        "championId": "DA_19_Ahri",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_JeweledGauntlet",
-          "DA_SpearOfShojin",
-          "DA_NashorsTooth"
-        ],
-        "pos": [
-          3,
-          6
-        ]
-      },
-      {
-        "championId": "DA_Leona19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_SteadfastHeart",
-          "DA_GargoyleStoneplate",
+          "DA_Crownguard",
           "DA_AdaptiveHelm"
         ],
         "pos": [
@@ -2675,59 +848,50 @@
         ]
       },
       {
-        "championId": "DA_Garen19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_SteraksGage",
-          "DA_GargoyleStoneplate",
-          "DA_Crownguard"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Galio19",
+        "championId": "DA_Qiyana19",
         "role": "support",
-        "items": [],
+        "starLevel": 3,
+        "items": [
+          "DA_EdgeOfNight"
+        ],
         "pos": [
           3,
           5
         ]
       },
       {
-        "championId": "DA_Lucian19",
+        "championId": "DA_Ekko19",
         "role": "support",
-        "items": [],
+        "items": [
+          "DA_Crownguard"
+        ],
         "pos": [
           3,
           1
         ]
       },
       {
-        "championId": "DA_Yuumi19",
+        "championId": "DA_Kennen19",
         "role": "support",
-        "items": [
-          "DA_VoidStaff"
-        ],
+        "items": [],
         "pos": [
           3,
           4
         ]
       },
       {
-        "championId": "DA_Illaoi19",
+        "championId": "DA_Aurora19",
         "role": "support",
-        "items": [],
+        "items": [
+          "DA_RedBuff"
+        ],
         "pos": [
           3,
           2
         ]
       },
       {
-        "championId": "DA_KSante19",
+        "championId": "DA_Leona19",
         "role": "support",
         "items": [],
         "pos": [
@@ -2737,48 +901,48 @@
       }
     ],
     "notes": {
-      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Ahri.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Ahri 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 5 K/DA và đảo góc Ahri tránh khống chế."
+      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Graves.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Graves 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 7 K/DA và đảo góc Graves tránh khống chế."
     },
-    "avgPlacement": 4.41,
-    "pickRate": 5.6,
-    "top1Rate": 18.2,
-    "top4Rate": 50.4
+    "avgPlacement": 2.25,
+    "pickRate": 2.5,
+    "top1Rate": 33.3,
+    "top4Rate": 100
   },
   {
-    "id": "da-virtuosos19-da-vladimir19",
-    "name": "Cổ Điển 4 — Vladimir",
-    "tier": "B",
+    "id": "da-trickshot19-da-vayne19",
+    "name": "Xạ Thuật Sư 4 — Vayne",
+    "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
+      "Kinh tế",
+      "Giao tranh"
     ],
     "coreTraits": [
       {
-        "traitId": "DA_Virtuosos19",
+        "traitId": "DA_Trickshot19",
         "count": 4
       },
       {
-        "traitId": "DA_Arcanist19",
-        "count": 2
+        "traitId": "DA_Juggernaut19",
+        "count": 4
       },
       {
-        "traitId": "DA_Jazz19",
+        "traitId": "DA_KDA19",
         "count": 3
       }
     ],
     "units": [
       {
-        "championId": "DA_Vladimir19",
+        "championId": "DA_Vayne19",
         "role": "carry",
         "starLevel": 2,
         "items": [
-          "DA_SpearOfShojin",
-          "DA_JeweledGauntlet",
-          "DA_RedBuff"
+          "DA_GuinsoosRageblade",
+          "DA_ThiefsGloves",
+          "DA_Bloodthirster"
         ],
         "pos": [
           3,
@@ -2786,27 +950,12 @@
         ]
       },
       {
-        "championId": "DA_Thresh19",
-        "role": "tank",
-        "starLevel": 2,
-        "items": [
-          "DA_GargoyleStoneplate",
-          "DA_Crownguard",
-          "DA_WarmogsArmor"
-        ],
-        "pos": [
-          0,
-          3
-        ]
-      },
-      {
-        "championId": "DA_Jhin19",
+        "championId": "DA_TwistedFate19",
         "role": "carry",
         "starLevel": 2,
         "items": [
-          "DA_InfinityEdge",
-          "DA_LastWhisper",
-          "DA_StrikersFlail"
+          "DA_GuinsoosRageblade",
+          "DA_JeweledGauntlet"
         ],
         "pos": [
           3,
@@ -2814,10 +963,11 @@
         ]
       },
       {
-        "championId": "DA_Nasus19",
+        "championId": "DA_Draven19",
         "role": "support",
+        "starLevel": 3,
         "items": [
-          "DA_GargoyleStoneplate"
+          "DA_BlueBuff"
         ],
         "pos": [
           3,
@@ -2825,10 +975,11 @@
         ]
       },
       {
-        "championId": "DA_Galio19",
+        "championId": "DA_Braum19",
         "role": "support",
+        "starLevel": 3,
         "items": [
-          "DA_Bloodthirster"
+          "DA_Crownguard"
         ],
         "pos": [
           3,
@@ -2836,21 +987,20 @@
         ]
       },
       {
-        "championId": "DA_Mel19",
+        "championId": "DA_Olaf19",
         "role": "support",
-        "items": [
-          "DA_Morellonomicon"
-        ],
+        "items": [],
         "pos": [
           3,
           4
         ]
       },
       {
-        "championId": "DA_KSante19",
+        "championId": "DA_Kaisa19",
         "role": "support",
+        "starLevel": 3,
         "items": [
-          "DA_ProtectorsVow"
+          "DA_GuinsoosRageblade"
         ],
         "pos": [
           3,
@@ -2858,7 +1008,150 @@
         ]
       },
       {
+        "championId": "DA_Zac19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Crownguard",
+          "DA_SpiritVisage"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Yorick19",
+        "role": "support",
+        "items": [
+          "DA_SpiritVisage"
+        ],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Xạ Thuật Sư và ghép sớm đồ chủ lực cho Vayne.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vayne 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 4 Xạ Thuật Sư và đảo góc Vayne tránh khống chế."
+    },
+    "avgPlacement": 2.25,
+    "pickRate": 0.8,
+    "top1Rate": 50,
+    "top4Rate": 75
+  },
+  {
+    "id": "da-jazz19-da-smeech19",
+    "name": "Jazz 3 — Smeech",
+    "tier": "S",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Jazz19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Arcanist19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_DemonVision19",
+        "count": 3
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Smeech19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_GiantSlayer",
+          "DA_LastWhisper"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_TitansResolve",
+          "DA_IonicSpark",
+          "DA_Crownguard"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Mel19",
+        "role": "support",
+        "items": [
+          "DA_SpearOfShojin"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
         "championId": "DA_Lucian19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Bard19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_GiantSlayer",
+          "DA_StrikersFlail"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Swain19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Yuumi19",
+        "role": "support",
+        "items": [
+          "DA_RabadonsDeathcap"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Jinx19",
         "role": "support",
         "items": [
           "DA_LastWhisper"
@@ -2870,49 +1163,48 @@
       }
     ],
     "notes": {
-      "early": "Giữ máu đầu trận quanh khung Cổ Điển và ghép sớm đồ chủ lực cho Vladimir.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vladimir 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 4 Cổ Điển và đảo góc Vladimir tránh khống chế."
+      "early": "Giữ máu đầu trận quanh khung Jazz và ghép sớm đồ chủ lực cho Smeech.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 3 Jazz và đảo góc Smeech tránh khống chế."
     },
-    "avgPlacement": 4.46,
-    "pickRate": 3.9,
-    "top1Rate": 33.3,
-    "top4Rate": 49.6
+    "avgPlacement": 2.29,
+    "pickRate": 1.5,
+    "top1Rate": 57.1,
+    "top4Rate": 85.7
   },
   {
-    "id": "da-heavenscale19-da-janna19",
-    "name": "Cổ Phong 4 — Janna",
-    "tier": "B",
-    "difficulty": "Khó",
+    "id": "da-swiftstriker19-da-smeech19",
+    "name": "Tốc Kích 3 — Smeech",
+    "tier": "A",
+    "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
       "Kinh tế",
-      "Trang bị",
       "Giao tranh"
     ],
     "coreTraits": [
       {
-        "traitId": "DA_Heavenscale19",
-        "count": 4
+        "traitId": "DA_Swiftstriker19",
+        "count": 3
       },
       {
-        "traitId": "DA_Hitmaker19",
-        "count": 2
+        "traitId": "DA_DemonVision19",
+        "count": 3
       },
       {
-        "traitId": "DA_Bodyguard19",
-        "count": 2
+        "traitId": "DA_Pentakill19",
+        "count": 3
       }
     ],
     "units": [
       {
-        "championId": "DA_Janna19",
+        "championId": "DA_Smeech19",
         "role": "carry",
         "starLevel": 2,
         "items": [
-          "DA_JeweledGauntlet",
-          "DA_SpearOfShojin",
-          "DA_StrikersFlail"
+          "DA_HextechGunblade",
+          "DA_Deathblade",
+          "DA_SteraksGage"
         ],
         "pos": [
           3,
@@ -2920,21 +1212,7 @@
         ]
       },
       {
-        "championId": "DA_Xayah19",
-        "role": "carry",
-        "starLevel": 2,
-        "items": [
-          "DA_InfinityEdge",
-          "DA_BlueBuff",
-          "DA_SpearOfShojin"
-        ],
-        "pos": [
-          3,
-          0
-        ]
-      },
-      {
-        "championId": "DA_Wukong19",
+        "championId": "DA_Yorick19",
         "role": "tank",
         "starLevel": 2,
         "items": [
@@ -2948,10 +1226,24 @@
         ]
       },
       {
-        "championId": "DA_LeeSin19",
+        "championId": "DA_Kayle19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_RedBuff",
+          "DA_RabadonsDeathcap"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Locke19",
         "role": "support",
         "items": [
-          "DA_InfinityEdge"
+          "DA_ThiefsGloves"
         ],
         "pos": [
           3,
@@ -2959,41 +1251,39 @@
         ]
       },
       {
-        "championId": "DA_Rell19",
+        "championId": "DA_Swain19",
         "role": "support",
-        "items": [],
+        "items": [
+          "DA_IonicSpark"
+        ],
         "pos": [
           3,
           1
         ]
       },
       {
-        "championId": "DA_KSante19",
+        "championId": "DA_Galio19",
         "role": "support",
-        "items": [
-          "DA_ThiefsGloves"
-        ],
+        "items": [],
         "pos": [
           3,
           4
         ]
       },
       {
-        "championId": "DA_Leona19",
+        "championId": "DA_Olaf19",
         "role": "support",
-        "items": [
-          "DA_WarmogsArmor"
-        ],
+        "items": [],
         "pos": [
           3,
           2
         ]
       },
       {
-        "championId": "DA_Alune19",
+        "championId": "DA_Mel19",
         "role": "support",
         "items": [
-          "DA_Morellonomicon"
+          "DA_VoidStaff"
         ],
         "pos": [
           3,
@@ -3002,24 +1292,24 @@
       }
     ],
     "notes": {
-      "early": "Giữ máu đầu trận quanh khung Cổ Phong và ghép sớm đồ chủ lực cho Janna.",
-      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Janna 2★ cùng chống chịu chính.",
-      "late": "Hoàn thiện mốc 4 Cổ Phong và đảo góc Janna tránh khống chế."
+      "early": "Giữ máu đầu trận quanh khung Tốc Kích và ghép sớm đồ chủ lực cho Smeech.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Smeech tránh khống chế."
     },
-    "avgPlacement": 4.5,
-    "pickRate": 4.3,
-    "top1Rate": 0,
-    "top4Rate": 49
+    "avgPlacement": 2.5,
+    "pickRate": 0.8,
+    "top1Rate": 25,
+    "top4Rate": 100
   },
   {
     "id": "da-swiftstriker19-da-locke19",
     "name": "Tốc Kích 3 — Locke",
-    "tier": "B",
+    "tier": "A",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
-      "Giao tranh",
-      "Trang bị"
+      "Kinh tế",
+      "Giao tranh"
     ],
     "coreTraits": [
       {
@@ -3135,9 +1425,1712 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Locke 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Locke tránh khống chế."
     },
-    "avgPlacement": 4.55,
-    "pickRate": 4.8,
+    "avgPlacement": 2.5,
+    "pickRate": 0.4,
     "top1Rate": 0,
-    "top4Rate": 48.2
+    "top4Rate": 100
+  },
+  {
+    "id": "da-kda19-da-aurora19",
+    "name": "K/DA 9 — Aurora",
+    "tier": "A",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_KDA19",
+        "count": 9
+      },
+      {
+        "traitId": "DA_Renegade19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_TrueDamage19",
+        "count": 3
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Aurora19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_ArchangelsStaff",
+          "DA_Morellonomicon",
+          "DA_VoidStaff"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Gragas19",
+        "role": "tank",
+        "starLevel": 3,
+        "items": [
+          "DA_Crownguard",
+          "DA_SteraksGage",
+          "DA_SteadfastHeart"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Qiyana19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_EdgeOfNight",
+          "DA_HandOfJustice",
+          "DA_StrikersFlail"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Evelynn19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_RabadonsDeathcap"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Lillia19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_IonicSpark"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Ekko19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Graves19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Akali_TrueDamage19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Aurora.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Aurora 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 9 K/DA và đảo góc Aurora tránh khống chế."
+    },
+    "avgPlacement": 2.5,
+    "pickRate": 0.4,
+    "top1Rate": 0,
+    "top4Rate": 100
+  },
+  {
+    "id": "da-demonvision19-da-rakan19",
+    "name": "Rock 4 — Rakan",
+    "tier": "A",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_DemonVision19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Arcanist19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Frontman19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Rakan19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_ThiefsGloves",
+          "DA_ArchangelsStaff",
+          "DA_Morellonomicon"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Mel19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_ThiefsGloves",
+          "DA_SunfireCape",
+          "DA_InfinityEdge"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Locke19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Swain19",
+        "role": "support",
+        "items": [
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Yorick19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Alistar19",
+        "role": "support",
+        "items": [
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Aurora19",
+        "role": "support",
+        "items": [
+          "DA_RabadonsDeathcap"
+        ],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Rock và ghép sớm đồ chủ lực cho Rakan.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Rakan 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 4 Rock và đảo góc Rakan tránh khống chế."
+    },
+    "avgPlacement": 2.5,
+    "pickRate": 0.4,
+    "top1Rate": 50,
+    "top4Rate": 100
+  },
+  {
+    "id": "da-kda19-da-nidalee19",
+    "name": "K/DA 4 — Nidalee",
+    "tier": "A",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_KDA19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Choreographer19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Nidalee19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_BlueBuff",
+          "DA_AdaptiveHelm"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Leona19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_IonicSpark",
+          "DA_Morellonomicon",
+          "DA_Crownguard"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Garen19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_TitansResolve",
+          "DA_Crownguard"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_KSante19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Yuumi19",
+        "role": "support",
+        "items": [
+          "DA_VoidStaff"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_19_Ahri",
+        "role": "support",
+        "items": [
+          "DA_JeweledGauntlet"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Illaoi19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Nidalee.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Nidalee 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 4 K/DA và đảo góc Nidalee tránh khống chế."
+    },
+    "avgPlacement": 2.6,
+    "pickRate": 1.1,
+    "top1Rate": 0,
+    "top4Rate": 100
+  },
+  {
+    "id": "da-truedamage19-da-missfortune19",
+    "name": "True Damage 5 — Miss Fortune",
+    "tier": "A",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_TrueDamage19",
+        "count": 5
+      },
+      {
+        "traitId": "DA_Hitmaker19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_MissFortune19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_LastWhisper",
+          "DA_SpearOfShojin",
+          "DA_InfinityEdge"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Yasuo19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_EdgeOfNight",
+          "DA_Deathblade",
+          "DA_HandOfJustice"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Akali_TrueDamage19",
+        "role": "support",
+        "items": [
+          "DA_HextechGunblade"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Ekko19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SunfireCape",
+          "DA_Evenshroud"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Senna19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_SpearOfShojin"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_KSante19",
+        "role": "support",
+        "items": [
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Kennen19",
+        "role": "support",
+        "items": [
+          "DA_Evenshroud"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Yone19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung True Damage và ghép sớm đồ chủ lực cho Miss Fortune.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Miss Fortune 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 5 True Damage và đảo góc Miss Fortune tránh khống chế."
+    },
+    "avgPlacement": 2.75,
+    "pickRate": 0.8,
+    "top1Rate": 25,
+    "top4Rate": 100
+  },
+  {
+    "id": "da-kda19-da-smeech19",
+    "name": "K/DA 4 — Smeech",
+    "tier": "A",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_KDA19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Jazz19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Smeech19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_EdgeOfNight",
+          "DA_ThiefsGloves",
+          "DA_TitansResolve"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Yuumi19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_VoidStaff",
+          "DA_Morellonomicon",
+          "DA_RedBuff"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Garen19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_19_Ahri",
+        "role": "support",
+        "items": [
+          "DA_JeweledGauntlet"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Leona19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_KSante19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Illaoi19",
+        "role": "support",
+        "items": [
+          "DA_ProtectorsVow"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung K/DA và ghép sớm đồ chủ lực cho Smeech.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 4 K/DA và đảo góc Smeech tránh khống chế."
+    },
+    "avgPlacement": 2.8,
+    "pickRate": 1.1,
+    "top1Rate": 40,
+    "top4Rate": 80
+  },
+  {
+    "id": "da-truedamage19-da-akali-truedamage19",
+    "name": "True Damage 5 — Akali",
+    "tier": "A",
+    "difficulty": "Khó",
+    "playstyle": "Fast 9",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_TrueDamage19",
+        "count": 5
+      },
+      {
+        "traitId": "DA_Hitmaker19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Mosher19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Akali_TrueDamage19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_VoidStaff",
+          "DA_AdaptiveHelm",
+          "DA_HandOfJustice"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Ekko19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_SunfireCape",
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Yasuo19",
+        "role": "support",
+        "items": [
+          "DA_EdgeOfNight"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Amumu19",
+        "role": "tank",
+        "starLevel": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_TitansResolve"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Senna19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_SpearOfShojin"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_MissFortune19",
+        "role": "support",
+        "items": [
+          "DA_LastWhisper"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Kennen19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Rell19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung True Damage và ghép sớm đồ chủ lực cho Akali.",
+      "mid": "Giữ chuỗi và tích kinh tế lên cấp 8–9 sớm, ưu tiên ghép đồ đa dụng cầm tạm.",
+      "late": "Hoàn thiện mốc 5 True Damage và đảo góc Akali tránh khống chế."
+    },
+    "avgPlacement": 3,
+    "pickRate": 0.4,
+    "top1Rate": 0,
+    "top4Rate": 100
+  },
+  {
+    "id": "da-demonvision19-da-pyke19",
+    "name": "Rock 3 — Pyke",
+    "tier": "A",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_DemonVision19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Renegade19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_Arcanist19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Pyke19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_SteraksGage",
+          "DA_EdgeOfNight"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Locke19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_ThiefsGloves",
+          "DA_IonicSpark",
+          "DA_VoidStaff"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Alistar19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Aurora19",
+        "role": "support",
+        "items": [
+          "DA_JeweledGauntlet"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Bard19",
+        "role": "support",
+        "items": [
+          "DA_RedBuff"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Swain19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Mel19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Rock và ghép sớm đồ chủ lực cho Pyke.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Pyke 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 3 Rock và đảo góc Pyke tránh khống chế."
+    },
+    "avgPlacement": 3.25,
+    "pickRate": 0.8,
+    "top1Rate": 25,
+    "top4Rate": 75
+  },
+  {
+    "id": "da-jazz19-da-vladimir19",
+    "name": "Jazz 3 — Vladimir",
+    "tier": "B",
+    "difficulty": "Khó",
+    "playstyle": "Fast 9",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Jazz19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Frontman19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_KDA19",
+        "count": 3
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Vladimir19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_RabadonsDeathcap",
+          "DA_JeweledGauntlet",
+          "DA_NashorsTooth"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Thresh19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_ThiefsGloves",
+          "DA_Morellonomicon",
+          "DA_InfinityEdge"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Smeech19",
+        "role": "support",
+        "items": [
+          "DA_Bloodthirster"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SunfireCape",
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Bard19",
+        "role": "support",
+        "items": [
+          "DA_Morellonomicon"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Sona19",
+        "role": "support",
+        "items": [
+          "DA_AdaptiveHelm"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_DrMundo19",
+        "role": "support",
+        "items": [
+          "DA_WarmogsArmor"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Leona19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Jazz và ghép sớm đồ chủ lực cho Vladimir.",
+      "mid": "Giữ chuỗi và tích kinh tế lên cấp 8–9 sớm, ưu tiên ghép đồ đa dụng cầm tạm.",
+      "late": "Hoàn thiện mốc 3 Jazz và đảo góc Vladimir tránh khống chế."
+    },
+    "avgPlacement": 3.5,
+    "pickRate": 0.4,
+    "top1Rate": 50,
+    "top4Rate": 50
+  },
+  {
+    "id": "da-bodyguard19-da-vladimir19",
+    "name": "Vệ Sĩ 5 — Vladimir",
+    "tier": "B",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 5
+      },
+      {
+        "traitId": "DA_Arcanist19",
+        "count": 2
+      },
+      {
+        "traitId": "DA_KDA19",
+        "count": 5
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Vladimir19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_ThiefsGloves",
+          "DA_RedBuff"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Nasus19",
+        "role": "tank",
+        "starLevel": 3,
+        "items": [
+          "DA_ProtectorsVow",
+          "DA_Crownguard",
+          "DA_SteadfastHeart"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Jax19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_Bloodthirster",
+          "DA_TitansResolve"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_KSante19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Leona19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Seraphine19_Indie",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_Morellonomicon"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Lillia19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Vi19",
+        "role": "support",
+        "items": [
+          "DA_SteraksGage"
+        ],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Vệ Sĩ và ghép sớm đồ chủ lực cho Vladimir.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vladimir 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 5 Vệ Sĩ và đảo góc Vladimir tránh khống chế."
+    },
+    "avgPlacement": 3.67,
+    "pickRate": 0.6,
+    "top1Rate": 33.3,
+    "top4Rate": 66.7
+  },
+  {
+    "id": "da-jazz19-da-yuumi19",
+    "name": "Jazz 3 — Yuumi",
+    "tier": "B",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Jazz19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_KDA19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Yuumi19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_ArchangelsStaff",
+          "DA_VoidStaff",
+          "DA_StrikersFlail"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Smeech19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_GiantSlayer"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "support",
+        "items": [
+          "DA_IonicSpark"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Lucian19",
+        "role": "support",
+        "items": [
+          "DA_Morellonomicon"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_19_Ahri",
+        "role": "support",
+        "items": [
+          "DA_JeweledGauntlet"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Garen19",
+        "role": "support",
+        "items": [
+          "DA_SteraksGage"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Illaoi19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Leona19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Jazz và ghép sớm đồ chủ lực cho Yuumi.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Yuumi 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 3 Jazz và đảo góc Yuumi tránh khống chế."
+    },
+    "avgPlacement": 3.67,
+    "pickRate": 0.6,
+    "top1Rate": 0,
+    "top4Rate": 66.7
+  },
+  {
+    "id": "da-trickshot19-da-kaisa19",
+    "name": "Xạ Thuật Sư 4 — Kai'Sa",
+    "tier": "B",
+    "difficulty": "Dễ",
+    "playstyle": "Reroll",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Trickshot19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Illbeats19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_DemonVision19",
+        "count": 3
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Kaisa19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_KrakensFury",
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Braum19",
+        "role": "tank",
+        "starLevel": 3,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Draven19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_HandOfJustice",
+          "DA_LastWhisper"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Swain19",
+        "role": "support",
+        "items": [
+          "DA_Evenshroud"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Illaoi19",
+        "role": "support",
+        "items": [
+          "DA_SunfireCape"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Vayne19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Olaf19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_TwistedFate19",
+        "role": "support",
+        "items": [
+          "DA_InfinityEdge"
+        ],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Xạ Thuật Sư và ghép sớm đồ chủ lực cho Kai'Sa.",
+      "mid": "Slow-roll giữ mốc 50 vàng để nâng Kai'Sa lên 3★ và hoàn thiện hàng trước.",
+      "late": "Hoàn thiện mốc 4 Xạ Thuật Sư và đảo góc Kai'Sa tránh khống chế."
+    },
+    "avgPlacement": 3.67,
+    "pickRate": 0.6,
+    "top1Rate": 33.3,
+    "top4Rate": 66.7
+  },
+  {
+    "id": "da-bodyguard19-da-jax19",
+    "name": "Vệ Sĩ 6 — Jax",
+    "tier": "B",
+    "difficulty": "Dễ",
+    "playstyle": "Reroll",
+    "augmentTags": [
+      "Kinh tế",
+      "Trang bị"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Bodyguard19",
+        "count": 6
+      },
+      {
+        "traitId": "DA_KDA19",
+        "count": 4
+      },
+      {
+        "traitId": "DA_Heartsteel19",
+        "count": 1
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Jax19",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_TitansResolve",
+          "DA_Bloodthirster"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Seraphine19_Indie",
+        "role": "carry",
+        "starLevel": 3,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_VoidStaff",
+          "DA_JeweledGauntlet"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Nasus19",
+        "role": "tank",
+        "starLevel": 3,
+        "items": [
+          "DA_IonicSpark",
+          "DA_SpiritVisage",
+          "DA_SteadfastHeart"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_KSante19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Kennen19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Lillia19",
+        "role": "support",
+        "starLevel": 3,
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Leona19",
+        "role": "support",
+        "items": [
+          "DA_ProtectorsVow"
+        ],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Vi19",
+        "role": "support",
+        "items": [
+          "DA_EdgeOfNight"
+        ],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Vệ Sĩ và ghép sớm đồ chủ lực cho Jax.",
+      "mid": "Slow-roll giữ mốc 50 vàng để nâng Jax lên 3★ và hoàn thiện hàng trước.",
+      "late": "Hoàn thiện mốc 6 Vệ Sĩ và đảo góc Jax tránh khống chế."
+    },
+    "avgPlacement": 4,
+    "pickRate": 4.2,
+    "top1Rate": 20,
+    "top4Rate": 65
+  },
+  {
+    "id": "da-jazz19-da-jinx19",
+    "name": "Jazz 3 — Jinx",
+    "tier": "B",
+    "difficulty": "Trung bình",
+    "playstyle": "Fast 8",
+    "augmentTags": [
+      "Kinh tế",
+      "Giao tranh"
+    ],
+    "coreTraits": [
+      {
+        "traitId": "DA_Jazz19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_IonicSpark19",
+        "count": 3
+      },
+      {
+        "traitId": "DA_Arcanist19",
+        "count": 2
+      }
+    ],
+    "units": [
+      {
+        "championId": "DA_Jinx19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_GiantSlayer",
+          "DA_InfinityEdge"
+        ],
+        "pos": [
+          3,
+          6
+        ]
+      },
+      {
+        "championId": "DA_Shyvana19",
+        "role": "tank",
+        "starLevel": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_ProtectorsVow",
+          "DA_SteadfastHeart"
+        ],
+        "pos": [
+          0,
+          3
+        ]
+      },
+      {
+        "championId": "DA_Yuumi19",
+        "role": "carry",
+        "starLevel": 2,
+        "items": [
+          "DA_BlueBuff",
+          "DA_AdaptiveHelm",
+          "DA_JeweledGauntlet"
+        ],
+        "pos": [
+          3,
+          0
+        ]
+      },
+      {
+        "championId": "DA_Mel19",
+        "role": "support",
+        "items": [
+          "DA_ThiefsGloves"
+        ],
+        "pos": [
+          3,
+          5
+        ]
+      },
+      {
+        "championId": "DA_Braum19",
+        "role": "support",
+        "items": [
+          "DA_SunfireCape"
+        ],
+        "pos": [
+          3,
+          1
+        ]
+      },
+      {
+        "championId": "DA_Annie19",
+        "role": "support",
+        "items": [
+          "DA_IonicSpark"
+        ],
+        "pos": [
+          3,
+          4
+        ]
+      },
+      {
+        "championId": "DA_Galio19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          2
+        ]
+      },
+      {
+        "championId": "DA_Lucian19",
+        "role": "support",
+        "items": [],
+        "pos": [
+          3,
+          3
+        ]
+      }
+    ],
+    "notes": {
+      "early": "Giữ máu đầu trận quanh khung Jazz và ghép sớm đồ chủ lực cho Jinx.",
+      "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Jinx 2★ cùng chống chịu chính.",
+      "late": "Hoàn thiện mốc 3 Jazz và đảo góc Jinx tránh khống chế."
+    },
+    "avgPlacement": 4,
+    "pickRate": 0.8,
+    "top1Rate": 0,
+    "top4Rate": 50
   }
 ]
