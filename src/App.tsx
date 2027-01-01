@@ -6,12 +6,13 @@ import itemsRaw from './data/items.json';
 import compsRaw from './data/comps.json';
 import { Header, type AppTab } from './components/Header';
 import { CompList } from './components/CompList';
-import { ItemBuilder } from './components/ItemBuilder';
+import { ItemsAndEmblemsView } from './components/ItemsAndEmblemsView';
+import { CompFinderView } from './components/CompFinderView';
 import { CompDetailModal } from './components/CompDetailModal';
 import { CompCompareModal } from './components/CompCompareModal';
 import { ItemDetailSheet } from './components/ItemDetailSheet';
 import { useVersionedStorage } from './hooks/useVersionedStorage';
-import type { ComponentCounts } from './lib/itemMatcher';
+import { getCraftableItems, type ComponentCounts } from './lib/itemMatcher';
 import type {
   BaseComponent,
   Champion,
@@ -31,7 +32,7 @@ const comps = compsRaw as Comp[];
 export const VERSION_KEY = `${metaVersion.setNumber}-${metaVersion.patchVersion}`;
 
 export function App() {
-  const [activeTab, setActiveTab] = useVersionedStorage<AppTab>(VERSION_KEY, 'tab', 'comps');
+  const [activeTab, setActiveTab] = useVersionedStorage<AppTab>(VERSION_KEY, 'tab-v2', 'comps');
   const [compactMode, setCompactMode] = useVersionedStorage<boolean>(
     VERSION_KEY,
     'compact-mode',
@@ -47,6 +48,7 @@ export function App() {
     'owned-champions',
     [],
   );
+  const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [compareOpen, setCompareOpen] = useState(false);
   const [selectedComp, setSelectedComp] = useState<Comp | null>(null);
@@ -66,6 +68,11 @@ export function App() {
     [],
   );
   const compById = useMemo(() => new Map<string, Comp>(comps.map((c) => [c.id, c])), []);
+
+  const craftableItemIds = useMemo(() => {
+    const list = getCraftableItems(itemsDataset.completed, ownedComponents);
+    return new Set(list.map((i) => i.id));
+  }, [ownedComponents]);
 
   const selectedBadgeCount = useMemo(
     () =>
@@ -94,17 +101,22 @@ export function App() {
         metaVersion={metaVersion}
         activeTab={activeTab}
         onTabChange={setActiveTab}
+        searchQuery={searchQuery}
+        onSearchChange={setSearchQuery}
         selectedBadgeCount={selectedBadgeCount}
         compactMode={compactMode}
         onToggleCompact={() => setCompactMode((prev) => !prev)}
       />
 
-      <main className="mx-auto max-w-5xl px-3 py-4 sm:px-4">
-        {activeTab === 'comps' ? (
+      <main className="mx-auto max-w-6xl px-3 py-3.5 sm:px-4">
+        {activeTab === 'comps' && (
           <CompList
             versionKey={VERSION_KEY}
+            searchQuery={searchQuery}
             comps={comps}
             traits={traits}
+            completedItems={itemsDataset.completed}
+            craftableItemIds={craftableItemIds}
             championById={championById}
             traitById={traitById}
             completedById={completedById}
@@ -119,13 +131,31 @@ export function App() {
             onSelectComp={setSelectedComp}
             onSelectItem={setSelectedItem}
           />
-        ) : (
-          <ItemBuilder
+        )}
+
+        {activeTab === 'items' && (
+          <ItemsAndEmblemsView
+            searchQuery={searchQuery}
+            components={itemsDataset.components}
+            completedItems={itemsDataset.completed}
+            emblems={itemsDataset.emblems ?? []}
+            comps={comps}
+            componentById={componentById}
+            championById={championById}
+            traitById={traitById}
+            compactMode={compactMode}
+            onSelectItem={setSelectedItem}
+            onSelectComp={setSelectedComp}
+          />
+        )}
+
+        {activeTab === 'finder' && (
+          <CompFinderView
+            searchQuery={searchQuery}
             components={itemsDataset.components}
             completedItems={itemsDataset.completed}
             champions={champions}
             comps={comps}
-            componentById={componentById}
             championById={championById}
             completedById={completedById}
             ownedComponents={ownedComponents}
@@ -139,7 +169,7 @@ export function App() {
         )}
       </main>
 
-      <footer className="mx-auto max-w-5xl border-t border-slate-900 px-3 py-4 text-center text-[11px] text-slate-500 sm:px-4">
+      <footer className="mx-auto max-w-6xl border-t border-slate-900 px-3 py-4 text-center text-[11px] text-slate-500 sm:px-4">
         ĐTCL Lite • Dữ liệu tĩnh ngoại tuyến (Mùa {metaVersion.setNumber} • Patch{' '}
         {metaVersion.patchVersion}) • Không polling, không tốn RAM khi đang mở game.
       </footer>

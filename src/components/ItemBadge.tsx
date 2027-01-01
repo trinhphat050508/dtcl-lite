@@ -110,3 +110,47 @@ export function CompletedItemChip({
 
   return <span className={baseClass}>{content}</span>;
 }
+
+interface MiniItemIconProps {
+  item: CompletedItem;
+  onClick?: () => void;
+}
+
+export function MiniItemIcon({ item, onClick }: MiniItemIconProps) {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  const inner = (
+    <span
+      className="inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center overflow-hidden rounded border border-amber-400/50 bg-slate-900 text-[8px] font-bold text-amber-200 hover:border-amber-300"
+      title={item.name}
+    >
+      {item.icon && !imgFailed ? (
+        <img
+          src={item.icon}
+          alt={item.name}
+          loading="lazy"
+          decoding="async"
+          onError={() => setImgFailed(true)}
+          className="h-full w-full object-cover"
+        />
+      ) : (
+        shortCode(item.name)
+      )}
+    </span>
+  );
+
+  if (onClick) {
+    return (
+      <button
+        type="button"
+        onClick={onClick}
+        className="inline-flex rounded focus:outline-none focus:ring-1 focus:ring-amber-400"
+        aria-label={`Xem trang bị ${item.name}`}
+      >
+        {inner}
+      </button>
+    );
+  }
+
+  return inner;
+}

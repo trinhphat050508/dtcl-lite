@@ -70,16 +70,14 @@ export function CompDetailModal({
             </div>
             {!compactMode && (
               <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs text-slate-400">
-                <span className="rounded bg-slate-800 px-2 py-0.5 text-slate-200">{comp.playstyle}</span>
+                <span className="rounded bg-slate-800 px-2 py-0.5 text-sky-200">{comp.playstyle}</span>
                 <span className="rounded bg-slate-800 px-2 py-0.5 text-slate-200">
                   Độ khó: {comp.difficulty}
                 </span>
-                {comp.avgPlace !== undefined && (
-                  <span className="text-emerald-300">Hạng TB: #{comp.avgPlace.toFixed(2)}</span>
-                )}
-                {comp.winRate !== undefined && (
-                  <span className="text-amber-300">Tỉ lệ Top 1: {comp.winRate.toFixed(1)}%</span>
-                )}
+                <span className="text-emerald-300">TB: #{comp.avgPlacement.toFixed(2)}</span>
+                <span className="text-slate-300">TL chọn: {comp.pickRate.toFixed(1)}%</span>
+                <span className="text-amber-300">Top 1: {comp.top1Rate.toFixed(1)}%</span>
+                <span className="text-emerald-300">Top 4: {comp.top4Rate.toFixed(1)}%</span>
               </div>
             )}
           </div>

@@ -1,11 +1,16 @@
-const VALID_TIERS = new Set(['S', 'A', 'B']);
+const VALID_TIERS = new Set(['S+', 'S', 'A', 'B']);
 const VALID_DIFFICULTIES = new Set(['Dễ', 'Trung bình', 'Khó']);
-const VALID_PLAYSTYLES = new Set(['Reroll', 'Fast 8', 'Tempo']);
+const VALID_PLAYSTYLES = new Set(['Reroll', 'Cấp 7', 'Fast 8', 'Fast 9']);
 const VALID_ROLES = new Set(['carry', 'tank', 'support']);
 const VALID_AUGMENT_CATEGORIES = new Set(['Kinh tế', 'Trang bị', 'Giao tranh']);
+const VALID_EMBLEM_BASES = new Set(['Spatula', 'FryingPan']);
 
 function isNonEmptyString(val) {
   return typeof val === 'string' && val.trim().length > 0;
+}
+
+function isFiniteNumber(val) {
+  return typeof val === 'number' && Number.isFinite(val);
 }
 
 export function validateMetaVersion(data) {
@@ -51,6 +56,9 @@ export function validateChampions(list) {
     if (!Array.isArray(c.traits) || !c.traits.every(isNonEmptyString)) {
       errors.push(`champions[${i}].traits must be a string array`);
     }
+    if (c.isUnlockable !== undefined && typeof c.isUnlockable !== 'boolean') {
+      errors.push(`champions[${i}].isUnlockable must be a boolean`);
+    }
   }
   return { valid: errors.length === 0, errors };
 }
@@ -83,13 +91,16 @@ export function validateTraits(list) {
   return { valid: errors.length === 0, errors };
 }
 
-export function validateItems(dataset) {
+export function validateItems(dataset, { traitIds } = {}) {
   const errors = [];
   if (!dataset || typeof dataset !== 'object') {
     return { valid: false, errors: ['items must be an object'] };
   }
   if (!Array.isArray(dataset.components)) errors.push('items.components must be an array');
   if (!Array.isArray(dataset.completed)) errors.push('items.completed must be an array');
+  if (dataset.emblems !== undefined && !Array.isArray(dataset.emblems)) {
+    errors.push('items.emblems must be an array');
+  }
   if (errors.length > 0) return { valid: false, errors };
 
   const compIds = new Set();
@@ -123,6 +134,31 @@ export function validateItems(dataset) {
     if (!Array.isArray(item?.tags)) errors.push(`items.completed[${i}].tags must be an array`);
   }
 
+  const emblemIds = new Set();
+  for (let i = 0; i < (dataset.emblems ?? []).length; i += 1) {
+    const em = dataset.emblems[i];
+    if (!isNonEmptyString(em?.id)) errors.push(`items.emblems[${i}].id invalid`);
+    else if (emblemIds.has(em.id)) errors.push(`duplicate emblem id: ${em.id}`);
+    else emblemIds.add(em.id);
+
+    if (!isNonEmptyString(em?.name)) errors.push(`items.emblems[${i}].name invalid`);
+    if (!isNonEmptyString(em?.traitId)) errors.push(`items.emblems[${i}].traitId invalid`);
+    else if (traitIds && !traitIds.has(em.traitId)) {
+      errors.push(`items.emblems[${i}] references unknown traitId: ${em.traitId}`);
+    }
+    if (typeof em?.craftable !== 'boolean') {
+      errors.push(`items.emblems[${i}].craftable must be a boolean`);
+    } else if (em.craftable) {
+      if (!VALID_EMBLEM_BASES.has(em.baseItem)) {
+        errors.push(`items.emblems[${i}].baseItem must be Spatula or FryingPan`);
+      }
+      if (!compIds.has(em.componentId)) {
+        errors.push(`items.emblems[${i}].componentId must be a valid base component ID`);
+      }
+    }
+    if (!isNonEmptyString(em?.summary)) errors.push(`items.emblems[${i}].summary invalid`);
+  }
+
   return { valid: errors.length === 0, errors };
 }
 
@@ -148,6 +184,19 @@ export function validateComps(list, { championIds, traitIds, completedItemIds })
         !comp.augmentTags.every((tag) => VALID_AUGMENT_CATEGORIES.has(tag)))
     ) {
       errors.push(`comps[${i}].augmentTags must contain only Kinh tế, Trang bị, Giao tranh`);
+    }
+
+    if (!isFiniteNumber(comp?.avgPlacement) || comp.avgPlacement < 1 || comp.avgPlacement > 8) {
+      errors.push(`comps[${i}].avgPlacement must be between 1 and 8`);
+    }
+    if (!isFiniteNumber(comp?.pickRate) || comp.pickRate < 0 || comp.pickRate > 100) {
+      errors.push(`comps[${i}].pickRate must be between 0 and 100`);
+    }
+    if (!isFiniteNumber(comp?.top1Rate) || comp.top1Rate < 0 || comp.top1Rate > 100) {
+      errors.push(`comps[${i}].top1Rate must be between 0 and 100`);
+    }
+    if (!isFiniteNumber(comp?.top4Rate) || comp.top4Rate < 0 || comp.top4Rate > 100) {
+      errors.push(`comps[${i}].top4Rate must be between 0 and 100`);
     }
 
     if (!Array.isArray(comp?.coreTraits) || comp.coreTraits.length === 0) {
@@ -203,16 +252,16 @@ export function validateComps(list, { championIds, traitIds, completedItemIds })
 }
 
 export function validateFullDataset({ metaVersion, champions, traits, items, comps }) {
+  const traitIds = new Set((traits ?? []).map((t) => t.id));
+  const championIds = new Set((champions ?? []).map((c) => c.id));
+  const completedItemIds = new Set((items?.completed ?? []).map((i) => i.id));
+
   const results = [
     validateMetaVersion(metaVersion),
     validateTraits(traits),
     validateChampions(champions),
-    validateItems(items),
+    validateItems(items, { traitIds }),
   ];
-
-  const traitIds = new Set((traits ?? []).map((t) => t.id));
-  const championIds = new Set((champions ?? []).map((c) => c.id));
-  const completedItemIds = new Set((items?.completed ?? []).map((i) => i.id));
 
   // Verify champion trait references too
   const champTraitErrors = [];

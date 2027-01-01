@@ -562,5 +562,161 @@
       ],
       "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/item_shared/content/item/redbuff/t_redbuff.png"
     }
+  ],
+  "emblems": [
+    {
+      "id": "DA_Emblem_KDA19",
+      "name": "Ấn K/DA",
+      "traitId": "DA_KDA19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_NeedlesslyLargeRod",
+      "summary": "Chủ sở hữu nhận tộc K/DA và thưởng chỉ số ô đèn sân khấu.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_kda.png"
+    },
+    {
+      "id": "DA_Emblem_Pentakill19",
+      "name": "Ấn Pentakill",
+      "traitId": "DA_Pentakill19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_ChainVest",
+      "summary": "Chủ sở hữu nhận tộc Pentakill, giảm sát thương nhận vào và tăng sát thương gây ra.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_pentakill.png"
+    },
+    {
+      "id": "DA_Emblem_Heartsteel19",
+      "name": "Ấn Heartsteel",
+      "traitId": "DA_Heartsteel19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_GiantsBelt",
+      "summary": "Chủ sở hữu nhận tộc Heartsteel giúp tích Trái Tim nhanh hơn để nổ hũ.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_heartsteel.png"
+    },
+    {
+      "id": "DA_Emblem_TrueDamage19",
+      "name": "Ấn True Damage",
+      "traitId": "DA_TrueDamage19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_BFSword",
+      "summary": "Chủ sở hữu nhận tộc True Damage và kích hoạt Hiệu Ứng Hào Nhoáng.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_truedamage.png"
+    },
+    {
+      "id": "DA_Emblem_IonicSpark19",
+      "name": "Ấn Ionic Spark",
+      "traitId": "DA_IonicSpark19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_TearOfTheGoddess",
+      "summary": "Chủ sở hữu nhận tộc Ionic Spark, tăng sát thương phép và tốc độ tích điện.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/ui_shared/content/textures/icons/set19/t_traiticon_19_ionicspark.png"
+    },
+    {
+      "id": "DA_Emblem_OceanSong19",
+      "name": "Ấn Beach Pop",
+      "traitId": "DA_OceanSong19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_NegatronCloak",
+      "summary": "Chủ sở hữu nhận tộc Beach Pop, tăng kháng phép và hiệu quả hồi phục.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/ui_shared/content/textures/icons/set19/t_traiticon_19_beachpop.png"
+    },
+    {
+      "id": "DA_Emblem_Swiftstriker19",
+      "name": "Ấn Tốc Kích",
+      "traitId": "DA_Swiftstriker19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_RecurveBow",
+      "summary": "Chủ sở hữu nhận hệ Tốc Kích, tăng mạnh tốc đánh cộng dồn.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_swiftstriker.png"
+    },
+    {
+      "id": "DA_Emblem_Trickshot19",
+      "name": "Ấn Xạ Thuật Sư",
+      "traitId": "DA_Trickshot19",
+      "craftable": true,
+      "baseItem": "Spatula",
+      "componentId": "DA_Component_SparringGloves",
+      "summary": "Chủ sở hữu nhận hệ Xạ Thuật Sư, đòn đánh nảy mục tiêu gây thêm sát thương.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_trickshot.png"
+    },
+    {
+      "id": "DA_Emblem_Bodyguard19",
+      "name": "Ấn Vệ Sĩ",
+      "traitId": "DA_Bodyguard19",
+      "craftable": true,
+      "baseItem": "FryingPan",
+      "componentId": "DA_Component_ChainVest",
+      "summary": "Chủ sở hữu nhận hệ Vệ Sĩ, tăng Giáp và tạo lá chắn đầu giao tranh.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_bodyguard.png"
+    },
+    {
+      "id": "DA_Emblem_Juggernaut19",
+      "name": "Ấn Dũng Sĩ",
+      "traitId": "DA_Juggernaut19",
+      "craftable": true,
+      "baseItem": "FryingPan",
+      "componentId": "DA_Component_GiantsBelt",
+      "summary": "Chủ sở hữu nhận hệ Dũng Sĩ, nhận Chống Chịu khi máu giảm dần.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_juggernaut.png"
+    },
+    {
+      "id": "DA_Emblem_Arcanist19",
+      "name": "Ấn Pháp Sư",
+      "traitId": "DA_Arcanist19",
+      "craftable": true,
+      "baseItem": "FryingPan",
+      "componentId": "DA_Component_NeedlesslyLargeRod",
+      "summary": "Chủ sở hữu nhận hệ Pháp Sư, tăng SMPT cho toàn đội.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/t_arcanist19.png"
+    },
+    {
+      "id": "DA_Emblem_Mosher19",
+      "name": "Ấn Đồ Tể",
+      "traitId": "DA_Mosher19",
+      "craftable": true,
+      "baseItem": "FryingPan",
+      "componentId": "DA_Component_BFSword",
+      "summary": "Chủ sở hữu nhận hệ Đồ Tể, tăng hút máu toàn phần và tốc đánh.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_slayer.png"
+    },
+    {
+      "id": "DA_Emblem_Renegade19",
+      "name": "Ấn Ngoại Đạo",
+      "traitId": "DA_Renegade19",
+      "craftable": true,
+      "baseItem": "FryingPan",
+      "componentId": "DA_Component_SparringGloves",
+      "summary": "Chủ sở hữu nhận hệ Ngoại Đạo, tăng sát thương kết liễu tuyến sau.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_renegade.png"
+    },
+    {
+      "id": "DA_Emblem_Choreographer19",
+      "name": "Ấn Biên Đạo",
+      "traitId": "DA_Choreographer19",
+      "craftable": false,
+      "summary": "Ấn không ghép (nhận từ Lõi / Sách Chọn Ấn). Kích mốc Biên Đạo cao sớm.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_choreographer.png"
+    },
+    {
+      "id": "DA_Emblem_Prodigy19",
+      "name": "Ấn Phi Thường",
+      "traitId": "DA_Prodigy19",
+      "craftable": false,
+      "summary": "Ấn không ghép (nhận từ Lõi / Sách Chọn Ấn). Tăng tốc độ hồi năng lượng cho Phi Thường.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_prodigy.png"
+    },
+    {
+      "id": "DA_Emblem_GlitterBomb19",
+      "name": "Ấn Hyperpop",
+      "traitId": "DA_GlitterBomb19",
+      "craftable": false,
+      "summary": "Ấn không ghép (nhận từ Lõi / Sách Chọn Ấn). Kích mốc Hyperpop để buff tốc đánh & năng lượng.",
+      "icon": "https://raw.communitydragon.org/latest/game/tft/plugins/gamefeatures/set_19/content/traits/_traiticons/iconmask/t_traiticon_19_hyperpop.png"
+    }
   ]
 }

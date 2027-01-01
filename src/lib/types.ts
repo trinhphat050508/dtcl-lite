@@ -12,6 +12,7 @@ export interface Champion {
   name: string;
   cost: ChampionCost;
   traits: string[];
+  isUnlockable?: boolean;
   icon?: string;
 }
 
@@ -39,16 +40,31 @@ export interface CompletedItem {
   icon?: string;
 }
 
+export type EmblemBaseItem = 'Spatula' | 'FryingPan';
+
+export interface EmblemItem {
+  id: string;
+  name: string;
+  traitId: string;
+  craftable: boolean;
+  baseItem?: EmblemBaseItem;
+  componentId?: string;
+  summary: string;
+  icon?: string;
+}
+
 export interface ItemsDataset {
   components: BaseComponent[];
   completed: CompletedItem[];
+  emblems: EmblemItem[];
 }
 
-export type Tier = 'S' | 'A' | 'B';
+export type Tier = 'S+' | 'S' | 'A' | 'B';
 export type Difficulty = 'Dễ' | 'Trung bình' | 'Khó';
-export type Playstyle = 'Reroll' | 'Fast 8' | 'Tempo';
+export type Playstyle = 'Reroll' | 'Cấp 7' | 'Fast 8' | 'Fast 9';
 export type UnitRole = 'carry' | 'tank' | 'support';
 export type AugmentCategory = 'Kinh tế' | 'Trang bị' | 'Giao tranh';
+export type CompSortKey = 'avgPlacement' | 'top4Rate' | 'top1Rate' | 'pickRate';
 
 export interface CompUnit {
   championId: string;
@@ -72,6 +88,8 @@ export interface Comp {
     mid: string;
     late: string;
   };
-  avgPlace?: number;
-  winRate?: number;
+  avgPlacement: number;
+  pickRate: number;
+  top1Rate: number;
+  top4Rate: number;
 }

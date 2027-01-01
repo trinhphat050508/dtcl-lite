@@ -86,7 +86,7 @@ export function recommendCompsCombined(
   const champSet = new Set(selectedChampionIds);
   if (craftableItemIds.size === 0 && champSet.size === 0) return [];
 
-  const tierBonus: Record<Comp['tier'], number> = { S: 0.6, A: 0.3, B: 0 };
+  const tierBonus: Record<Comp['tier'], number> = { 'S+': 0.9, S: 0.6, A: 0.3, B: 0 };
   const itemRoleWeight: Record<'carry' | 'tank' | 'support', number> = {
     carry: 3,
     tank: 2,
@@ -172,7 +172,7 @@ export function findBestHoldersForItem(
     tank: 1,
     support: 2,
   };
-  const tierPriority: Record<Comp['tier'], number> = { S: 0, A: 1, B: 2 };
+  const tierPriority: Record<Comp['tier'], number> = { 'S+': 0, S: 1, A: 2, B: 3 };
   const entries: ItemUsageEntry[] = [];
 
   for (const comp of comps) {

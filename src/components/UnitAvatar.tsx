@@ -84,8 +84,11 @@ export function UnitAvatar({
         </div>
 
         {starLevel === 3 && (
-          <span className="absolute -top-1.5 left-1/2 -translate-x-1/2 rounded bg-amber-400 px-1 text-[9px] font-black leading-tight text-slate-950">
-            3★
+          <span
+            className="absolute -top-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded bg-amber-400 px-1 text-[8px] font-black leading-tight text-slate-950"
+            title="Cần roll 3 sao"
+          >
+            ★★★
           </span>
         )}
         {role === 'carry' && (
@@ -105,6 +108,14 @@ export function UnitAvatar({
           </span>
         )}
       </div>
+      {champion.isUnlockable && (
+        <span
+          className="rounded border border-fuchsia-400/60 bg-fuchsia-500/20 px-1 text-[8px] font-bold leading-tight text-fuchsia-200"
+          title="Tướng cần mở khóa trong trận"
+        >
+          Cần mở khóa
+        </span>
+      )}
       {showName && (
         <span className="max-w-[54px] truncate text-[10px] font-medium text-slate-300">
           {champion.name}

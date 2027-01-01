@@ -141,6 +141,52 @@ const SET19_CHAMPION_TRAITS = {
   DA_BaronNashor19: ['DA_BaronNashor19_UniqueTrait'],
 };
 
+const SET19_EMBLEMS = [
+  { id: 'DA_Emblem_KDA19', traitId: 'DA_KDA19', craftable: true, baseItem: 'Spatula', componentKey: 'NeedlesslyLargeRod', summary: 'Chủ sở hữu nhận tộc K/DA và thưởng chỉ số ô đèn sân khấu.' },
+  { id: 'DA_Emblem_Pentakill19', traitId: 'DA_Pentakill19', craftable: true, baseItem: 'Spatula', componentKey: 'ChainVest', summary: 'Chủ sở hữu nhận tộc Pentakill, giảm sát thương nhận vào và tăng sát thương gây ra.' },
+  { id: 'DA_Emblem_Heartsteel19', traitId: 'DA_Heartsteel19', craftable: true, baseItem: 'Spatula', componentKey: 'GiantsBelt', summary: 'Chủ sở hữu nhận tộc Heartsteel giúp tích Trái Tim nhanh hơn để nổ hũ.' },
+  { id: 'DA_Emblem_TrueDamage19', traitId: 'DA_TrueDamage19', craftable: true, baseItem: 'Spatula', componentKey: 'BFSword', summary: 'Chủ sở hữu nhận tộc True Damage và kích hoạt Hiệu Ứng Hào Nhoáng.' },
+  { id: 'DA_Emblem_IonicSpark19', traitId: 'DA_IonicSpark19', craftable: true, baseItem: 'Spatula', componentKey: 'TearOfTheGoddess', summary: 'Chủ sở hữu nhận tộc Ionic Spark, tăng sát thương phép và tốc độ tích điện.' },
+  { id: 'DA_Emblem_OceanSong19', traitId: 'DA_OceanSong19', craftable: true, baseItem: 'Spatula', componentKey: 'NegatronCloak', summary: 'Chủ sở hữu nhận tộc Beach Pop, tăng kháng phép và hiệu quả hồi phục.' },
+  { id: 'DA_Emblem_Swiftstriker19', traitId: 'DA_Swiftstriker19', craftable: true, baseItem: 'Spatula', componentKey: 'RecurveBow', summary: 'Chủ sở hữu nhận hệ Tốc Kích, tăng mạnh tốc đánh cộng dồn.' },
+  { id: 'DA_Emblem_Trickshot19', traitId: 'DA_Trickshot19', craftable: true, baseItem: 'Spatula', componentKey: 'SparringGloves', summary: 'Chủ sở hữu nhận hệ Xạ Thuật Sư, đòn đánh nảy mục tiêu gây thêm sát thương.' },
+  { id: 'DA_Emblem_Bodyguard19', traitId: 'DA_Bodyguard19', craftable: true, baseItem: 'FryingPan', componentKey: 'ChainVest', summary: 'Chủ sở hữu nhận hệ Vệ Sĩ, tăng Giáp và tạo lá chắn đầu giao tranh.' },
+  { id: 'DA_Emblem_Juggernaut19', traitId: 'DA_Juggernaut19', craftable: true, baseItem: 'FryingPan', componentKey: 'GiantsBelt', summary: 'Chủ sở hữu nhận hệ Dũng Sĩ, nhận Chống Chịu khi máu giảm dần.' },
+  { id: 'DA_Emblem_Arcanist19', traitId: 'DA_Arcanist19', craftable: true, baseItem: 'FryingPan', componentKey: 'NeedlesslyLargeRod', summary: 'Chủ sở hữu nhận hệ Pháp Sư, tăng SMPT cho toàn đội.' },
+  { id: 'DA_Emblem_Mosher19', traitId: 'DA_Mosher19', craftable: true, baseItem: 'FryingPan', componentKey: 'BFSword', summary: 'Chủ sở hữu nhận hệ Đồ Tể, tăng hút máu toàn phần và tốc đánh.' },
+  { id: 'DA_Emblem_Renegade19', traitId: 'DA_Renegade19', craftable: true, baseItem: 'FryingPan', componentKey: 'SparringGloves', summary: 'Chủ sở hữu nhận hệ Ngoại Đạo, tăng sát thương kết liễu tuyến sau.' },
+  { id: 'DA_Emblem_Choreographer19', traitId: 'DA_Choreographer19', craftable: false, summary: 'Ấn không ghép (nhận từ Lõi / Sách Chọn Ấn). Kích mốc Biên Đạo cao sớm.' },
+  { id: 'DA_Emblem_Prodigy19', traitId: 'DA_Prodigy19', craftable: false, summary: 'Ấn không ghép (nhận từ Lõi / Sách Chọn Ấn). Tăng tốc độ hồi năng lượng cho Phi Thường.' },
+  { id: 'DA_Emblem_GlitterBomb19', traitId: 'DA_GlitterBomb19', craftable: false, summary: 'Ấn không ghép (nhận từ Lõi / Sách Chọn Ấn). Kích mốc Hyperpop để buff tốc đánh & năng lượng.' },
+];
+
+function buildFallbackEmblems(setNumber, traits, components) {
+  if (setNumber !== 19) return [];
+  const traitById = new Map(traits.map((t) => [t.id, t]));
+  const compBySuffix = new Map();
+  for (const c of components) {
+    const suffix = c.id.replace(/^(DA_Component_|TFT_Item_)/, '');
+    compBySuffix.set(suffix, c);
+  }
+  const emblems = [];
+  for (const def of SET19_EMBLEMS) {
+    const trait = traitById.get(def.traitId);
+    if (!trait) continue;
+    const comp = def.componentKey ? compBySuffix.get(def.componentKey) : undefined;
+    if (def.craftable && !comp) continue;
+    emblems.push({
+      id: def.id,
+      name: `Ấn ${trait.name}`,
+      traitId: trait.id,
+      craftable: def.craftable,
+      ...(def.craftable ? { baseItem: def.baseItem, componentId: comp.id } : {}),
+      summary: def.summary,
+      ...(trait.icon ? { icon: trait.icon } : {}),
+    });
+  }
+  return emblems;
+}
+
 function toAssetUrl(rawPath) {
   if (typeof rawPath !== 'string' || !rawPath.trim()) return undefined;
   const normalized = rawPath.toLowerCase().replace(/\.(tex|dds)$/i, '.png');
@@ -236,11 +282,12 @@ export function extractActiveSet(rawCdragon, patchVersion) {
       name: ch.name.trim(),
       cost,
       traits: traitIds,
+      ...(ch.unlockable === true || ch.isUnlockable === true || cost === 7 ? { isUnlockable: true } : {}),
       icon: toAssetUrl(ch.tileIcon || ch.squareIcon || ch.icon),
     });
   }
 
-  // 3. Items (strictly 1 active namespace: 8 standard components + 36 craftable completed items)
+  // 3. Items (strictly 1 active namespace: 8 standard components + 36 craftable completed items + active-set emblems)
   const allItems = Array.isArray(rawCdragon?.items) ? rawCdragon.items : [];
   const itemsByApiName = new Map();
   for (const item of allItems) {
@@ -287,13 +334,43 @@ export function extractActiveSet(rawCdragon, patchVersion) {
 
   const completed = [];
   const seenRecipePair = new Set();
+  const traitIdSet = new Set(traits.map((t) => t.id));
+  const emblems = [];
+  const seenEmblemTraits = new Set();
+
   for (const item of allItems) {
-    if (!item?.apiName || !item?.name || !Array.isArray(item.composition)) continue;
-    if (item.composition.length !== 2) continue;
+    if (!item?.apiName || !item?.name) continue;
+
+    // Collect active-set Emblems
+    if (item.apiName.includes('Emblem')) {
+      const linkedTraitId = (item.associatedTraits ?? []).find((tid) => traitIdSet.has(tid));
+      if (linkedTraitId && !seenEmblemTraits.has(linkedTraitId)) {
+        seenEmblemTraits.add(linkedTraitId);
+        const comp = Array.isArray(item.composition) ? item.composition : [];
+        const hasSpatula = comp.some((c) => /Spatula/i.test(c));
+        const hasPan = comp.some((c) => /FryingPan|Pan$/i.test(c));
+        const baseComp = comp.find((c) => componentIdSet.has(c));
+        const craftable = Boolean((hasSpatula || hasPan) && baseComp);
+        const cleaned = cleanDescription(item.desc);
+        emblems.push({
+          id: item.apiName,
+          name: item.name.trim(),
+          traitId: linkedTraitId,
+          craftable,
+          ...(craftable
+            ? { baseItem: hasPan ? 'FryingPan' : 'Spatula', componentId: baseComp }
+            : {}),
+          summary: cleaned || `Chủ sở hữu nhận thêm tộc/hệ ${item.name.trim()}.`,
+          icon: toAssetUrl(item.icon),
+        });
+      }
+      continue;
+    }
+
+    if (!Array.isArray(item.composition) || item.composition.length !== 2) continue;
     const [a, b] = item.composition;
     if (!componentIdSet.has(a) || !componentIdSet.has(b)) continue;
     if (
-      item.apiName.includes('Emblem') ||
       item.apiName.includes('Augment') ||
       item.apiName.includes('Radiant') ||
       item.apiName.includes('Artifact')
@@ -318,6 +395,9 @@ export function extractActiveSet(rawCdragon, patchVersion) {
     });
   }
 
+  const finalEmblems =
+    emblems.length > 0 ? emblems : buildFallbackEmblems(setNumber, traits, components);
+
   return {
     metaVersion: {
       setNumber,
@@ -327,7 +407,7 @@ export function extractActiveSet(rawCdragon, patchVersion) {
     },
     champions,
     traits,
-    items: { components, completed },
+    items: { components, completed, emblems: finalEmblems },
   };
 }
 
@@ -401,6 +481,7 @@ async function fetchDdragonActiveSet() {
         name: String(c.name).trim(),
         cost,
         traits: mappedTraits,
+        ...(cost === 7 ? { isUnlockable: true } : {}),
         icon: imgFile ? `${DDRAGON_CDN_BASE}/${ddVersion}/img/tft-champion/${imgFile}` : undefined,
       };
     })
@@ -438,6 +519,8 @@ async function fetchDdragonActiveSet() {
     });
   }
 
+  const emblems = buildFallbackEmblems(setNumber, traits, components);
+
   return {
     metaVersion: {
       setNumber,
@@ -447,7 +530,7 @@ async function fetchDdragonActiveSet() {
     },
     champions,
     traits,
-    items: { components, completed },
+    items: { components, completed, emblems },
   };
 }
 

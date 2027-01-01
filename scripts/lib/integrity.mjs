@@ -1,16 +1,26 @@
 const VALID_AUGMENT_CATEGORIES = new Set(['Kinh tế', 'Trang bị', 'Giao tranh']);
+const VALID_TIERS = new Set(['S+', 'S', 'A', 'B']);
+const VALID_PLAYSTYLES = new Set(['Reroll', 'Cấp 7', 'Fast 8', 'Fast 9']);
+const VALID_EMBLEM_BASES = new Set(['Spatula', 'FryingPan']);
+
+function normalizePlaystyle(raw) {
+  if (VALID_PLAYSTYLES.has(raw)) return raw;
+  if (raw === 'Tempo') return 'Cấp 7';
+  return 'Fast 8';
+}
 
 function inferAugmentTags(comp) {
   const existing = Array.isArray(comp?.augmentTags)
     ? [...new Set(comp.augmentTags.filter((tag) => VALID_AUGMENT_CATEGORIES.has(tag)))]
     : [];
   if (existing.length > 0) return existing;
-  if (comp?.playstyle === 'Fast 8') {
+  const playstyle = normalizePlaystyle(comp?.playstyle);
+  if (playstyle === 'Fast 8' || playstyle === 'Fast 9') {
     return comp?.difficulty === 'Khó'
       ? ['Kinh tế', 'Trang bị', 'Giao tranh']
       : ['Kinh tế', 'Giao tranh'];
   }
-  if (comp?.playstyle === 'Reroll') {
+  if (playstyle === 'Reroll') {
     return ['Kinh tế', 'Trang bị'];
   }
   return ['Giao tranh', 'Trang bị'];
@@ -54,19 +64,14 @@ function clampBoardPosition(pos, occupied) {
   return [rawRow, rawCol];
 }
 
+function clampNumber(val, min, max, fallback) {
+  const n = Number(val);
+  if (!Number.isFinite(n)) return fallback;
+  return Math.min(max, Math.max(min, n));
+}
+
 /**
  * Runs a strict Set-Change Purge + Cross-Reference Integrity Check.
- *
- * Rules:
- * 1. If prevMeta.setNumber !== nextMeta.setNumber (new Set):
- *    - Completely discards ALL old champions, traits, items, and comps (zero merging).
- *    - Uses only fresh Riot API comps for the new set if provided; otherwise starts clean with [].
- * 2. If same Set (patch update):
- *    - Overwrites champions/traits/items with latest patch definitions.
- *    - Uses fresh riotComps if non-empty; otherwise keeps existingComps (safe when API key is missing/expired).
- * 3. Always runs Cross-Reference Integrity Check:
- *    - Drops invalid/removed traits, champions, items, and ghost references inside comps.
- *    - Drops any comp with < 4 remaining valid units or without a Carry unit.
  */
 export function reconcileMetaUpdate({
   prevMeta,
@@ -85,6 +90,7 @@ export function reconcileMetaUpdate({
     activeSet: nextMeta.setNumber,
     removedChampions: 0,
     removedCompletedItems: 0,
+    removedEmblems: 0,
     removedGhostUnits: 0,
     removedGhostItems: 0,
     removedGhostTraits: 0,
@@ -111,6 +117,7 @@ export function reconcileMetaUpdate({
       name: ch.name.trim(),
       cost: ch.cost,
       traits: cleanTraits,
+      ...(ch.isUnlockable === true ? { isUnlockable: true } : {}),
       ...(ch.icon ? { icon: ch.icon } : {}),
     });
   }
@@ -149,6 +156,29 @@ export function reconcileMetaUpdate({
     }
   }
   const validCompletedItemIds = new Set(completed.map((i) => i.id));
+
+  // 3b. Clean active-set emblems (purge any emblem referencing removed traits or invalid components)
+  const emblems = [];
+  for (const em of deduplicateById(nextItems?.emblems ?? [])) {
+    if (!validTraitIds.has(em.traitId) || !em.name?.trim() || !em.summary?.trim()) {
+      report.removedEmblems += 1;
+      continue;
+    }
+    const craftable = Boolean(em.craftable);
+    if (craftable && (!VALID_EMBLEM_BASES.has(em.baseItem) || !validComponentIds.has(em.componentId))) {
+      report.removedEmblems += 1;
+      continue;
+    }
+    emblems.push({
+      id: em.id,
+      name: em.name.trim(),
+      traitId: em.traitId,
+      craftable,
+      ...(craftable ? { baseItem: em.baseItem, componentId: em.componentId } : {}),
+      summary: em.summary.trim(),
+      ...(em.icon ? { icon: em.icon } : {}),
+    });
+  }
 
   // 4. Select candidate comps (HARD PURGE on set change)
   let candidateComps;
@@ -208,11 +238,34 @@ export function reconcileMetaUpdate({
       continue;
     }
 
+    const avgPlacement = Number(
+      clampNumber(comp.avgPlacement ?? comp.avgPlace, 1, 8, 4.25).toFixed(2),
+    );
+    const top1Rate = Number(
+      clampNumber(comp.top1Rate ?? comp.winRate, 0, 100, 14.0).toFixed(1),
+    );
+    const derivedTop4 = Math.min(82, Math.max(36, (6.25 - avgPlacement) * 26));
+    const top4Rate = Number(clampNumber(comp.top4Rate, 0, 100, derivedTop4).toFixed(1));
+    const pickRate = Number(clampNumber(comp.pickRate, 0, 100, 3.8).toFixed(1));
+
+    const playstyle = normalizePlaystyle(comp.playstyle);
+    const tier = VALID_TIERS.has(comp.tier) ? comp.tier : 'A';
+
+    const { avgPlace: _legacyAvg, winRate: _legacyWin, ...restComp } = comp;
+    void _legacyAvg;
+    void _legacyWin;
+
     comps.push({
-      ...comp,
-      augmentTags: inferAugmentTags(comp),
+      ...restComp,
+      tier,
+      playstyle,
+      augmentTags: inferAugmentTags({ ...comp, playstyle }),
       coreTraits: cleanTraits,
       units: cleanUnits,
+      avgPlacement,
+      pickRate,
+      top1Rate,
+      top4Rate,
     });
   }
 
@@ -221,7 +274,7 @@ export function reconcileMetaUpdate({
     metaVersion: nextMeta,
     champions,
     traits,
-    items: { components, completed },
+    items: { components, completed, emblems },
     comps,
     report,
   };

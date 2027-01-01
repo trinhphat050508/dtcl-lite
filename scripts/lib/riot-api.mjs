@@ -229,14 +229,17 @@ export function buildCompsFromMatches(
   const resolveItem = buildLookupIndex(completedItems);
 
   const clusters = new Map();
+  let totalBoards = 0;
   let top4Boards = 0;
   let matchedTraitBoards = 0;
   let matchedUnitsTotal = 0;
 
   for (const info of matchInfos) {
     for (const p of info.participants ?? []) {
-      if (Number(p.placement) > 4) continue;
-      top4Boards += 1;
+      const placement = Number(p.placement);
+      if (!Number.isFinite(placement) || placement < 1 || placement > 8) continue;
+      totalBoards += 1;
+      if (placement <= 4) top4Boards += 1;
 
       const activeTraits = [];
       for (const t of p.traits ?? []) {
@@ -308,7 +311,9 @@ export function buildCompsFromMatches(
       }
 
       const bucket = clusters.get(clusterKey);
-      bucket.placements.push(Number(p.placement));
+      bucket.placements.push(placement);
+
+      const weight = placement <= 4 ? 2 : 1;
 
       for (const tr of activeTraits.slice(0, 4)) {
         const prev = bucket.traitCounts.get(tr.id) ?? { sum: 0, count: 0, max: 0 };
@@ -331,13 +336,13 @@ export function buildCompsFromMatches(
           });
         }
         const st = bucket.unitStats.get(u.champ.id);
-        st.appearances += 1;
-        if (u.tier >= 3) st.threeStarCount += 1;
-        st.totalItems += u.items.length;
+        st.appearances += weight;
+        if (u.tier >= 3) st.threeStarCount += weight;
+        st.totalItems += u.items.length * weight;
         for (const itemId of u.items) {
-          if (isTankItem(itemId)) st.tankItems += 1;
-          else st.offItems += 1;
-          st.itemFreq.set(itemId, (st.itemFreq.get(itemId) ?? 0) + 1);
+          if (isTankItem(itemId)) st.tankItems += weight;
+          else st.offItems += weight;
+          st.itemFreq.set(itemId, (st.itemFreq.get(itemId) ?? 0) + weight);
         }
       }
     }
@@ -353,12 +358,18 @@ export function buildCompsFromMatches(
     eligibleBuckets = [...eligibleBuckets, ...extraSingle];
   }
 
+  const denomBoards = Math.max(1, totalBoards);
+
   const prelimComps = eligibleBuckets
     .map((bucket) => {
-      const avgPlace =
-        bucket.placements.reduce((sum, pl) => sum + pl, 0) / bucket.placements.length;
-      const winRate =
-        (bucket.placements.filter((pl) => pl === 1).length / bucket.placements.length) * 100;
+      const sampleCount = bucket.placements.length;
+      const avgPlacement =
+        bucket.placements.reduce((sum, pl) => sum + pl, 0) / sampleCount;
+      const top1Rate =
+        (bucket.placements.filter((pl) => pl === 1).length / sampleCount) * 100;
+      const top4Rate =
+        (bucket.placements.filter((pl) => pl <= 4).length / sampleCount) * 100;
+      const pickRate = (sampleCount / denomBoards) * 100;
 
       const sortedUnits = [...bucket.unitStats.values()]
         .sort(
@@ -376,7 +387,7 @@ export function buildCompsFromMatches(
       // Pick primary & optional secondary carry + primary tank
       const carryIds = new Set([bucket.carryChamp.id]);
       const secondCarry = sortedUnits.find(
-        (u) => !carryIds.has(u.champ.id) && u.offItems >= u.tankItems && u.totalItems >= bucket.placements.length,
+        (u) => !carryIds.has(u.champ.id) && u.offItems >= u.tankItems && u.totalItems >= sampleCount,
       );
       if (secondCarry) carryIds.add(secondCarry.champ.id);
 
@@ -395,7 +406,7 @@ export function buildCompsFromMatches(
           .sort((a, b) => b[1] - a[1])
           .slice(0, 3)
           .map(([id]) => id);
-        const isThreeStar = u.threeStarCount / u.appearances >= 0.5;
+        const isThreeStar = u.threeStarCount / Math.max(1, u.appearances) >= 0.5;
         return {
           championId: u.champ.id,
           role,
@@ -415,10 +426,21 @@ export function buildCompsFromMatches(
       const carryStat = bucket.unitStats.get(bucket.carryChamp.id);
       const isReroll =
         bucket.carryChamp.cost <= 3 &&
-        Boolean(carryStat && carryStat.threeStarCount / carryStat.appearances >= 0.4);
-      const highCostCount = sortedUnits.filter((u) => u.champ.cost >= 5).length;
-      const playstyle = isReroll ? 'Reroll' : highCostCount >= 2 ? 'Fast 8' : 'Tempo';
-      const difficulty = highCostCount >= 3 ? 'Khó' : isReroll ? 'Dễ' : 'Trung bình';
+        Boolean(carryStat && carryStat.threeStarCount / Math.max(1, carryStat.appearances) >= 0.4);
+      const fiveCostCount = sortedUnits.filter((u) => u.champ.cost >= 5).length;
+      const fourCostCount = sortedUnits.filter((u) => u.champ.cost === 4).length;
+
+      let playstyle = 'Cấp 7';
+      if (isReroll) playstyle = 'Reroll';
+      else if (fiveCostCount >= 3) playstyle = 'Fast 9';
+      else if (fiveCostCount >= 1 || fourCostCount >= 2) playstyle = 'Fast 8';
+
+      const difficulty =
+        playstyle === 'Fast 9' || fiveCostCount >= 3
+          ? 'Khó'
+          : isReroll
+            ? 'Dễ'
+            : 'Trung bình';
 
       const primaryCount = coreTraits[0]?.count ?? bucket.primaryTrait.numUnits;
       const slug = `${bucket.primaryTrait.id}-${bucket.carryChamp.id}`
@@ -426,7 +448,7 @@ export function buildCompsFromMatches(
         .replace(/[^a-z0-9]+/g, '-');
 
       const augmentTags =
-        playstyle === 'Fast 8'
+        playstyle === 'Fast 8' || playstyle === 'Fast 9'
           ? difficulty === 'Khó'
             ? ['Kinh tế', 'Trang bị', 'Giao tranh']
             : ['Kinh tế', 'Giao tranh']
@@ -448,23 +470,36 @@ export function buildCompsFromMatches(
           mid:
             playstyle === 'Reroll'
               ? `Slow-roll giữ mốc 50 vàng để nâng ${bucket.carryChamp.name} lên 3★ và hoàn thiện hàng trước.`
-              : `Ổn định đội hình ở cấp 7–8, roll tìm ${bucket.carryChamp.name} 2★ cùng chống chịu chính.`,
+              : playstyle === 'Fast 9'
+                ? `Giữ chuỗi và tích kinh tế lên cấp 8–9 sớm, ưu tiên ghép đồ đa dụng cầm tạm.`
+                : `Ổn định đội hình ở cấp 7–8, roll tìm ${bucket.carryChamp.name} 2★ cùng chống chịu chính.`,
           late: `Hoàn thiện mốc ${primaryCount} ${bucket.primaryTrait.name} và đảo góc ${bucket.carryChamp.name} tránh khống chế.`,
         },
-        avgPlace: Number(avgPlace.toFixed(2)),
-        winRate: Number(winRate.toFixed(1)),
-        _sampleSize: bucket.placements.length,
+        avgPlacement: Number(avgPlacement.toFixed(2)),
+        pickRate: Number(pickRate.toFixed(1)),
+        top1Rate: Number(top1Rate.toFixed(1)),
+        top4Rate: Number(top4Rate.toFixed(1)),
+        _sampleSize: sampleCount,
       };
     })
     .filter(Boolean)
-    .sort((a, b) => a.avgPlace - b.avgPlace || b._sampleSize - a._sampleSize)
+    .sort((a, b) => a.avgPlacement - b.avgPlacement || b._sampleSize - a._sampleSize)
     .slice(0, maxComps);
 
-  // Assign balanced Tier S / A / B by percentile rank among Top-4 archetypes
+  // Assign balanced Tier S+ / S / A / B by percentile rank
   const total = prelimComps.length;
   const comps = prelimComps.map((comp, idx) => {
     const ratio = total > 1 ? idx / total : 0;
-    const tier = ratio < 0.28 ? 'S' : ratio < 0.72 ? 'A' : 'B';
+    const tier =
+      total >= 4 && idx === 0
+        ? 'S+'
+        : ratio < 0.14
+          ? 'S+'
+          : ratio < 0.36
+            ? 'S'
+            : ratio < 0.74
+              ? 'A'
+              : 'B';
     const { _sampleSize, ...cleanComp } = comp;
     void _sampleSize;
     return { ...cleanComp, tier };
@@ -473,6 +508,7 @@ export function buildCompsFromMatches(
   return {
     comps,
     stats: {
+      totalBoards,
       top4Boards,
       matchedTraitBoards,
       matchedUnitsTotal,

@@ -49,7 +49,7 @@ export function getCompAugmentTags(comp: Pick<Comp, 'augmentTags' | 'playstyle' 
   if (Array.isArray(comp.augmentTags) && comp.augmentTags.length > 0) {
     return comp.augmentTags;
   }
-  if (comp.playstyle === 'Fast 8') {
+  if (comp.playstyle === 'Fast 8' || comp.playstyle === 'Fast 9') {
     return comp.difficulty === 'Khó' ? ['Kinh tế', 'Trang bị', 'Giao tranh'] : ['Kinh tế', 'Giao tranh'];
   }
   if (comp.playstyle === 'Reroll') {

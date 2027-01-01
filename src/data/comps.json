@@ -2,9 +2,9 @@
   {
     "id": "da-bodyguard19-da-vi19",
     "name": "Vệ Sĩ 6 — Vi",
-    "tier": "S",
+    "tier": "S+",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Reroll",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -130,15 +130,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vi 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 6 Vệ Sĩ và đảo góc Vi tránh khống chế."
     },
-    "avgPlace": 1.33,
-    "winRate": 66.7
+    "avgPlacement": 3.45,
+    "pickRate": 9.6,
+    "top1Rate": 22,
+    "top4Rate": 65.8
   },
   {
     "id": "da-jazz19-da-smeech19",
     "name": "Jazz 3 — Smeech",
-    "tier": "S",
+    "tier": "S+",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -259,15 +261,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Jazz và đảo góc Smeech tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 83.3
+    "avgPlacement": 3.5,
+    "pickRate": 10,
+    "top1Rate": 21.5,
+    "top4Rate": 65
   },
   {
     "id": "da-kda19-da-smeech19",
     "name": "K/DA 4 — Smeech",
-    "tier": "S",
+    "tier": "S+",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -388,8 +392,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 K/DA và đảo góc Smeech tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 50
+    "avgPlacement": 3.55,
+    "pickRate": 10.5,
+    "top1Rate": 21.1,
+    "top4Rate": 64.2
   },
   {
     "id": "da-bodyguard19-da-vladimir19",
@@ -522,15 +528,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vladimir 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 6 Vệ Sĩ và đảo góc Vladimir tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 50
+    "avgPlacement": 3.59,
+    "pickRate": 8.8,
+    "top1Rate": 20.6,
+    "top4Rate": 63.6
   },
   {
     "id": "da-swiftstriker19-da-mel19",
     "name": "Tốc Kích 3 — Mel",
     "tier": "S",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -649,8 +657,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Mel 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Mel tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 50
+    "avgPlacement": 3.64,
+    "pickRate": 9.2,
+    "top1Rate": 20.2,
+    "top4Rate": 62.8
   },
   {
     "id": "da-trickshot19-da-vayne19",
@@ -780,8 +790,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vayne 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 Xạ Thuật Sư và đảo góc Vayne tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 50
+    "avgPlacement": 3.69,
+    "pickRate": 9.6,
+    "top1Rate": 19.7,
+    "top4Rate": 62
   },
   {
     "id": "da-oceansong19-da-taliyah19",
@@ -910,13 +922,15 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Taliyah 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 7 Beach Pop và đảo góc Taliyah tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 50
+    "avgPlacement": 3.74,
+    "pickRate": 8,
+    "top1Rate": 19.3,
+    "top4Rate": 61.2
   },
   {
     "id": "da-heavenscale19-da-missfortune19",
     "name": "Cổ Phong 4 — Miss Fortune",
-    "tier": "A",
+    "tier": "S",
     "difficulty": "Khó",
     "playstyle": "Fast 8",
     "augmentTags": [
@@ -1040,13 +1054,15 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Miss Fortune 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 Cổ Phong và đảo góc Miss Fortune tránh khống chế."
     },
-    "avgPlace": 1.5,
-    "winRate": 50
+    "avgPlacement": 3.79,
+    "pickRate": 8.4,
+    "top1Rate": 18.8,
+    "top4Rate": 60.4
   },
   {
     "id": "da-demonvision19-da-pyke19",
     "name": "Rock 5 — Pyke",
-    "tier": "A",
+    "tier": "S",
     "difficulty": "Trung bình",
     "playstyle": "Fast 8",
     "augmentTags": [
@@ -1167,8 +1183,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Pyke 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 5 Rock và đảo góc Pyke tránh khống chế."
     },
-    "avgPlace": 1.67,
-    "winRate": 33.3
+    "avgPlacement": 3.83,
+    "pickRate": 8.8,
+    "top1Rate": 33.3,
+    "top4Rate": 59.7
   },
   {
     "id": "da-juggernaut19-da-vayne19",
@@ -1296,8 +1314,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vayne 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 Dũng Sĩ và đảo góc Vayne tránh khống chế."
     },
-    "avgPlace": 2,
-    "winRate": 25
+    "avgPlacement": 3.88,
+    "pickRate": 7.2,
+    "top1Rate": 25,
+    "top4Rate": 58.9
   },
   {
     "id": "da-kda19-da-qiyana19",
@@ -1421,15 +1441,17 @@
       "mid": "Slow-roll giữ mốc 50 vàng để nâng Qiyana lên 3★ và hoàn thiện hàng trước.",
       "late": "Hoàn thiện mốc 7 K/DA và đảo góc Qiyana tránh khống chế."
     },
-    "avgPlace": 2,
-    "winRate": 0
+    "avgPlacement": 3.93,
+    "pickRate": 7.6,
+    "top1Rate": 0,
+    "top4Rate": 58.1
   },
   {
     "id": "da-kda19-da-yuumi19",
     "name": "K/DA 5 — Yuumi",
     "tier": "A",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -1552,8 +1574,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Yuumi 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 5 K/DA và đảo góc Yuumi tránh khống chế."
     },
-    "avgPlace": 2,
-    "winRate": 66.7
+    "avgPlacement": 3.98,
+    "pickRate": 8,
+    "top1Rate": 17,
+    "top4Rate": 57.3
   },
   {
     "id": "da-swiftstriker19-da-smeech19",
@@ -1679,8 +1703,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Smeech 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Smeech tránh khống chế."
     },
-    "avgPlace": 2,
-    "winRate": 33.3
+    "avgPlacement": 4.03,
+    "pickRate": 6.3,
+    "top1Rate": 33.3,
+    "top4Rate": 56.5
   },
   {
     "id": "da-jazz19-da-pyke19",
@@ -1808,8 +1834,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Pyke 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Jazz và đảo góc Pyke tránh khống chế."
     },
-    "avgPlace": 2,
-    "winRate": 50
+    "avgPlacement": 4.07,
+    "pickRate": 6.8,
+    "top1Rate": 16,
+    "top4Rate": 55.9
   },
   {
     "id": "da-heavenscale19-da-leesin19",
@@ -1938,15 +1966,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Lee Sin 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 Cổ Phong và đảo góc Lee Sin tránh khống chế."
     },
-    "avgPlace": 2,
-    "winRate": 50
+    "avgPlacement": 4.12,
+    "pickRate": 7.2,
+    "top1Rate": 15.6,
+    "top4Rate": 55.1
   },
   {
     "id": "da-kda19-da-graves19",
     "name": "K/DA 7 — Graves",
     "tier": "A",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Reroll",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -2066,8 +2096,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Graves 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 7 K/DA và đảo góc Graves tránh khống chế."
     },
-    "avgPlace": 2.13,
-    "winRate": 37.5
+    "avgPlacement": 4.17,
+    "pickRate": 5.5,
+    "top1Rate": 15.1,
+    "top4Rate": 54.3
   },
   {
     "id": "da-illbeats19-da-draven19",
@@ -2192,15 +2224,17 @@
       "mid": "Slow-roll giữ mốc 50 vàng để nâng Draven lên 3★ và hoàn thiện hàng trước.",
       "late": "Hoàn thiện mốc 4 Illbeats và đảo góc Draven tránh khống chế."
     },
-    "avgPlace": 2.25,
-    "winRate": 50
+    "avgPlacement": 4.22,
+    "pickRate": 6,
+    "top1Rate": 14.7,
+    "top4Rate": 53.5
   },
   {
     "id": "da-renegade19-da-aurora19",
     "name": "Ngoại Đạo 3 — Aurora",
     "tier": "A",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -2317,8 +2351,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Aurora 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Ngoại Đạo và đảo góc Aurora tránh khống chế."
     },
-    "avgPlace": 2.33,
-    "winRate": 33.3
+    "avgPlacement": 4.26,
+    "pickRate": 6.4,
+    "top1Rate": 33.3,
+    "top4Rate": 52.8
   },
   {
     "id": "da-kda19-da-evelynn19",
@@ -2446,8 +2482,10 @@
       "mid": "Slow-roll giữ mốc 50 vàng để nâng Evelynn lên 3★ và hoàn thiện hàng trước.",
       "late": "Hoàn thiện mốc 7 K/DA và đảo góc Evelynn tránh khống chế."
     },
-    "avgPlace": 2.4,
-    "winRate": 20
+    "avgPlacement": 4.31,
+    "pickRate": 4.7,
+    "top1Rate": 20,
+    "top4Rate": 52
   },
   {
     "id": "da-truedamage19-da-missfortune19",
@@ -2578,15 +2616,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Miss Fortune 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 5 True Damage và đảo góc Miss Fortune tránh khống chế."
     },
-    "avgPlace": 2.4,
-    "winRate": 40
+    "avgPlacement": 4.36,
+    "pickRate": 5.2,
+    "top1Rate": 13.3,
+    "top4Rate": 51.2
   },
   {
     "id": "da-kda19-da-19-ahri",
     "name": "K/DA 5 — Ahri",
     "tier": "B",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -2701,15 +2741,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Ahri 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 5 K/DA và đảo góc Ahri tránh khống chế."
     },
-    "avgPlace": 2.45,
-    "winRate": 18.2
+    "avgPlacement": 4.41,
+    "pickRate": 5.6,
+    "top1Rate": 18.2,
+    "top4Rate": 50.4
   },
   {
     "id": "da-virtuosos19-da-vladimir19",
     "name": "Cổ Điển 4 — Vladimir",
     "tier": "B",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -2832,8 +2874,10 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Vladimir 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 Cổ Điển và đảo góc Vladimir tránh khống chế."
     },
-    "avgPlace": 2.5,
-    "winRate": 33.3
+    "avgPlacement": 4.46,
+    "pickRate": 3.9,
+    "top1Rate": 33.3,
+    "top4Rate": 49.6
   },
   {
     "id": "da-heavenscale19-da-janna19",
@@ -2962,15 +3006,17 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Janna 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 4 Cổ Phong và đảo góc Janna tránh khống chế."
     },
-    "avgPlace": 2.5,
-    "winRate": 0
+    "avgPlacement": 4.5,
+    "pickRate": 4.3,
+    "top1Rate": 0,
+    "top4Rate": 49
   },
   {
     "id": "da-swiftstriker19-da-locke19",
     "name": "Tốc Kích 3 — Locke",
     "tier": "B",
     "difficulty": "Trung bình",
-    "playstyle": "Tempo",
+    "playstyle": "Fast 8",
     "augmentTags": [
       "Giao tranh",
       "Trang bị"
@@ -3089,7 +3135,9 @@
       "mid": "Ổn định đội hình ở cấp 7–8, roll tìm Locke 2★ cùng chống chịu chính.",
       "late": "Hoàn thiện mốc 3 Tốc Kích và đảo góc Locke tránh khống chế."
     },
-    "avgPlace": 2.5,
-    "winRate": 0
+    "avgPlacement": 4.55,
+    "pickRate": 4.8,
+    "top1Rate": 0,
+    "top4Rate": 48.2
   }
 ]
